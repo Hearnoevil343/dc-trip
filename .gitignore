@@ -1,0 +1,12 @@
+# Session bookkeeping, not trip content
+logs/
+
+# Build outputs and installs
+app/node_modules/
+app/www/
+*.apk
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store

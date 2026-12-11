@@ -1,0 +1,2670 @@
+{
+ "geo": {
+  "633 D Street NW, Washington, DC": [
+   38.89498,
+   -77.02137
+  ],
+  "4520 Daly Drive, Chantilly, VA": [
+   38.88321,
+   -77.44473
+  ],
+  "3236 M Street NW, Washington, DC": [
+   38.90487,
+   -77.06404
+  ],
+  "418 7th Street NW, Washington, DC": [
+   38.89538,
+   -77.02214
+  ],
+  "Blagden Alley, Washington, DC": [
+   38.90645,
+   -77.0253
+  ],
+  "480 7th Street NW, Washington, DC": [
+   38.89592,
+   -77.02216
+  ],
+  "Capital Wheel, National Harbor, MD": [
+   38.78565,
+   -77.01913
+  ],
+  "1130 Connecticut Avenue NW, Washington, DC": [
+   38.90467,
+   -77.04153
+  ],
+  "1052 Thomas Jefferson Street NW, Washington, DC": [
+   38.90389,
+   -77.06032
+  ],
+  "717 8th Street SE, Washington, DC": [
+   38.88063,
+   -76.99524
+  ],
+  "1924 Pennsylvania Avenue NW, Washington, DC": [
+   38.90028,
+   -77.04442
+  ],
+  "515 15th Street NW, Washington, DC": [
+   38.89692,
+   -77.03326
+  ],
+  "2709 West Ox Road, Herndon, VA": [
+   38.93786,
+   -77.40567
+  ],
+  "4155 Linnean Avenue NW, Washington, DC": [
+   38.94365,
+   -77.05265
+  ],
+  "675 15th Street NW, Washington, DC": [
+   38.89806,
+   -77.03333
+  ],
+  "3001 Connecticut Avenue NW, Washington, DC": [
+   38.92859,
+   -77.04854
+  ],
+  "201 Waterfront Street, National Harbor, MD": [
+   38.78092,
+   -77.01776
+  ],
+  "701 21st Street NW, Washington, DC": [
+   38.89876,
+   -77.04636
+  ],
+  "4001 17th Street NW, Washington, DC": [
+   38.94014,
+   -77.03782
+  ],
+  "2551 Massachusetts Avenue NW, Washington, DC": [
+   38.91707,
+   -77.05665
+  ],
+  "105 South Fairfax Street, Alexandria, VA": [
+   38.80425,
+   -77.04275
+  ]
+ },
+ "wiki": {
+  "Ronald Reagan Washington National Airport": {
+   "title": "Ronald Reagan Washington National Airport",
+   "ll": [
+    38.85222,
+    -77.03778
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Ronald_Reagan_Washington_National_Airport_overhead_2023.png/330px-Ronald_Reagan_Washington_National_Airport_overhead_2023.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Old Patent Office Building": {
+   "title": "Old Patent Office Building",
+   "ll": [
+    38.89781,
+    -77.023
+   ],
+   "thumb": null
+  },
+  "Marine Corps War Memorial": {
+   "title": "Marine Corps War Memorial",
+   "ll": [
+    38.89044,
+    -77.06972
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/2018-10-31_15_25_21_The_west_side_of_the_Marine_Corps_War_Memorial_in_Arlington_County%2C_Virginia.jpg/330px-2018-10-31_15_25_21_The_west_side_of_the_Marine_Corps_War_Memorial_in_Arlington_County%2C_Virginia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Netherlands Carillon": {
+   "title": "Netherlands Carillon",
+   "ll": [
+    38.8882,
+    -77.0695
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Netherlands_carillon.jpg/330px-Netherlands_carillon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "John F. Kennedy Eternal Flame": {
+   "title": "John F. Kennedy Eternal Flame",
+   "ll": [
+    38.88153,
+    -77.0715
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Eternal_Flame_at_the_gravesite_of_President_John_F._Kennedy_in_Section_45_of_Arlington_National_Cemetery_on_November_8%2C_2023_%28cropped%29.jpg/330px-Eternal_Flame_at_the_gravesite_of_President_John_F._Kennedy_in_Section_45_of_Arlington_National_Cemetery_on_November_8%2C_2023_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Tomb of the Unknown Soldier (Arlington)": {
+   "title": "Tomb of the Unknown Soldier (Arlington National Cemetery)",
+   "ll": [
+    38.87639,
+    -77.07222
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Tomb_of_the_Unknown_Soldier_Centennial_Commemoration_Flower_Ceremony_-_Day_One_at_Arlington_National_Cemetery%2C_Arlington%2C_Virginia%2C_November_9%2C_2021_-_2.jpg/330px-Tomb_of_the_Unknown_Soldier_Centennial_Commemoration_Flower_Ceremony_-_Day_One_at_Arlington_National_Cemetery%2C_Arlington%2C_Virginia%2C_November_9%2C_2021_-_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Arlington House, The Robert E. Lee Memorial": {
+   "title": "Arlington House, The Robert E. Lee Memorial",
+   "ll": [
+    38.88215,
+    -77.07352
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Arlington_House_National_Park_Service.jpg/330px-Arlington_House_National_Park_Service.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "National 9/11 Pentagon Memorial": {
+   "title": "Pentagon Memorial",
+   "ll": [
+    38.87057,
+    -77.05924
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/US_Navy_080904-N-5319A-008_The_Pentagon_Memorial_honoring_the_184_people_killed_at_the_Pentagon_and_on_American_Airlines_flight_77.jpg/330px-US_Navy_080904-N-5319A-008_The_Pentagon_Memorial_honoring_the_184_people_killed_at_the_Pentagon_and_on_American_Airlines_flight_77.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Fashion Centre at Pentagon City": {
+   "title": "Fashion Centre at Pentagon City",
+   "ll": [
+    38.86322,
+    -77.06072
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/2016-01-01_16_22_38_Interior_of_The_Fashion_Centre_at_Pentagon_City_in_Pentagon_City%2C_Arlington_County%2C_Virginia.jpg/330px-2016-01-01_16_22_38_Interior_of_The_Fashion_Centre_at_Pentagon_City_in_Pentagon_City%2C_Arlington_County%2C_Virginia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Steven F. Udvar-Hazy Center": {
+   "title": "Steven F. Udvar-Hazy Center",
+   "ll": [
+    38.91139,
+    -77.44417
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/StevenFUdvarHazy.png/330px-StevenFUdvarHazy.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Sully (Chantilly, Virginia)": {
+   "missing": true
+  },
+  "Saint Sophia Cathedral (Washington, D.C.)": {
+   "title": "Saint Sophia Cathedral (Washington, D.C.)",
+   "ll": [
+    38.92744,
+    -77.07028
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Saint_Sophia_Cathedral_%2855262203328%29.jpg/330px-Saint_Sophia_Cathedral_%2855262203328%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "St. Nicholas Cathedral (Washington, D.C.)": {
+   "title": "St. Nicholas Cathedral (Washington, D.C.)",
+   "ll": [
+    38.9249,
+    -77.0686
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/St_Nicholas_Wash_DC1.jpg/330px-St_Nicholas_Wash_DC1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Washington National Cathedral": {
+   "title": "Washington National Cathedral",
+   "ll": [
+    38.93056,
+    -77.07083
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/WashNatCathedralx1.jpg/330px-WashNatCathedralx1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Dumbarton Oaks": {
+   "title": "Dumbarton Oaks",
+   "ll": [
+    38.9142,
+    -77.0633
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Dumbarton_Oaks_-_house_photo_with_snow.jpg/330px-Dumbarton_Oaks_-_house_photo_with_snow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "National Building Museum": {
+   "title": "National Building Museum",
+   "ll": [
+    38.8975,
+    -77.0181
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/National_Building_Museum_-_November_2023_-_2.jpg/330px-National_Building_Museum_-_November_2023_-_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "National Museum of African American History and Culture": {
+   "title": "National Museum of African American History and Culture",
+   "ll": [
+    38.89111,
+    -77.03278
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/National_Museum_of_African_American_History_and_Culture_logo.png/330px-National_Museum_of_African_American_History_and_Culture_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "National Museum of American Diplomacy": {
+   "title": "National Museum of American Diplomacy",
+   "ll": [
+    38.8944,
+    -77.0484
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/US_Diplomacy_Center_rendering.jpg/330px-US_Diplomacy_Center_rendering.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Hillwood Estate, Museum & Gardens": {
+   "title": "Hillwood Estate, Museum & Gardens",
+   "ll": null,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Hillwood_Museum_Exterior_Front.jpg/330px-Hillwood_Museum_Exterior_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Lincoln Memorial": {
+   "title": "Lincoln Memorial",
+   "ll": [
+    38.88928,
+    -77.05014
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Lincoln_Memorial_east_side.JPG/330px-Lincoln_Memorial_east_side.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Vietnam Veterans Memorial": {
+   "title": "Vietnam Veterans Memorial",
+   "ll": [
+    38.89111,
+    -77.04778
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Vietnam_Veterans_Memorial_reflection_in_low_light.jpg/330px-Vietnam_Veterans_Memorial_reflection_in_low_light.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "World War II Memorial": {
+   "title": "World War II Memorial",
+   "ll": [
+    38.88944,
+    -77.04056
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Aerial_view_of_National_World_War_II_Memorial.jpg/330px-Aerial_view_of_National_World_War_II_Memorial.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Washington Monument": {
+   "title": "Washington Monument",
+   "ll": [
+    38.88944,
+    -77.03528
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Washington_Monument_2022.jpg/330px-Washington_Monument_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "The Ellipse": {
+   "title": "The Ellipse",
+   "ll": [
+    38.8939,
+    -77.0366
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Aerial_view_of_White_House_and_the_Ellipse.jpg/330px-Aerial_view_of_White_House_and_the_Ellipse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "National Archives Building": {
+   "title": "National Archives Building",
+   "ll": [
+    38.89278,
+    -77.02306
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/US_National_Archives_Building.jpg/330px-US_National_Archives_Building.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "National Air and Space Museum": {
+   "title": "National Air and Space Museum",
+   "ll": [
+    38.88833,
+    -77.02
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/National_Air_and_Space_Museum_%2855256212753%29.jpg/330px-National_Air_and_Space_Museum_%2855256212753%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "National Museum of Natural History": {
+   "title": "National Museum of Natural History",
+   "ll": [
+    38.8913,
+    -77.0259
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/National_Museum_of_Natural_History_-_2026_%2855255088887%29.jpg/330px-National_Museum_of_Natural_History_-_2026_%2855255088887%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "National Museum of American History": {
+   "title": "National Museum of American History",
+   "ll": [
+    38.89111,
+    -77.03
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Aerial_view_of_National_Museum_of_American_History.jpg/330px-Aerial_view_of_National_Museum_of_American_History.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "International Spy Museum": {
+   "title": "International Spy Museum",
+   "ll": [
+    38.884,
+    -77.026
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/International_Spy_Museum_Logo.svg/330px-International_Spy_Museum_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Mount Vernon": {
+   "title": "Mount Vernon",
+   "ll": [
+    38.708,
+    -77.0861
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/West_Face_of_Mansion%2C_Mount_Vernon%2C_Near_Alexandria%2C_Virginia_%282731038734%29.jpg/330px-West_Face_of_Mansion%2C_Mount_Vernon%2C_Near_Alexandria%2C_Virginia_%282731038734%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Old Ebbitt Grill": {
+   "title": "Old Ebbitt Grill",
+   "ll": null,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Old_Ebbitt_Grill.jpg/330px-Old_Ebbitt_Grill.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "United States Capitol Visitor Center": {
+   "title": "United States Capitol Visitor Center",
+   "ll": [
+    38.8896,
+    -77.0075
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Cvc-aerial.jpg/330px-Cvc-aerial.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Jefferson Memorial": {
+   "title": "Jefferson Memorial",
+   "ll": [
+    38.88139,
+    -77.03653
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/JeffersonMemorialNightFB.jpg/330px-JeffersonMemorialNightFB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Martin Luther King Jr. Memorial": {
+   "title": "Martin Luther King Jr. Memorial",
+   "ll": [
+    38.88611,
+    -77.04417
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Martin_Luther_King_Jr._Memorial_%28b0cee633-6c18-4bf7-86c9-d830a55373f9%29.jpg/330px-Martin_Luther_King_Jr._Memorial_%28b0cee633-6c18-4bf7-86c9-d830a55373f9%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Franklin Delano Roosevelt Memorial": {
+   "title": "Franklin Delano Roosevelt Memorial",
+   "ll": [
+    38.88389,
+    -77.04444
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Aerial_view_of_the_Franklin_Delano_Roosevelt_Memorial%2C_15635v.jpg/330px-Aerial_view_of_the_Franklin_Delano_Roosevelt_Memorial%2C_15635v.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Korean War Veterans Memorial": {
+   "title": "Korean War Veterans Memorial",
+   "ll": [
+    38.88778,
+    -77.04722
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Aerial_view_of_Korean_War_Veterans_Memorial.jpg/330px-Aerial_view_of_Korean_War_Veterans_Memorial.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Lafayette Square, Washington, D.C.": {
+   "title": "Lafayette Square, Washington, D.C.",
+   "ll": [
+    38.89953,
+    -77.03656
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Aerial_view_of_LaFayette_Park%2C_located_directly_north_of_the_White_House_on_H_Street_between_15th_and_17th_Streets%2C_N.W.%2C_Washington%2C_D.C_LCCN2011646652.tif/lossy-page1-330px-Aerial_view_of_LaFayette_Park%2C_located_directly_north_of_the_White_House_on_H_Street_between_15th_and_17th_Streets%2C_N.W.%2C_Washington%2C_D.C_LCCN2011646652.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "National Zoo": {
+   "title": "National Zoo",
+   "ll": null,
+   "thumb": null
+  },
+  "United States Botanic Garden": {
+   "title": "United States Botanic Garden",
+   "ll": [
+    38.888,
+    -77.013
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/2017_United_States_Botanic_Garden.jpg/330px-2017_United_States_Botanic_Garden.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Gaylord National Resort & Convention Center": {
+   "title": "Gaylord National Resort & Convention Center",
+   "ll": null,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/GaylordNationalResortFromRiver.jpg/330px-GaylordNationalResortFromRiver.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Union Station (Washington, D.C.)": {
+   "title": "Washington Union Station",
+   "ll": [
+    38.89731,
+    -77.00626
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Union_Station_Washington_DC.jpg/330px-Union_Station_Washington_DC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "National Gallery of Art Sculpture Garden": {
+   "title": "National Gallery of Art Sculpture Garden",
+   "ll": [
+    38.8913,
+    -77.023
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/National_Gallery_of_Art_Sculpture_Garden_and_Hirshhorn_%282013%29.JPG/330px-National_Gallery_of_Art_Sculpture_Garden_and_Hirshhorn_%282013%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Washington D.C. Temple": {
+   "title": "Washington D.C. Temple",
+   "ll": [
+    39.01417,
+    -77.06556
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Washington_D.C._Temple_At_Dusk.jpg/330px-Washington_D.C._Temple_At_Dusk.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "National Museum of Health and Medicine": {
+   "title": "National Museum of Health and Medicine",
+   "ll": [
+    39.00889,
+    -77.05389
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/NMHM_20111006c.jpg/330px-NMHM_20111006c.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "The Mansion on O Street": {
+   "title": "The Mansion on O Street",
+   "ll": [
+    38.9083,
+    -77.0459
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/The_Mansion_on_O_Street_%2855264811404%29.jpg/330px-The_Mansion_on_O_Street_%2855264811404%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Planet Word (museum)": {
+   "missing": true
+  },
+  "National Postal Museum": {
+   "title": "National Postal Museum",
+   "ll": [
+    38.89806,
+    -77.00833
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/National_Postal_Museum_%2855266859203%29.jpg/330px-National_Postal_Museum_%2855266859203%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "National Cryptologic Museum": {
+   "title": "National Cryptologic Museum",
+   "ll": [
+    39.1148,
+    -76.7748
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/NCM_Sign-crop2.jpg/330px-NCM_Sign-crop2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Thomas Jefferson Building": {
+   "title": "Thomas Jefferson Building",
+   "ll": [
+    38.8887,
+    -77.0046
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Thomas_Jefferson_Building_Aerial_by_Carol_M._Highsmith.jpg/330px-Thomas_Jefferson_Building_Aerial_by_Carol_M._Highsmith.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Folger Shakespeare Library": {
+   "title": "Folger Shakespeare Library",
+   "ll": [
+    38.88944,
+    -77.00306
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Folger_Reading_Room.jpg/330px-Folger_Reading_Room.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Ford's Theatre": {
+   "title": "Ford's Theatre",
+   "ll": [
+    38.89667,
+    -77.02583
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Ford%27s_Theatre_-_2026_%2855266858418%29.jpg/330px-Ford%27s_Theatre_-_2026_%2855266858418%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Renwick Gallery": {
+   "title": "Renwick Gallery",
+   "ll": [
+    38.89911,
+    -77.03906
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Renwick_Gallery_%2853844977480%29.jpg/330px-Renwick_Gallery_%2853844977480%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "The Phillips Collection": {
+   "title": "The Phillips Collection",
+   "ll": [
+    38.91139,
+    -77.04681
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/The_Phillips_Collection.JPG/330px-The_Phillips_Collection.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Freer Gallery of Art": {
+   "title": "Freer Gallery of Art",
+   "ll": [
+    38.8883,
+    -77.0275
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Freer_Gallery_of_Art_-_National_Museum_of_Asian_Art_%2853832136335%29.jpg/330px-Freer_Gallery_of_Art_-_National_Museum_of_Asian_Art_%2853832136335%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Museum of the Bible": {
+   "title": "Museum of the Bible",
+   "ll": [
+    38.88472,
+    -77.01694
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Museum_of_the_Bible_%2853839146587%29.jpg/330px-Museum_of_the_Bible_%2853839146587%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "The Textile Museum": {
+   "title": "George Washington University Museum and Textile Museum",
+   "ll": null,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/George_Washington_University_Museum_and_Textile_Museum_%2853844899449%29.jpg/330px-George_Washington_University_Museum_and_Textile_Museum_%2853844899449%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "National Museum of the Marine Corps": {
+   "title": "National Museum of the Marine Corps",
+   "ll": [
+    38.54414,
+    -77.34336
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/US_National_Museum_of_the_Marine_Corps_seal.png/330px-US_National_Museum_of_the_Marine_Corps_seal.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "National Museum of the American Indian": {
+   "title": "National Museum of the American Indian",
+   "ll": [
+    38.8883,
+    -77.0166
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/National_Museum_of_the_American_Indian%2C_Washington%2C_D.C_LCCN2011630892.jpg/330px-National_Museum_of_the_American_Indian%2C_Washington%2C_D.C_LCCN2011630892.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Basilica of the National Shrine of the Immaculate Conception": {
+   "title": "Basilica of the National Shrine of the Immaculate Conception",
+   "ll": [
+    38.93333,
+    -77.00056
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Basilica_of_the_National_Shrine_of_the_Immaculate_Conception%2C_Washington.jpg/330px-Basilica_of_the_National_Shrine_of_the_Immaculate_Conception%2C_Washington.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Franciscan Monastery of the Holy Land in America": {
+   "title": "Franciscan Monastery of the Holy Land in America",
+   "ll": [
+    38.9375,
+    -76.98531
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Mount_St_Sepulchre_DC.JPG/330px-Mount_St_Sepulchre_DC.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Cathedral of St. Matthew the Apostle": {
+   "title": "Cathedral of St. Matthew the Apostle",
+   "ll": [
+    38.90611,
+    -77.04
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2013_Cathedral_of_St._Matthew_the_Apostle.JPG/330px-2013_Cathedral_of_St._Matthew_the_Apostle.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "St. John's Episcopal Church, Lafayette Square": {
+   "title": "St. John's Episcopal Church (Lafayette Square)",
+   "ll": [
+    38.90039,
+    -77.03609
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/St._John%27s_Church%2C_Washington%2C_D.C._LCCN2011631449.jpg/330px-St._John%27s_Church%2C_Washington%2C_D.C._LCCN2011631449.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Islamic Center of Washington": {
+   "title": "Islamic Center of Washington",
+   "ll": null,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Islamic_Center%2C_Washington%2C_D.C_LCCN2011630761.jpg/330px-Islamic_Center%2C_Washington%2C_D.C_LCCN2011630761.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Octagon House (Washington, D.C.)": {
+   "missing": true
+  },
+  "Decatur House": {
+   "title": "Decatur House",
+   "ll": [
+    38.90006,
+    -77.03817
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Decatur_House_north_side.jpg/330px-Decatur_House_north_side.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Old Stone House (Washington, D.C.)": {
+   "title": "Old Stone House (Washington, D.C.)",
+   "ll": [
+    38.90556,
+    -77.06056
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/The_Old_Stone_House.jpg/330px-The_Old_Stone_House.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Tudor Place": {
+   "title": "Tudor Place",
+   "ll": [
+    38.91081,
+    -77.06334
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Tudor_Place_%2816689233310%29.jpg/330px-Tudor_Place_%2816689233310%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Exorcist steps": {
+   "title": "Exorcist steps",
+   "ll": [
+    38.90554,
+    -77.07016
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Exorcist_Stairs.jpg/330px-Exorcist_Stairs.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "President Lincoln's Cottage": {
+   "title": "President Lincoln's Cottage at the Soldiers' Home",
+   "ll": [
+    38.94167,
+    -77.01167
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Abraham_Lincoln%27s_summer_cottage%2C_Washington%2C_D.C_LCCN2010630290.tif/lossy-page1-330px-Abraham_Lincoln%27s_summer_cottage%2C_Washington%2C_D.C_LCCN2010630290.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Frederick Douglass National Historic Site": {
+   "title": "Frederick Douglass National Historic Site",
+   "ll": [
+    38.86333,
+    -76.98528
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Frederick_Douglass_House.jpg/330px-Frederick_Douglass_House.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Theodore Roosevelt Island": {
+   "title": "Theodore Roosevelt Island",
+   "ll": [
+    38.89722,
+    -77.06417
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Theodore_Roosevelt_Statue_by_Paul_Manship.jpg/330px-Theodore_Roosevelt_Statue_by_Paul_Manship.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Albert Einstein Memorial": {
+   "title": "Albert Einstein Memorial",
+   "ll": [
+    38.8924,
+    -77.0483
+   ],
+   "thumb": null
+  },
+  "Watergate complex": {
+   "title": "Watergate complex",
+   "ll": [
+    38.89889,
+    -77.05417
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Watergate_complex%2C_2025.jpg/330px-Watergate_complex%2C_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Heurich House Museum": {
+   "title": "Heurich House Museum",
+   "ll": [
+    38.90806,
+    -77.04444
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Heurich_House_Museum.jpg/330px-Heurich_House_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Anderson House (Washington, D.C.)": {
+   "title": "Larz Anderson House",
+   "ll": [
+    38.91072,
+    -77.04769
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Larz_Anderson_House_-_Society_of_the_Cincinatti.jpg/330px-Larz_Anderson_House_-_Society_of_the_Cincinatti.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Dwight D. Eisenhower Memorial": {
+   "title": "Dwight D. Eisenhower Memorial",
+   "ll": [
+    38.88718,
+    -77.01877
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Eisenhower_Memorial_Washington_DC_Facing_South.jpg/330px-Eisenhower_Memorial_Washington_DC_Facing_South.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "United States Supreme Court Building": {
+   "title": "United States Supreme Court Building",
+   "ll": [
+    38.89056,
+    -77.00444
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/330px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "George Washington Masonic National Memorial": {
+   "title": "George Washington Masonic National Memorial",
+   "ll": [
+    38.80748,
+    -77.06598
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Front_View_of_George_Washington_Masonic_National_Memorial.jpg/330px-Front_View_of_George_Washington_Masonic_National_Memorial.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Stabler-Leadbeater Apothecary Museum": {
+   "missing": true
+  },
+  "Gadsby's Tavern": {
+   "title": "Gadsby's Tavern",
+   "ll": [
+    38.80556,
+    -77.04361
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/2021_Gadsby%27s_Tavern%2C_134_and_138_North_Royal_Street_at_Cameron%2C_Alexandria.jpg/330px-2021_Gadsby%27s_Tavern%2C_134_and_138_North_Royal_Street_at_Cameron%2C_Alexandria.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Ben's Chili Bowl": {
+   "title": "Ben's Chili Bowl",
+   "ll": [
+    38.9172,
+    -77.0288
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Ben%27s_Chili_Bowl.jpg/330px-Ben%27s_Chili_Bowl.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Union Market (Washington, D.C.)": {
+   "missing": true
+  },
+  "CityCenterDC": {
+   "title": "CityCenterDC",
+   "ll": [
+    38.90034,
+    -77.02496
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/CityCenterDC_courtyard_in_2019.jpg/330px-CityCenterDC_courtyard_in_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Eastern Market (Washington, D.C.)": {
+   "title": "Eastern Market, Washington, D.C.",
+   "ll": [
+    38.88639,
+    -76.99667
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Eastern_Market_-_facade.JPG/330px-Eastern_Market_-_facade.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Tysons Corner Center": {
+   "title": "Tysons Corner Center",
+   "ll": [
+    38.91713,
+    -77.22224
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Tysons_Corner_Center_WMATA_Entrance.jpg/330px-Tysons_Corner_Center_WMATA_Entrance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "The Wharf (Washington, D.C.)": {
+   "title": "The Wharf (Washington, D.C.)",
+   "ll": [
+    38.87939,
+    -77.0247
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Wharf_Marina.jpg/330px-Wharf_Marina.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Torpedo Factory Art Center": {
+   "title": "Torpedo Factory Art Center",
+   "ll": [
+    38.8049,
+    -77.0398
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2021_Torpedo_Factory_Art_Center%2C_105_North_Union_Street%2C_Alexandria.jpg/330px-2021_Torpedo_Factory_Art_Center%2C_105_North_Union_Street%2C_Alexandria.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Georgetown Waterfront Park": {
+   "title": "Georgetown Waterfront Park",
+   "ll": [
+    38.90216,
+    -77.06189
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Georgetown_Waterfront_Park_-_Washington%2C_D.C..jpg/330px-Georgetown_Waterfront_Park_-_Washington%2C_D.C..jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "30th Street Station": {
+   "title": "30th Street Station",
+   "ll": [
+    39.95583,
+    -75.18194
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/The_west_entrance_of_the_30th_Street_Station_serving_Amtrak%2C_SEPTA%2C_and_NJ_Transit_trains_in_Philadelphia%2C_Pennsylvania%2C_viewed_from_John_F._Kennedy_Boulevard_03.jpg/330px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Independence Hall": {
+   "title": "Independence Hall",
+   "ll": [
+    39.94889,
+    -75.15
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Independence_Hall.jpg/330px-Independence_Hall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Liberty Bell Center": {
+   "title": "Liberty Bell",
+   "ll": [
+    39.94944,
+    -75.15028
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Liberty_Bell_2017a.jpg/330px-Liberty_Bell_2017a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Elfreth's Alley": {
+   "title": "Elfreth's Alley",
+   "ll": [
+    39.9528,
+    -75.1425
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Elfreth%27s_Alley_%2853572700168%29.jpg/330px-Elfreth%27s_Alley_%2853572700168%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Reading Terminal Market": {
+   "title": "Reading Terminal Market",
+   "ll": [
+    39.9534,
+    -75.15901
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Reading_Terminal_Market_%2853587020195%29.jpg/330px-Reading_Terminal_Market_%2853587020195%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Eastern State Penitentiary": {
+   "title": "Eastern State Penitentiary",
+   "ll": [
+    39.9683,
+    -75.1725
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Eastern_State_Penitentiary%2C_Philadelphia%2C_Pennsylvania_LCCN2011632222.tif/lossy-page1-330px-Eastern_State_Penitentiary%2C_Philadelphia%2C_Pennsylvania_LCCN2011632222.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Mütter Museum": {
+   "title": "Mütter Museum",
+   "ll": [
+    39.95333,
+    -75.17667
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/The_Mutter_Museum_%2853586792843%29.jpg/330px-The_Mutter_Museum_%2853586792843%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Love Park": {
+   "title": "Love Park",
+   "ll": [
+    39.9542,
+    -75.1657
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Love_Statue%2C_Philadelphia.jpg/330px-Love_Statue%2C_Philadelphia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Dilworth Park": {
+   "title": "Dilworth Park",
+   "ll": [
+    39.953,
+    -75.165
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DilworthParkOpening.jpg/330px-DilworthParkOpening.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Philadelphia Museum of Art": {
+   "title": "Philadelphia Museum of Art",
+   "ll": [
+    39.966,
+    -75.181
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/PhiladelphiaMuseumOfArt2017.jpg/330px-PhiladelphiaMuseumOfArt2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Sully Historic Site": {
+   "title": "Sully Historic Site",
+   "ll": [
+    38.90806,
+    -77.43222
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/FallHouse.JPG/330px-FallHouse.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Planet Word": {
+   "title": "Planet Word",
+   "ll": [
+    38.90103,
+    -77.03001
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Franklin_School_2023.jpg/330px-Franklin_School_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "The Octagon House": {
+   "title": "The Octagon House",
+   "ll": [
+    38.8963,
+    -77.0415
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/The_Octagon_House_%2853844897969%29.jpg/330px-The_Octagon_House_%2853844897969%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Stabler–Leadbeater Apothecary Museum": {
+   "missing": true
+  },
+  "Union Market": {
+   "title": "Union Market",
+   "ll": [
+    38.9086,
+    -76.9974
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Union_Market_DC_12.jpg/330px-Union_Market_DC_12.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Arlington Cemetery station": {
+   "title": "Arlington Cemetery station",
+   "ll": [
+    38.88458,
+    -77.06308
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Arlington_Cemetery_Station_2021.jpg/330px-Arlington_Cemetery_Station_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Baltimore Penn Station": {
+   "title": "Baltimore Penn Station",
+   "ll": [
+    39.3075,
+    -76.61556
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Penn_Station_%281910%3B_Kenneth_Mackenzie_Murchison%2C_architect%29%2C_1500_N._Charles_Street%2C_Baltimore%2C_MD_21201_%2839502848231%29.jpg/330px-Penn_Station_%281910%3B_Kenneth_Mackenzie_Murchison%2C_architect%29%2C_1500_N._Charles_Street%2C_Baltimore%2C_MD_21201_%2839502848231%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Washington Monument (Baltimore)": {
+   "title": "Washington Monument (Baltimore)",
+   "ll": [
+    39.29756,
+    -76.61567
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Washington_Monument_%28Baltimore%29.png/330px-Washington_Monument_%28Baltimore%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Basilica of the National Shrine of the Assumption of the Blessed Virgin Mary": {
+   "title": "Basilica of the National Shrine of the Assumption of the Blessed Virgin Mary",
+   "ll": [
+    39.29439,
+    -76.61616
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/BasilicaExterior.jpg/330px-BasilicaExterior.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Westminster Hall and Burying Ground": {
+   "title": "Westminster Hall and Burying Ground",
+   "ll": [
+    39.29,
+    -76.62389
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/WestminsterChurch1857.jpg/330px-WestminsterChurch1857.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Fort McHenry": {
+   "title": "Fort McHenry",
+   "ll": [
+    39.26333,
+    -76.58
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/FortMcHenryAerialView.jpg/330px-FortMcHenryAerialView.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "USS Constellation (1854)": {
+   "title": "USS Constellation (1854)",
+   "ll": [
+    39.28553,
+    -76.61119
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/USS_Constellation_Inner_Harbor.JPG/330px-USS_Constellation_Inner_Harbor.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "B&O Railroad Museum": {
+   "title": "National Museum of Railroad History & Innovation",
+   "ll": [
+    39.28539,
+    -76.6324
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/B%26O_Mount_Clare_Station_%28Baltimore%29.jpg/330px-B%26O_Mount_Clare_Station_%28Baltimore%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Walters Art Museum": {
+   "title": "Walters Art Museum",
+   "ll": [
+    39.29642,
+    -76.6165
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Walters-museum-building_1.jpg/330px-Walters-museum-building_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Museum of the American Revolution": {
+   "title": "Museum of the American Revolution",
+   "ll": [
+    39.9484,
+    -75.1458
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Museum_of_the_American_Revolution_%2853590618560%29.jpg/330px-Museum_of_the_American_Revolution_%2853590618560%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Benjamin Franklin Museum": {
+   "missing": true
+  },
+  "Christ Church Burial Ground": {
+   "title": "Christ Church Burial Ground",
+   "ll": [
+    39.95194,
+    -75.14861
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Grabst%C3%A4tte_Franklin.jpg/330px-Grabst%C3%A4tte_Franklin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Betsy Ross House": {
+   "title": "Betsy Ross House",
+   "ll": [
+    39.95224,
+    -75.14464
+   ],
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Betsy_Ross_House_%2853572939795%29.jpg/330px-Betsy_Ross_House_%2853572939795%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Franklin Court": {
+   "title": "Franklin Court",
+   "ll": null,
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Independence_National_Historical_Park-064.jpg/330px-Independence_National_Historical_Park-064.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  }
+ },
+ "route": {
+  "walk:38.89781,-77.023:38.89755,-77.0229": {
+   "line": [
+    [
+     38.89742,
+     -77.02296
+    ],
+    [
+     38.89742,
+     -77.02296
+    ]
+   ],
+   "min": 0,
+   "km": 0
+  },
+  "walk:38.89755,-77.0229:38.89498,-77.02137": {
+   "line": [
+    [
+     38.89742,
+     -77.02296
+    ],
+    [
+     38.89736,
+     -77.02296
+    ],
+    [
+     38.89736,
+     -77.02284
+    ],
+    [
+     38.89711,
+     -77.02284
+    ],
+    [
+     38.89711,
+     -77.02204
+    ],
+    [
+     38.89603,
+     -77.02204
+    ],
+    [
+     38.89603,
+     -77.0218
+    ],
+    [
+     38.89489,
+     -77.0218
+    ],
+    [
+     38.89487,
+     -77.02179
+    ],
+    [
+     38.89487,
+     -77.02137
+    ]
+   ],
+   "min": 6,
+   "km": 0.4
+  },
+  "walk:38.89044,-77.06972:38.8882,-77.0695": {
+   "line": [
+    [
+     38.89045,
+     -77.06995
+    ],
+    [
+     38.89045,
+     -77.06998
+    ],
+    [
+     38.89031,
+     -77.06997
+    ],
+    [
+     38.8902,
+     -77.06982
+    ],
+    [
+     38.8902,
+     -77.06963
+    ],
+    [
+     38.88977,
+     -77.06941
+    ],
+    [
+     38.88921,
+     -77.06948
+    ],
+    [
+     38.88885,
+     -77.06943
+    ],
+    [
+     38.88839,
+     -77.06925
+    ],
+    [
+     38.8882,
+     -77.06927
+    ]
+   ],
+   "min": 4,
+   "km": 0.3
+  },
+  "walk:38.8882,-77.0695:38.88458,-77.06308": {
+   "line": [
+    [
+     38.8882,
+     -77.06927
+    ],
+    [
+     38.88797,
+     -77.06922
+    ],
+    [
+     38.88796,
+     -77.0691
+    ],
+    [
+     38.88804,
+     -77.06836
+    ],
+    [
+     38.88803,
+     -77.06791
+    ],
+    [
+     38.888,
+     -77.06784
+    ],
+    [
+     38.88788,
+     -77.0678
+    ],
+    [
+     38.88794,
+     -77.06675
+    ],
+    [
+     38.8879,
+     -77.06648
+    ],
+    [
+     38.88779,
+     -77.06632
+    ],
+    [
+     38.88696,
+     -77.0658
+    ],
+    [
+     38.88626,
+     -77.06527
+    ],
+    [
+     38.88554,
+     -77.06489
+    ],
+    [
+     38.88546,
+     -77.06487
+    ],
+    [
+     38.88534,
+     -77.06494
+    ],
+    [
+     38.88511,
+     -77.06543
+    ],
+    [
+     38.88491,
+     -77.06573
+    ],
+    [
+     38.88484,
+     -77.06575
+    ],
+    [
+     38.88463,
+     -77.06577
+    ],
+    [
+     38.88436,
+     -77.06567
+    ],
+    [
+     38.88411,
+     -77.06541
+    ],
+    [
+     38.884,
+     -77.06512
+    ],
+    [
+     38.8845,
+     -77.06375
+    ],
+    [
+     38.88438,
+     -77.06367
+    ],
+    [
+     38.88459,
+     -77.06309
+    ]
+   ],
+   "min": 14,
+   "km": 1
+  },
+  "walk:38.88458,-77.06308:38.88153,-77.0715": {
+   "line": [
+    [
+     38.88459,
+     -77.06309
+    ],
+    [
+     38.88438,
+     -77.06367
+    ],
+    [
+     38.88426,
+     -77.0636
+    ],
+    [
+     38.88344,
+     -77.06584
+    ],
+    [
+     38.88322,
+     -77.06571
+    ],
+    [
+     38.88311,
+     -77.066
+    ],
+    [
+     38.88298,
+     -77.06594
+    ],
+    [
+     38.88288,
+     -77.06634
+    ],
+    [
+     38.88261,
+     -77.06663
+    ],
+    [
+     38.88249,
+     -77.06699
+    ],
+    [
+     38.88234,
+     -77.06719
+    ],
+    [
+     38.8823,
+     -77.06747
+    ],
+    [
+     38.88213,
+     -77.06772
+    ],
+    [
+     38.882,
+     -77.06767
+    ],
+    [
+     38.88174,
+     -77.06782
+    ],
+    [
+     38.88161,
+     -77.06795
+    ],
+    [
+     38.88098,
+     -77.06928
+    ],
+    [
+     38.88117,
+     -77.06962
+    ],
+    [
+     38.88145,
+     -77.06999
+    ],
+    [
+     38.8815,
+     -77.07012
+    ],
+    [
+     38.88152,
+     -77.07054
+    ],
+    [
+     38.8816,
+     -77.0707
+    ],
+    [
+     38.88147,
+     -77.07085
+    ],
+    [
+     38.88144,
+     -77.07103
+    ],
+    [
+     38.88147,
+     -77.07122
+    ],
+    [
+     38.88159,
+     -77.07136
+    ],
+    [
+     38.88155,
+     -77.07144
+    ]
+   ],
+   "min": 13,
+   "km": 1
+  },
+  "walk:38.88153,-77.0715:38.87639,-77.07222": {
+   "line": [
+    [
+     38.88155,
+     -77.07144
+    ],
+    [
+     38.88159,
+     -77.07136
+    ],
+    [
+     38.88145,
+     -77.07118
+    ],
+    [
+     38.88112,
+     -77.07142
+    ],
+    [
+     38.88108,
+     -77.07132
+    ],
+    [
+     38.8809,
+     -77.07139
+    ],
+    [
+     38.88077,
+     -77.07134
+    ],
+    [
+     38.88073,
+     -77.07127
+    ],
+    [
+     38.88045,
+     -77.07131
+    ],
+    [
+     38.88016,
+     -77.07141
+    ],
+    [
+     38.87987,
+     -77.07138
+    ],
+    [
+     38.87977,
+     -77.0714
+    ],
+    [
+     38.87971,
+     -77.07151
+    ],
+    [
+     38.87969,
+     -77.07177
+    ],
+    [
+     38.8798,
+     -77.07225
+    ],
+    [
+     38.87984,
+     -77.07281
+    ],
+    [
+     38.8798,
+     -77.07276
+    ],
+    [
+     38.87912,
+     -77.07283
+    ],
+    [
+     38.87872,
+     -77.07282
+    ],
+    [
+     38.87778,
+     -77.07289
+    ],
+    [
+     38.87768,
+     -77.07312
+    ],
+    [
+     38.87756,
+     -77.0731
+    ],
+    [
+     38.87746,
+     -77.07307
+    ],
+    [
+     38.87721,
+     -77.07285
+    ],
+    [
+     38.87709,
+     -77.07282
+    ],
+    [
+     38.87702,
+     -77.07253
+    ],
+    [
+     38.87687,
+     -77.07235
+    ],
+    [
+     38.87668,
+     -77.07225
+    ],
+    [
+     38.87662,
+     -77.07225
+    ],
+    [
+     38.87662,
+     -77.07237
+    ],
+    [
+     38.8766,
+     -77.07233
+    ],
+    [
+     38.8764,
+     -77.07235
+    ]
+   ],
+   "min": 11,
+   "km": 0.8
+  },
+  "walk:38.87639,-77.07222:38.88215,-77.07352": {
+   "line": [
+    [
+     38.8764,
+     -77.07235
+    ],
+    [
+     38.87662,
+     -77.07237
+    ],
+    [
+     38.87662,
+     -77.07225
+    ],
+    [
+     38.8768,
+     -77.07231
+    ],
+    [
+     38.87698,
+     -77.07246
+    ],
+    [
+     38.87709,
+     -77.07282
+    ],
+    [
+     38.87756,
+     -77.0731
+    ],
+    [
+     38.87768,
+     -77.07312
+    ],
+    [
+     38.87778,
+     -77.07289
+    ],
+    [
+     38.8798,
+     -77.07276
+    ],
+    [
+     38.87987,
+     -77.07285
+    ],
+    [
+     38.88014,
+     -77.07286
+    ],
+    [
+     38.88013,
+     -77.07314
+    ],
+    [
+     38.88064,
+     -77.07317
+    ],
+    [
+     38.88069,
+     -77.07339
+    ],
+    [
+     38.88097,
+     -77.07319
+    ],
+    [
+     38.88117,
+     -77.07317
+    ],
+    [
+     38.88175,
+     -77.0734
+    ],
+    [
+     38.88214,
+     -77.07342
+    ]
+   ],
+   "min": 10,
+   "km": 0.8
+  },
+  "walk:38.87057,-77.05924:38.86322,-77.06072": {
+   "line": [
+    [
+     38.87051,
+     -77.0592
+    ],
+    [
+     38.87062,
+     -77.05891
+    ],
+    [
+     38.86992,
+     -77.05906
+    ],
+    [
+     38.8698,
+     -77.05943
+    ],
+    [
+     38.86937,
+     -77.05963
+    ],
+    [
+     38.86929,
+     -77.05959
+    ],
+    [
+     38.8679,
+     -77.05622
+    ],
+    [
+     38.8678,
+     -77.05629
+    ],
+    [
+     38.86767,
+     -77.05608
+    ],
+    [
+     38.86719,
+     -77.05613
+    ],
+    [
+     38.86688,
+     -77.0563
+    ],
+    [
+     38.86503,
+     -77.05686
+    ],
+    [
+     38.86468,
+     -77.05759
+    ],
+    [
+     38.8638,
+     -77.05783
+    ],
+    [
+     38.86382,
+     -77.05799
+    ],
+    [
+     38.86327,
+     -77.05813
+    ],
+    [
+     38.86333,
+     -77.05852
+    ],
+    [
+     38.86323,
+     -77.05872
+    ],
+    [
+     38.86329,
+     -77.05908
+    ],
+    [
+     38.86317,
+     -77.05911
+    ],
+    [
+     38.86326,
+     -77.05965
+    ],
+    [
+     38.86314,
+     -77.05968
+    ],
+    [
+     38.86313,
+     -77.0599
+    ],
+    [
+     38.863,
+     -77.06001
+    ],
+    [
+     38.86303,
+     -77.06028
+    ],
+    [
+     38.86294,
+     -77.0603
+    ],
+    [
+     38.86298,
+     -77.06076
+    ]
+   ],
+   "min": 19,
+   "km": 1.4
+  },
+  "car:38.89678,-77.04869:38.91139,-77.44417": {
+   "line": [
+    [
+     38.89678,
+     -77.04887
+    ],
+    [
+     38.89835,
+     -77.05013
+    ],
+    [
+     38.8923,
+     -77.0503
+    ],
+    [
+     38.8941,
+     -77.0535
+    ],
+    [
+     38.89177,
+     -77.06379
+    ],
+    [
+     38.8986,
+     -77.07058
+    ],
+    [
+     38.89677,
+     -77.08234
+    ],
+    [
+     38.89768,
+     -77.09498
+    ],
+    [
+     38.89115,
+     -77.10287
+    ],
+    [
+     38.8873,
+     -77.11672
+    ],
+    [
+     38.88037,
+     -77.12525
+    ],
+    [
+     38.87941,
+     -77.13545
+    ],
+    [
+     38.88727,
+     -77.15981
+    ],
+    [
+     38.89623,
+     -77.17229
+    ],
+    [
+     38.90141,
+     -77.19061
+    ],
+    [
+     38.88898,
+     -77.21455
+    ],
+    [
+     38.88081,
+     -77.23721
+    ],
+    [
+     38.87772,
+     -77.27389
+    ],
+    [
+     38.87059,
+     -77.30044
+    ],
+    [
+     38.86366,
+     -77.33945
+    ],
+    [
+     38.86354,
+     -77.34982
+    ],
+    [
+     38.89636,
+     -77.43603
+    ],
+    [
+     38.90032,
+     -77.43703
+    ],
+    [
+     38.91631,
+     -77.42871
+    ],
+    [
+     38.91533,
+     -77.43927
+    ],
+    [
+     38.91105,
+     -77.44072
+    ],
+    [
+     38.91119,
+     -77.44267
+    ]
+   ],
+   "min": 43,
+   "km": 42.6
+  },
+  "car:38.91139,-77.44417:38.88321,-77.44473": {
+   "line": [
+    [
+     38.91119,
+     -77.44267
+    ],
+    [
+     38.91105,
+     -77.44049
+    ],
+    [
+     38.91326,
+     -77.44045
+    ],
+    [
+     38.91438,
+     -77.44004
+    ],
+    [
+     38.91506,
+     -77.43925
+    ],
+    [
+     38.91556,
+     -77.43772
+    ],
+    [
+     38.91525,
+     -77.433
+    ],
+    [
+     38.91283,
+     -77.43121
+    ],
+    [
+     38.90862,
+     -77.43228
+    ],
+    [
+     38.90587,
+     -77.43376
+    ],
+    [
+     38.88931,
+     -77.44498
+    ],
+    [
+     38.88665,
+     -77.44724
+    ],
+    [
+     38.88573,
+     -77.44695
+    ],
+    [
+     38.88515,
+     -77.44493
+    ],
+    [
+     38.88521,
+     -77.44352
+    ],
+    [
+     38.88411,
+     -77.44343
+    ],
+    [
+     38.8839,
+     -77.44383
+    ],
+    [
+     38.88292,
+     -77.44396
+    ],
+    [
+     38.88293,
+     -77.44477
+    ]
+   ],
+   "min": 9,
+   "km": 5.6
+  },
+  "car:38.88321,-77.44473:38.90806,-77.43222": {
+   "line": [
+    [
+     38.88293,
+     -77.44477
+    ],
+    [
+     38.88292,
+     -77.44396
+    ],
+    [
+     38.88382,
+     -77.44384
+    ],
+    [
+     38.88379,
+     -77.4435
+    ],
+    [
+     38.88411,
+     -77.44343
+    ],
+    [
+     38.88535,
+     -77.44348
+    ],
+    [
+     38.88531,
+     -77.44497
+    ],
+    [
+     38.88581,
+     -77.44624
+    ],
+    [
+     38.88799,
+     -77.44542
+    ],
+    [
+     38.90513,
+     -77.43394
+    ],
+    [
+     38.90807,
+     -77.43227
+    ]
+   ],
+   "min": 4,
+   "km": 3.4
+  },
+  "car:38.90806,-77.43222:38.93786,-77.40567": {
+   "line": [
+    [
+     38.90807,
+     -77.43227
+    ],
+    [
+     38.91274,
+     -77.43031
+    ],
+    [
+     38.91387,
+     -77.42864
+    ],
+    [
+     38.91477,
+     -77.42794
+    ],
+    [
+     38.91491,
+     -77.42419
+    ],
+    [
+     38.91563,
+     -77.42327
+    ],
+    [
+     38.91689,
+     -77.42269
+    ],
+    [
+     38.91542,
+     -77.42008
+    ],
+    [
+     38.92735,
+     -77.41536
+    ],
+    [
+     38.93073,
+     -77.4147
+    ],
+    [
+     38.93534,
+     -77.41316
+    ],
+    [
+     38.93704,
+     -77.41301
+    ],
+    [
+     38.93633,
+     -77.41066
+    ],
+    [
+     38.93426,
+     -77.40641
+    ],
+    [
+     38.93252,
+     -77.40416
+    ],
+    [
+     38.93509,
+     -77.39974
+    ],
+    [
+     38.93614,
+     -77.40048
+    ],
+    [
+     38.93811,
+     -77.40089
+    ],
+    [
+     38.93758,
+     -77.40246
+    ],
+    [
+     38.93768,
+     -77.40332
+    ]
+   ],
+   "min": 9,
+   "km": 6.2
+  },
+  "car:38.89678,-77.04869:38.92744,-77.07028": {
+   "line": [
+    [
+     38.89678,
+     -77.04887
+    ],
+    [
+     38.90964,
+     -77.0488
+    ],
+    [
+     38.90964,
+     -77.04953
+    ],
+    [
+     38.91405,
+     -77.05479
+    ],
+    [
+     38.91578,
+     -77.05758
+    ],
+    [
+     38.91638,
+     -77.05779
+    ],
+    [
+     38.91703,
+     -77.05731
+    ],
+    [
+     38.92115,
+     -77.06293
+    ],
+    [
+     38.92272,
+     -77.06366
+    ],
+    [
+     38.92358,
+     -77.06447
+    ],
+    [
+     38.92416,
+     -77.06563
+    ],
+    [
+     38.9246,
+     -77.06763
+    ],
+    [
+     38.92694,
+     -77.07089
+    ],
+    [
+     38.92753,
+     -77.07088
+    ],
+    [
+     38.92753,
+     -77.07028
+    ]
+   ],
+   "min": 7,
+   "km": 4.4
+  },
+  "walk:38.92744,-77.07028:38.9249,-77.0686": {
+   "line": [
+    [
+     38.92744,
+     -77.07028
+    ],
+    [
+     38.92744,
+     -77.07081
+    ],
+    [
+     38.92679,
+     -77.07081
+    ],
+    [
+     38.92603,
+     -77.06979
+    ],
+    [
+     38.92512,
+     -77.06979
+    ],
+    [
+     38.92512,
+     -77.06947
+    ],
+    [
+     38.92508,
+     -77.06938
+    ],
+    [
+     38.92476,
+     -77.06898
+    ],
+    [
+     38.92476,
+     -77.0686
+    ]
+   ],
+   "min": 6,
+   "km": 0.5
+  },
+  "walk:38.9249,-77.0686:38.93056,-77.07083": {
+   "line": [
+    [
+     38.92476,
+     -77.0686
+    ],
+    [
+     38.92476,
+     -77.06898
+    ],
+    [
+     38.92508,
+     -77.06938
+    ],
+    [
+     38.92512,
+     -77.06979
+    ],
+    [
+     38.92603,
+     -77.06979
+    ],
+    [
+     38.92679,
+     -77.07081
+    ],
+    [
+     38.92703,
+     -77.07081
+    ],
+    [
+     38.92836,
+     -77.07261
+    ],
+    [
+     38.92875,
+     -77.07212
+    ],
+    [
+     38.92881,
+     -77.07221
+    ],
+    [
+     38.92933,
+     -77.07221
+    ],
+    [
+     38.92947,
+     -77.07191
+    ],
+    [
+     38.93001,
+     -77.07207
+    ],
+    [
+     38.93054,
+     -77.07195
+    ],
+    [
+     38.93068,
+     -77.07182
+    ],
+    [
+     38.93098,
+     -77.07082
+    ],
+    [
+     38.93109,
+     -77.07064
+    ],
+    [
+     38.93099,
+     -77.0704
+    ],
+    [
+     38.93087,
+     -77.07042
+    ],
+    [
+     38.93086,
+     -77.07053
+    ]
+   ],
+   "min": 14,
+   "km": 1.1
+  },
+  "walk:38.93056,-77.07083:38.9142,-77.0633": {
+   "line": [
+    [
+     38.93086,
+     -77.07053
+    ],
+    [
+     38.93099,
+     -77.0704
+    ],
+    [
+     38.93109,
+     -77.07064
+    ],
+    [
+     38.93068,
+     -77.07182
+    ],
+    [
+     38.93001,
+     -77.07207
+    ],
+    [
+     38.92977,
+     -77.07285
+    ],
+    [
+     38.92869,
+     -77.07304
+    ],
+    [
+     38.9229,
+     -77.07298
+    ],
+    [
+     38.92023,
+     -77.07136
+    ],
+    [
+     38.91606,
+     -77.06787
+    ],
+    [
+     38.9138,
+     -77.06661
+    ],
+    [
+     38.91374,
+     -77.06443
+    ],
+    [
+     38.91361,
+     -77.06388
+    ],
+    [
+     38.91393,
+     -77.06376
+    ],
+    [
+     38.91392,
+     -77.06336
+    ]
+   ],
+   "min": 34,
+   "km": 2.6
+  },
+  "walk:38.9142,-77.0633:38.90468,-77.06263": {
+   "line": [
+    [
+     38.91392,
+     -77.06336
+    ],
+    [
+     38.91382,
+     -77.06312
+    ],
+    [
+     38.91339,
+     -77.06312
+    ],
+    [
+     38.91335,
+     -77.06301
+    ],
+    [
+     38.91316,
+     -77.06302
+    ],
+    [
+     38.90931,
+     -77.06135
+    ],
+    [
+     38.90854,
+     -77.06117
+    ],
+    [
+     38.90852,
+     -77.06132
+    ],
+    [
+     38.90846,
+     -77.06134
+    ],
+    [
+     38.9053,
+     -77.06125
+    ],
+    [
+     38.90528,
+     -77.06264
+    ],
+    [
+     38.90468,
+     -77.06268
+    ]
+   ],
+   "min": 16,
+   "km": 1.2
+  },
+  "walk:38.90468,-77.06263:38.90487,-77.06404": {
+   "line": [
+    [
+     38.90468,
+     -77.06268
+    ],
+    [
+     38.90507,
+     -77.06269
+    ],
+    [
+     38.90506,
+     -77.06404
+    ]
+   ],
+   "min": 2,
+   "km": 0.2
+  },
+  "walk:38.8975,-77.0181:38.89111,-77.03278": {
+   "line": [
+    [
+     38.89742,
+     -77.0181
+    ],
+    [
+     38.89744,
+     -77.01882
+    ],
+    [
+     38.89606,
+     -77.0188
+    ],
+    [
+     38.89603,
+     -77.01904
+    ],
+    [
+     38.89491,
+     -77.01903
+    ],
+    [
+     38.89475,
+     -77.01919
+    ],
+    [
+     38.89398,
+     -77.02203
+    ],
+    [
+     38.89322,
+     -77.02212
+    ],
+    [
+     38.89224,
+     -77.0221
+    ],
+    [
+     38.89226,
+     -77.0258
+    ],
+    [
+     38.89191,
+     -77.02593
+    ],
+    [
+     38.89196,
+     -77.02825
+    ],
+    [
+     38.89192,
+     -77.02828
+    ],
+    [
+     38.89191,
+     -77.03151
+    ],
+    [
+     38.89197,
+     -77.03208
+    ],
+    [
+     38.89153,
+     -77.03309
+    ],
+    [
+     38.89139,
+     -77.03321
+    ],
+    [
+     38.89139,
+     -77.0331
+    ],
+    [
+     38.8911,
+     -77.03309
+    ]
+   ],
+   "min": 25,
+   "km": 1.9
+  },
+  "walk:38.89111,-77.03278:38.89538,-77.02214": {
+   "line": [
+    [
+     38.8911,
+     -77.03309
+    ],
+    [
+     38.89139,
+     -77.0331
+    ],
+    [
+     38.89139,
+     -77.03321
+    ],
+    [
+     38.89153,
+     -77.03309
+    ],
+    [
+     38.89197,
+     -77.03208
+    ],
+    [
+     38.89191,
+     -77.03151
+    ],
+    [
+     38.89192,
+     -77.02828
+    ],
+    [
+     38.89196,
+     -77.02825
+    ],
+    [
+     38.89191,
+     -77.02593
+    ],
+    [
+     38.89226,
+     -77.0258
+    ],
+    [
+     38.89224,
+     -77.0221
+    ],
+    [
+     38.89538,
+     -77.02204
+    ]
+   ],
+   "min": 19,
+   "km": 1.4
+  },
+  "walk:38.89678,-77.04869:38.8944,-77.0484": {
+   "line": [
+    [
+     38.89678,
+     -77.04878
+    ],
+    [
+     38.89659,
+     -77.04877
+    ],
+    [
+     38.89654,
+     -77.0487
+    ],
+    [
+     38.89611,
+     -77.0479
+    ],
+    [
+     38.89607,
+     -77.04776
+    ],
+    [
+     38.89593,
+     -77.04758
+    ],
+    [
+     38.89556,
+     -77.04685
+    ],
+    [
+     38.89556,
+     -77.04681
+    ],
+    [
+     38.89361,
+     -77.04679
+    ],
+    [
+     38.8936,
+     -77.04826
+    ],
+    [
+     38.89374,
+     -77.04826
+    ]
+   ],
+   "min": 8,
+   "km": 0.6
+  },
+  "car:38.8944,-77.0484:38.94365,-77.05265": {
+   "line": [
+    [
+     38.89374,
+     -77.04826
+    ],
+    [
+     38.89354,
+     -77.05014
+    ],
+    [
+     38.90188,
+     -77.05011
+    ],
+    [
+     38.90393,
+     -77.04881
+    ],
+    [
+     38.90964,
+     -77.0488
+    ],
+    [
+     38.90964,
+     -77.04953
+    ],
+    [
+     38.91258,
+     -77.05293
+    ],
+    [
+     38.91522,
+     -77.05753
+    ],
+    [
+     38.91642,
+     -77.05839
+    ],
+    [
+     38.91791,
+     -77.05753
+    ],
+    [
+     38.92039,
+     -77.05174
+    ],
+    [
+     38.92432,
+     -77.04833
+    ],
+    [
+     38.92784,
+     -77.04353
+    ],
+    [
+     38.92967,
+     -77.04408
+    ],
+    [
+     38.93119,
+     -77.04548
+    ],
+    [
+     38.93497,
+     -77.04544
+    ],
+    [
+     38.93618,
+     -77.04615
+    ],
+    [
+     38.9409,
+     -77.05288
+    ],
+    [
+     38.94071,
+     -77.05495
+    ],
+    [
+     38.94235,
+     -77.05408
+    ],
+    [
+     38.94365,
+     -77.05445
+    ],
+    [
+     38.94376,
+     -77.05268
+    ]
+   ],
+   "min": 13,
+   "km": 7.6
+  },
+  "car:38.94365,-77.05265:38.90645,-77.0253": {
+   "line": [
+    [
+     38.94376,
+     -77.05268
+    ],
+    [
+     38.94408,
+     -77.05276
+    ],
+    [
+     38.94365,
+     -77.05445
+    ],
+    [
+     38.94235,
+     -77.05408
+    ],
+    [
+     38.94063,
+     -77.05501
+    ],
+    [
+     38.94074,
+     -77.05284
+    ],
+    [
+     38.9385,
+     -77.04999
+    ],
+    [
+     38.93755,
+     -77.04785
+    ],
+    [
+     38.93654,
+     -77.04694
+    ],
+    [
+     38.93621,
+     -77.04618
+    ],
+    [
+     38.93524,
+     -77.04554
+    ],
+    [
+     38.93318,
+     -77.04541
+    ],
+    [
+     38.93236,
+     -77.04312
+    ],
+    [
+     38.93259,
+     -77.03899
+    ],
+    [
+     38.92873,
+     -77.03735
+    ],
+    [
+     38.92863,
+     -77.02971
+    ],
+    [
+     38.91057,
+     -77.02962
+    ],
+    [
+     38.90949,
+     -77.03031
+    ],
+    [
+     38.90857,
+     -77.02963
+    ],
+    [
+     38.90858,
+     -77.02599
+    ],
+    [
+     38.90612,
+     -77.02598
+    ],
+    [
+     38.90612,
+     -77.0253
+    ],
+    [
+     38.90645,
+     -77.02531
+    ]
+   ],
+   "min": 13,
+   "km": 6.5
+  }
+ }
+}
