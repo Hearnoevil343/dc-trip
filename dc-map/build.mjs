@@ -78,7 +78,7 @@ for (const p of all) {
 }
 // a stop marked same: '<key>' is a return to an earlier stop (or 'hotel'): same pin, no new marker
 for (const p of all.filter(x => x.same)) {
-  const src = p.same === 'hotel' ? hotel : all.find(x => x.key === p.same);
+  const src = p.same === 'hotel' ? hotel : p.same === 'dca' ? dca : all.find(x => x.key === p.same);
   if (!src) { failed.push(p.name + ' [same: ' + p.same + ']'); continue; }
   p.ll = src.ll; p.thumbUrl = null; p.sameName = src.name.split(' (')[0];
 }
@@ -161,18 +161,42 @@ for (const p of all.filter(x => x.layer === 'day' && !x.same)) {
 
 // ---------- page
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48);
-const P = all.map(p => ({ id: slug(p.layer + '-' + (p.day || '') + '-' + p.name), layer: p.layer, name: p.name, blurb: p.blurb, status: p.status || '', ll: p.ll, img: p.img || null, day: p.day || null, n: p.n || null, t: p.t || null, group: p.group || null, city: p.city || null, near: p.near || null, legMin: p.legMin ?? null, legKm: p.legKm ?? null, mode: p.mode || null, same: p.sameName || null, opt: !!p.opt, again: p.again || null }));
+const P = all.map(p => ({ id: slug(p.layer + '-' + (p.day ? p.day + '-' + p.n + '-' : '') + p.name), layer: p.layer, name: p.name, blurb: p.blurb, status: p.status || '', ll: p.ll, img: p.img || null, day: p.day || null, n: p.n || null, t: p.t || null, group: p.group || null, city: p.city || null, near: p.near || null, legMin: p.legMin ?? null, legKm: p.legKm ?? null, mode: p.mode || null, same: p.sameName || null, opt: !!p.opt, again: p.again || null }));
 const ids = new Set(); for (const p of P) { if (ids.has(p.id)) { console.error('DUPLICATE ID ' + p.id); process.exit(1); } ids.add(p.id); }
 const D = DAYS.map(({ stops, ...d }) => d);
 const G = IDEAS.map(g => ({ name: g.name, color: g.color, note: g.note || '' }));
 const data = `const TRIP=${JSON.stringify(TRIP)};const P=${JSON.stringify(P)};const D=${JSON.stringify(D)};const G=${JSON.stringify(G)};const BOOK=${JSON.stringify(BOOK)};const LEGS=${JSON.stringify(legs)};`;
 const lf = f => readFileSync(join(DIR, 'vendor', f), 'utf8');
 let html = readFileSync(join(DIR, 'page.html'), 'utf8');
-for (const [k, v] of [['/*LEAFLET_CSS*/', lf('leaflet.css')], ['/*LEAFLET_JS*/', lf('leaflet.js')], ['/*DATA*/', data]]) {
+// the layer-switch icons, inlined like the rest (the CSS points at images/ next to it)
+const css = lf('leaflet.css').replace(/url\(images\/(layers(?:-2x)?\.png)\)/g, (_, f) => 'url(data:image/png;base64,' + readFileSync(join(DIR, 'vendor', 'images', f)).toString('base64') + ')');
+for (const [k, v] of [['/*LEAFLET_CSS*/', css],['/*LEAFLET_JS*/', lf('leaflet.js')], ['/*DATA*/', data]]) {
   if (!html.includes(k)) throw new Error('page.html has no ' + k);
   html = html.replace(k, () => v); // a function, so the $ signs in Leaflet are not read as replace patterns
 }
 writeFileSync(OUT, html);
 console.log(`${P.length} places (${P.filter(p => p.img).length} with photos), ${legs.length} legs. Wrote ${OUT} (${(html.length / 1024).toFixed(0)} KB)`);
+// ---------- the written plan, from the same data, so the app and the document cannot disagree
+const hm = s => { let [h, m] = s.split(':').map(Number); const ap = h >= 12 && h < 24 ? 'PM' : 'AM'; h = h % 12 || 12; return [h + ':' + String(m).padStart(2, '0'), ap]; };
+const fmt = t => { if (!t) return ''; const [a, b] = t.split('-'); const A = hm(a); if (!b) return A.join(' '); const B = hm(b); return A[1] === B[1] ? `${A[0]}-${B[0]} ${B[1]}` : `${A.join(' ')}-${B.join(' ')}`; };
+const legTxt = p => ({ walk: p.legMin ? `${p.legMin} min walk` : 'walk', car: p.legMin ? `rideshare, about ${p.legMin + 3} min` : 'rideshare', metro: 'Metro', tram: 'cemetery tram', train: 'Amtrak' })[p.mode] || '';
+const md = [`# ${TRIP.title}`, '', TRIP.who, '',
+  'The app (`index.html`, or the Android app) holds the same plan with the map, photos and directions. This file is generated from `dc-map/places.mjs` by `dc-map/build.mjs`: edit the data, not this file.', '',
+  '## Keep these whole', '', ...TRIP.protect.map(x => `- ${x}`), '',
+  '## Book and buy, in this order', '', '| When | What | How |', '|---|---|---|',
+  ...BOOK.map(b => `| ${b.when} | ${b.what} | ${b.how}${b.link ? ` [${b.linkText || 'link'}](${b.link})` : ''} |`), '',
+  '## Good to know', '', ...TRIP.know.map(x => `- ${x}`), ''];
+for (const d of DAYS) {
+  md.push(`## ${d.label}: ${d.theme}`, '', `*${d.move}*`, '');
+  if (d.intro) md.push(d.intro, '');
+  md.push('| Time | Stop | Getting there | Note |', '|---|---|---|---|');
+  for (const p of all.filter(x => x.layer === 'day' && x.day === d.key)) md.push(`| ${fmt(p.t)} | **${p.name}**${p.opt ? ' (optional)' : ''} | ${legTxt(p)} | ${p.blurb}${p.status === 'confirm' ? ' [confirm]' : ''} |`);
+  md.push('');
+  if (d.notes) md.push('If plans change:', '', ...d.notes.map(x => `- ${x}`), '');
+}
+md.push('## Not checked', '', ...TRIP.unchecked.map(x => `- ${x}`), '', `Marks: ${TRIP.marks}`, '',
+  'Where you have been, what you missed and about 60 ideas by theme are in the app (Been and Ideas tabs). Hours sources: `research/checks-2026-12-11.md`; train fares and the day-choice math: `research/planning-notes-nov10-dec9.md`.', '');
+writeFileSync(join(DIR, '..', 'dc-2026-12-itinerary.md'), md.join('\n'));
+console.log('Wrote dc-2026-12-itinerary.md');
 if (warn.length) console.log('TIME CHECK:\n  ' + warn.join('\n  '));
 else console.log('TIME CHECK: every gap covers its travel time');

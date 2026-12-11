@@ -66,7 +66,7 @@ tr.go{cursor:pointer}
 .legend i{display:inline-block;width:24px;border-top:3px solid #555;vertical-align:middle;margin-right:5px}
 .legend i.dash{border-top-style:dashed}
 </style></head><body>
-<header><b>DC Trip</b><span class="sub">Dec 17-23, 2026 · Baltimore and Philadelphia Mon</span><button id="me" title="Where am I">Where am I</button><button id="big" title="Bigger map">Map +</button></header>
+<header><b>DC Trip</b><span class="sub">Dec 17-23, 2026</span><button id="me" title="Where am I">Where am I</button><button id="big" title="Bigger map">Map +</button></header>
 <div id="map"></div>
 <nav id="tabs"></nav>
 <main id="panel"></main>
@@ -131,7 +131,7 @@ const groupOf=p=>p.layer==='day'?layers['day-'+p.day]:p.layer==='idea'?layers['i
 P.forEach(p=>{
  if(p.same)return;
  const m=L.marker(p.ll,{icon:icon(p),zIndexOffset:p.layer==='day'?1000:p.layer==='base'?1100:p.layer==='missed'?600:400})
-  .bindPopup(()=>popup(p),{maxWidth:280,maxHeight:360,autoPanPadding:[20,20]}).bindTooltip(p.name.split(' (')[0],{direction:'top',offset:[0,-10]});
+  .bindPopup(()=>popup(p),{maxWidth:280,maxHeight:Math.max(200,Math.min(380,$('#map').clientHeight-70)),autoPanPadding:[20,20]}).bindTooltip(p.name.split(' (')[0],{direction:'top',offset:[0,-10]});
  const g=groupOf(p);m.addTo(g||map);markers[p.id]=m;
 });
 L.control.layers({'Streets':streets,'Satellite':sat},overlays,{collapsed:true}).addTo(map);
@@ -145,7 +145,8 @@ map.getContainer().addEventListener('click',e=>{
  restyle(P.find(p=>p.id===id));if(cur==='picks')show('picks');
 });
 const B=pts=>L.latLngBounds(pts);
-const fit=pts=>{if(pts.length)map.fitBounds(B(pts),{padding:[28,28],maxZoom:16})};
+let lastFit=null;const fit=pts=>{if(!pts.length)return;lastFit=B(pts);map.invalidateSize();map.fitBounds(lastFit,{padding:[28,28],maxZoom:16,animate:false})};
+const fitBox=b=>{lastFit=L.latLngBounds(b);map.invalidateSize();map.fitBounds(lastFit,{padding:[20,20],animate:false})};
 const DC_BOX=[[38.80,-77.48],[38.96,-77.00]];
 function only(keys){Object.entries(layers).forEach(([k,g])=>{const on=keys.includes(k)||keys.some(x=>x.endsWith('*')&&k.startsWith(x.slice(0,-1)));on?g.addTo(map):map.removeLayer(g)})}
 function focus(id){
@@ -171,7 +172,7 @@ function placeRow(p){
 }
 const R={
  week(){
-  only(D.map(d=>'day-'+d.key));fit(P.filter(p=>(p.layer==='day'||p.layer==='base')&&p.ll[0]<39.0&&p.ll[1]<-77.0).map(p=>p.ll));
+  only(D.map(d=>'day-'+d.key));fit(P.filter(p=>(p.layer==='day'||p.layer==='base')&&p.ll[0]<38.97&&p.ll[1]>-77.2).map(p=>p.ll));
   return '<h2>'+esc(TRIP.title)+'</h2><p class="muted">'+esc(TRIP.who)+'</p>'+
   '<table>'+D.map(d=>'<tr class="go" data-go="'+d.key+'"><td style="white-space:nowrap"><b style="color:'+d.color+'">'+esc(d.short)+'</b></td><td>'+esc(d.theme)+'<br><span class="muted small">'+esc(d.move)+'</span></td></tr>').join('')+'</table>'+
   '<h3>Keep these whole</h3><ul>'+TRIP.protect.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>'+
@@ -183,7 +184,7 @@ const R={
  day(d){
   const ps=P.filter(p=>p.day===d.key);
   only(['day-'+d.key].concat(d.key==='mon'?['monopt']:[]));
-  fit(ps.filter(p=>d.key!=='mon'||true).map(p=>p.ll).concat(d.key!=='mon'?[]:[]));
+  d.zoom?fitBox(d.zoom[d.zoom.length-1].box):fit(ps.map(p=>p.ll));
   return '<h2 style="color:'+d.color+'">'+esc(d.label)+'</h2><p><b>'+esc(d.theme)+'</b></p><p class="muted small">'+esc(d.move)+'</p>'+
   (d.zoom?'<p>'+d.zoom.map(z=>'<button class="btn" data-fit="'+esc(JSON.stringify(z.box))+'">'+esc(z.name)+'</button>').join('')+'</p>':'')+
   (d.intro?'<div class="note">'+esc(d.intro)+'</div>':'')+
@@ -197,12 +198,12 @@ const R={
   BOOK.map(b=>'<div class="book'+(booked[b.id]?' done':'')+'"><input type="checkbox" data-book="'+b.id+'"'+(booked[b.id]?' checked':'')+'><div class="t"><b>'+esc(b.what)+'</b><br><span class="small"><b>'+esc(b.when)+'.</b> '+esc(b.how)+'</span>'+(b.link?'<br><a target="_blank" rel="noopener" href="'+esc(b.link)+'">'+esc(b.linkText||'Open the booking page')+'</a>':'')+'</div></div>').join('');
  },
  been(){
-  only(['been','missed']);fit(P.filter(p=>p.layer==='been'||p.layer==='missed').filter(p=>p.ll[0]<38.95&&p.ll[1]>-77.2).map(p=>p.ll));
+  only(['been','missed']);fit(P.filter(p=>p.layer==='been'||p.layer==='missed').filter(p=>p.ll[0]<38.95&&p.ll[0]>38.8&&p.ll[1]>-77.2).map(p=>p.ll));
   return '<h2>Where you have been</h2><p class="muted small">'+esc(TRIP.beenNote)+'</p>'+P.filter(p=>p.layer==='been').map(placeRow).join('')+
   '<h3>What you missed last time</h3><p class="muted small">Cut from the Sept 30 plan for time.</p>'+P.filter(p=>p.layer==='missed').map(placeRow).join('');
  },
  ideas(){
-  only(['idea-*']);map.fitBounds(DC_BOX);
+  only(['idea-*']);fitBox(DC_BOX);
   return '<h2>Ideas</h2><p class="muted small">Not in the plan: options if a day opens up or the weather turns. Tap one to see it on the map; Must, Maybe and Skip in its pin collect under Picks.</p>'+
   G.map(g=>'<h3><span class="dot" style="background:'+g.color+'"></span>'+esc(g.name)+'</h3>'+(g.note?'<p class="small muted">'+esc(g.note)+'</p>':'')+P.filter(p=>p.group===g.name).map(placeRow).join('')).join('');
  },
@@ -223,7 +224,7 @@ function show(k){
 $('#tabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(b)show(b.dataset.tab)};
 $('#panel').addEventListener('click',async e=>{
  const go=e.target.closest('[data-go]');if(go)return show(go.dataset.go);
- const f=e.target.closest('[data-fit]');if(f)return map.fitBounds(JSON.parse(f.dataset.fit),{padding:[20,20]});
+ const f=e.target.closest('[data-fit]');if(f)return fitBox(JSON.parse(f.dataset.fit));
  const r=e.target.closest('.row[data-id]');if(r)return focus(r.dataset.id);
  const c=e.target.closest('[data-book]');if(c){c.checked?booked[c.dataset.book]=1:delete booked[c.dataset.book];store('dc26book',booked);c.closest('.book').classList.toggle('done',c.checked);return}
  if(e.target.id==='copy'){const t=['must','maybe','skip'].map(k=>{const xs=P.filter(p=>picks[p.id]===k);return xs.length?k.toUpperCase()+': '+xs.map(p=>p.name+' ('+where(p)+')').join('; '):''}).filter(Boolean).join('\n')||'No picks yet';
@@ -247,7 +248,8 @@ P.forEach(restyle);
 // open on today's tab during the trip, else the week (or the tab in the address)
 const today=new Date(),iso=today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0');
 const h=location.hash.slice(1);
-map.fitBounds(DC_BOX);
+map.fitBounds(DC_BOX,{animate:false});
 show(TABS.some(t=>t[0]===h)?h:(D.find(d=>d.date===iso)||{}).key||'week');
-addEventListener('load',()=>map.invalidateSize());addEventListener('resize',()=>map.invalidateSize());
+addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(k!==cur&&TABS.some(t=>t[0]===k))show(k)});
+addEventListener('load',()=>{map.invalidateSize();if(lastFit)map.fitBounds(lastFit,{padding:[24,24],maxZoom:16,animate:false})});addEventListener('resize',()=>map.invalidateSize());
 </script></body></html>

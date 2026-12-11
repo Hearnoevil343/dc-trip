@@ -1,283 +1,192 @@
-# Washington, D.C. — December 17–23, 2026
+# DC, Thursday Dec 17 to Wednesday Dec 23, 2026
 
-Built around what you asked for: unusual museums and historic places, the two cathedrals, the Russian imperial collection, a proper chocolate stop for your son, some shopping, and one Michelin-starred dinner.
+You and your son. Hotel Hive, 2224 F St NW, Foggy Bottom (Foggy Bottom-GWU Metro, 5 min walk). Fly in Thu 1:54 PM from Tampa, out Wed 8:20 AM.
 
-Left out on purpose: last year's repeats (the Mall monuments, the main Air and Space, Natural History, American History, the Archives, the Spy Museum, Mount Vernon) and the Zoo, Arboretum and Kennedy Center.
+The app (`index.html`, or the Android app) holds the same plan with the map, photos and directions. This file is generated from `dc-map/places.mjs` by `dc-map/build.mjs`: edit the data, not this file.
 
-**How to read it.** Each day has two or three main stops and runs in one direction, so you never double back. A stop marked *(optional)* can be dropped without breaking the day. Sunset is about 4:50 PM, so outdoor stops sit early.
+## Keep these whole
 
-**Protect these four:** Saturday's chocolate stop, Sunday's liturgy, Hillwood, and the Dabney dinner. Everything else can shrink.
+- Mon: the three Amtrak trains (Baltimore, Philadelphia, home). Book them first.
+- Sat: River-Sea Chocolates, the tasting or kids class.
+- Sun: the Divine Liturgy at Saint Sophia, 9:30 AM.
+- Tue: Hillwood, the National Cathedral and dinner at the Dabney.
 
-Marks: **[checked]** = I read it on the official page on November 10, 2026. **[confirm]** = carried from the first draft or from memory; check before you rely on it.
-
----
-
-## Book these, in this order
+## Book and buy, in this order
 
 | When | What | How |
 |---|---|---|
-| Now | **The Dabney**, Tue Dec 22, 5:30 or 6:00 PM | Resy. Open Tue–Thu 5:30–9:30 PM; closed Dec 24–26 **[checked]**. |
-| Now | **National Museum of American Diplomacy**, Tue Dec 22, 10:00 AM | Free timed pass. The name on each pass must match the ID **[checked]**. |
-| Now | **Washington National Cathedral** sightseeing ticket | Tickets go on sale two months ahead **[checked]**. Look at Sun Dec 20 and Tue Dec 22 and buy whichever has afternoon hours. |
-| Now | **River-Sea Chocolates** tasting or kids' bean-to-bar session, Sat Dec 19 about 1:45 PM | "Book a Tasting" on their site (FareHarbor) **[checked that it exists; times not shown]**. |
-| Sat Nov 21, 8:00 AM | **African American History and Culture Museum**, Mon Dec 21, noon entry | Free timed passes, one per person including your son. Released 30 days ahead **[confirm]**. |
-| Early Dec | **Saint Sophia** liturgical calendar for Dec 20 | Confirm the 10:00 AM Divine Liturgy **[confirm]**. |
-| Early Dec | **DowntownDC Holiday Market** hours | Runs Nov 13–Dec 23 **[checked]**; 2026 hours not posted yet. Last year: noon–8 PM. |
-| Early Dec | **Hillwood** | Open Tue–Sun 10–5 **[confirm]**. Reserve if their calendar asks for it. |
+| Now | Amtrak for Monday Dec 21: Regional 172 (7:10 AM DC to Baltimore), Regional 134 (12:47 PM Baltimore to Philadelphia), Regional 175 (9:23 PM Philadelphia to DC) | 1 adult + 1 child (2-12). $142.50 for both on Dec 9; prices rise as seats sell. Value fare: 30% fee to cancel, no changes. Flex is about $7 more per adult and refundable. [amtrak.com](https://www.amtrak.com) |
+| Now (opens 30 days ahead) | Independence Hall tour, Mon Dec 21, 4:40 PM (the last tour) | recreation.gov, $1 a ticket, one for each of you. Next-day tickets also come out at 5 PM the day before. [recreation.gov, Independence Hall](https://www.recreation.gov/ticket/facility/234639) |
+| Now | The Dabney, Tue Dec 22, 6:00 PM | Resy, from their site. Skip if you already booked it in November. [thedabney.com](https://thedabney.com) |
+| Now | National Museum of American Diplomacy, Tue Dec 22, 10:00 AM entry | Free timed pass. The name on each pass must match the adult's ID; under-16s need no ID. [diplomacy.state.gov/visiting](https://diplomacy.state.gov/visiting) |
+| Now | National Cathedral sightseeing, Tue Dec 22, about 3:00 PM | Ticket for the day; hours that day 11 AM-5 PM. Not sold online within 24 hours. [Cathedral tickets](https://tickets.cathedral.org/EventAvailability?EventId=435) |
+| Now | Hillwood, Tue Dec 22, about 12:30 PM | Reserve on their site (suggested $20 adult, $5 ages 6-18). [hillwoodmuseum.org](https://www.hillwoodmuseum.org/visit) |
+| Now | River-Sea Chocolates tasting or kids bean-to-bar class, Sat Dec 19, about 1:45 PM | "Book a Tasting" on their site (FareHarbor). Times show inside the booking page. [riverseachocolates.com](https://www.riverseachocolates.com) |
+| Now | Dumbarton Oaks gardens, Sun Dec 20, 2:00 PM | Free, but winter garden entry needs a reservation (Eventbrite). The museum needs none. [Garden reservations](https://2026-do-garden-winter-reservations.eventbrite.com) |
+| This week | Museum of the American Revolution, Mon Dec 21, about 2:55 PM | Paid; buying ahead saves the line. [amrevmuseum.org](https://www.amrevmuseum.org) |
+| This week | Tudor Place guided house tour, Sun Dec 20, 12:30 PM | Sundays noon-4, the house by guided tour only (first 12:30, last 2:30); walk-ins only if there is room. [tudorplace.org](https://tudorplace.org/visit/plan-your-visit-2/) |
+| This week | Dinners: Rasika Thu 7:00 PM, Founding Farmers Sat 5:30 PM, Clyde's Sun 6:00 PM | OpenTable or each restaurant's site. |
+| Optional | Sully Historic Site, Sat Dec 19, 3:00 PM house tour | $10 adult, $8 ages 5-15. Phone 703-437-1794 to confirm December times. [Sully tours](https://www.fairfaxcounty.gov/parks/sully-historic-site/tours) |
+| Optional | Arlington cemetery tram, Fri Dec 18, about 9:15 AM | Sold at the Welcome Center or online; adult from $21.50. Service ends 11 AM that day. [arlingtontours.com](https://www.arlingtontours.com/tickets) |
+| Fri Dec 18 | Check the Reflecting Pool notice before Saturday night | It was closed until Nov 20; nothing found after that. [nps.gov National Mall alerts](https://www.nps.gov/nama/planyourvisit/conditions.htm) |
 
----
+## Good to know
 
-## Thursday, December 17 — Arrival and downtown
+- Sunset is about 4:48 PM all week, dark by 5:20. Outdoor stops sit early in the day; Saturday night is the lit-up monuments.
+- Arlington: the cemetery tram stops at 11 AM on Fri Dec 18 and does not run Sat Dec 19 (Wreaths Across America). Friday rides it early and walks out.
+- The National Cathedral has no sightseeing on Sundays. It is on Tuesday afternoon (open 11-5 that day).
+- Lafayette Square and Pennsylvania Ave in front of the White House are fenced off all of December. See the White House from the Ellipse, by the National Christmas Tree.
+- Metro runs until midnight Monday to Thursday. Monday's train lands 11:19 PM: take a rideshare to the hotel.
+- Smithsonian museums are free. Air and Space on the Mall needs a timed pass for everyone; Udvar-Hazy does not.
+- Rideshare times on each stop are drive times plus a few minutes to be picked up.
 
-Flight: Tampa 11:42 AM → DCA 1:54 PM. Hotel Hive, Foggy Bottom.
+## Thursday, December 17: Arrive, the portrait gallery, the holiday market
 
-| Time | Plan |
-|---|---|
-| 1:54–3:00 PM | Land, bags, to the hotel. Metro Blue Line runs DCA to Foggy Bottom with no change. |
-| 3:00–4:00 PM | Check in and settle. |
-| 4:15–5:45 PM | **National Portrait Gallery + Smithsonian American Art Museum.** One historic building, two collections, open until 7 PM **[confirm]**. Pick a few galleries; sit in the covered courtyard. |
-| 5:45–6:45 PM | **DowntownDC Holiday Market**, F Street right outside the museum door. |
-| 7:00 PM | Dinner in Penn Quarter. Somewhere new rather than Jaleo or Old Ebbitt; Rasika (Indian) is one idea **[confirm]**. |
+*Metro. The Blue Line runs from the airport to Foggy Bottom with no change; one ride to Penn Quarter and back.*
 
-Nothing today has a timed ticket, so a late flight costs you nothing.
+Nothing today needs a ticket, so a late flight costs nothing.
 
----
-
-## Friday, December 18 — Arlington, north to south
-
-Arlington is today because Saturday the 19th is Wreaths Across America, with heavy crowds **[confirm]**.
-
-All by Metro Blue Line, one direction: Rosslyn → Arlington Cemetery → Pentagon → Pentagon City.
-
-| Time | Plan |
-|---|---|
-| 8:45–9:15 AM | **Marine Corps War Memorial (Iwo Jima).** Metro to Rosslyn, 10–15 minute walk. Morning light on the sculpture, view back to the city. The Netherlands Carillon is beside it *(optional)*. |
-| 9:15–9:40 AM | Walk down to the cemetery Welcome Center. |
-| 9:45 AM–12:30 PM | **Arlington National Cemetery.** Take the tram: Kennedy gravesite, Tomb of the Unknown Soldier, Arlington House. The guard changes on the hour in winter **[confirm]**; aim for 11:00. |
-| 12:45–1:15 PM | **Pentagon 9/11 Memorial.** One Metro stop, then a 10-minute walk. |
-| 1:30–2:30 PM | Late lunch at Pentagon City. Carry a snack for your son; this lunch runs late. |
-| 2:30–5:00 PM | **Fashion Centre at Pentagon City.** Shopping. |
-| Evening | Metro back. Dinner near the hotel: Founding Farmers, or something easy. |
-
-**What changed from the first draft:** it went cemetery → Pentagon City → back north to Iwo Jima → south again. This order has no backtracking.
-
-**If it is raining or bitter:** this is the one all-outdoor day. Ride the tram loop only (about 2 hours), skip Iwo Jima, and give the mall the extra time.
-
----
-
-## Saturday, December 19 — Udvar-Hazy and chocolate
-
-**By rideshare.** The air museum is in Chantilly, about 45 minutes from the hotel. Everything else today is within 10–15 minutes of the museum, so it is one long ride out, short hops, one long ride back.
-
-| Time | Plan |
-|---|---|
-| 9:15 AM | Rideshare from the hotel. |
-| 10:00 AM–12:45 PM | **Steven F. Udvar-Hazy Center.** Space Shuttle Discovery, SR-71 Blackbird, Concorde, Enola Gay, the restoration hangar. Free, no timed pass **[confirm]**. |
-| 12:45–1:45 PM | Lunch in Chantilly, close to the chocolate shop (4520 Daly Drive). |
-| 1:45–2:45 PM | **River-Sea Chocolates**, 10 minutes from the museum. A booked tasting or the kids' bean-to-bar session, then the hot chocolate café. Open 11 AM–6 PM Saturdays **[checked]**. |
-| 3:00–4:00 PM | *(optional)* **Sully Historic Site**, beside the museum. The 3:00 PM house tour **[confirm]**. |
-| 4:00 PM (or 3:00) | Rideshare back. At the hotel by about 5:00 PM, or 4:00 without Sully. |
-| Evening | Dinner near the hotel. A free evening in the city. |
-
-**Also near the museum, if you want more out there** *(optional, instead of Sully)*: **Frying Pan Farm Park**, 15 minutes from the chocolate shop. A working farm with animals, free, and on this date its Holiday on the Farm evening (lights, wagon ride, $12 presale) runs 4:30–7:00 PM **[checked]**. It puts the ride home after dark.
-
-**If the weather or the ride puts you off Chantilly:** Old Town Alexandria is 20 minutes by Metro with no change. Stabler-Leadbeater Apothecary Museum (a 1792 pharmacy left as it was), Gadsby's Tavern Museum, the Torpedo Factory artists' studios, and shopping along King Street. Both museums Saturdays 11 AM–5 PM **[confirm]**.
-
----
-
-## Sunday, December 20 — Two cathedrals, Byzantine art, Georgetown
-
-Saint Sophia and the National Cathedral are a five-minute walk apart. The first draft put them on different days.
-
-| Time | Plan |
-|---|---|
-| 9:45–11:30 AM | **Saint Sophia Greek Orthodox Cathedral.** Divine Liturgy at 10:00 AM **[confirm]**. It runs about 90 minutes; the mosaics are worth arriving early for. |
-| 11:30 AM–12:30 PM | Lunch on Wisconsin Avenue near the cathedrals. |
-| 12:45–2:15 PM | **Washington National Cathedral.** Stained glass, chapels, the crypt level. Sunday sightseeing normally opens after the morning service **[confirm for Dec 20]**. |
-| 2:30–4:45 PM | **Dumbarton Oaks**, one mile down Wisconsin Avenue. Gardens first while there is light (winter hours 2–5 PM), then the Byzantine collection (museum open to 5:30 PM) **[confirm]**. |
-| 4:45 PM on | **Georgetown** at dusk: the old streets, the C&O Canal, shops, then dinner. Clyde's for a full meal, Georgetown Seafood for casual. |
-
-*(Optional, 15 minutes)* **St. Nicholas Cathedral**, 3500 Massachusetts Avenue, one block from Saint Sophia. It is the Orthodox Church in America's cathedral, Russian in tradition, with a fully frescoed interior. It pairs with Tuesday's Hillwood visit **[confirm it is open to visitors after its own Sunday liturgy]**.
-
-**If the National Cathedral has no Sunday afternoon hours on the 20th:** use the Tuesday fallback below, and spend the extra Sunday time at Tudor Place or on the Georgetown waterfront.
-
----
-
-## Monday, December 21 — Grand architecture, then African American history
-
-The first draft started this day at 11:00 AM and gave the big museum 2½ hours. This fills the morning and gives the museum the afternoon.
-
-| Time | Plan |
-|---|---|
-| 10:00–11:30 AM | **National Building Museum.** Open Thu–Mon from 10 AM **[checked]**. The Great Hall is free and is the reason to come; exhibitions are $10 adults, $7 youth. |
-| 11:30 AM–12:00 PM | Metro or a 20-minute walk to the Mall. |
-| 12:00–4:30 PM | **National Museum of African American History and Culture.** Opens at noon on Mondays **[confirm]**. Eat first at the museum's Sweet Home Café before the line builds, then start at the bottom history galleries and work up. Closes 5:30 PM. |
-| Evening | Dinner in Penn Quarter or Foggy Bottom. China Chilcano if you want something lively. |
-
-**Why not Mitsitam Café for lunch:** it is a mile east at the other end of the Mall. Sweet Home Café is inside the museum you are already in.
-
-**If the Building Museum does not appeal:** the National Gallery's East Building, free, open daily.
-
----
-
-## Tuesday, December 22 — Diplomacy, Russian imperial treasures, Michelin dinner
-
-The day to keep whole. Hillwood is the place you meant when you mentioned the Tsar's jewelry.
-
-| Time | Plan |
-|---|---|
-| 9:40 AM | Walk to the State Department, about 5 minutes from the hotel. |
-| 10:00–11:30 AM | **National Museum of American Diplomacy.** Open Tuesdays and Thursdays only, entry at 10:00 AM or 12:30 PM, 90 minutes, no re-entry **[checked]**. Adults need a REAL ID or passport; under-16s need no ID. |
-| 11:30 AM–12:30 PM | Lunch in Foggy Bottom. |
-| 12:45–3:30 PM | **Hillwood Estate, Museum & Gardens.** Rideshare, about 15 minutes. Suggested donation $20 adults, $5 ages 6–18 **[confirm]**. |
-| 3:30–5:00 PM | Back to the hotel. **Pack now**, not after dinner. |
-| 5:30 or 6:00 PM | **The Dabney**, Blagden Alley. One Michelin star **[confirm closer to the date]**. Mid-Atlantic cooking over a wood hearth. Five-course prix fixe or à la carte **[checked]**; à la carte makes it easy with your son. |
-
-**At Hillwood, do not miss:**
-- The **Catherine the Great Easter Egg** (Fabergé, 1914), given by Nicholas II to his mother.
-- The **Nuptial Crown** worn by Empress Alexandra at her 1894 wedding.
-- The Russian Sacred Arts gallery and the Fabergé cases in the Icon Room.
-- The mansion dressed for Christmas.
-
-These are real imperial objects, not reproductions.
-
-**Dinner at 5:30 or 6:00, not 6:30:** you wake at 5:15 the next morning.
-
-**Cathedral fallback:** if Sunday did not work, leave Hillwood at 3:00 and visit the National Cathedral 3:30–4:45 (10 minutes by car), then go straight to dinner. Pack before you leave in the morning.
-
-**A warning on the Diplomacy museum:** one search result said it was closed for in-person visits until summer 2026. Its own visiting page shows the normal Tuesday/Thursday schedule. If the pass page will not let you book December 22, replace it with the **DAR Museum** (free, 31 period rooms, a 10-minute walk from the hotel) **[confirm hours]**.
-
----
-
-## Wednesday, December 23 — Home
-
-Flight: DCA 8:20 AM → Tampa 10:57 AM.
-
-| Time | Plan |
-|---|---|
-| 5:15 AM | Wake. Bags were packed last night. |
-| 5:45 AM | Rideshare to DCA, about 10–15 minutes. |
-| 6:00–6:15 AM | At the airport. December 23 is a peak travel day; the early margin is deliberate. |
-| 8:20 AM | Depart. |
-| 10:57 AM | Tampa. |
-
----
-
-## The week at a glance
-
-| Day | Where | Theme | Getting around |
+| Time | Stop | Getting there | Note |
 |---|---|---|---|
-| Thu | Penn Quarter | Art, holiday market | Metro |
-| Fri | Arlington | Military history, shopping | Metro, one direction |
-| Sat | Chantilly | Aviation, chocolate | Rideshare |
-| Sun | Upper Northwest, Georgetown | Two cathedrals, Byzantine art | Rideshare or bus |
-| Mon | Judiciary Square, the Mall | Architecture, African American history | Metro |
-| Tue | Foggy Bottom, Hillwood, Shaw | Diplomacy, Russian treasures, Michelin | Walk, rideshare |
-| Wed | DCA | Home | Rideshare |
+| 3:00-4:00 PM | **Hotel Hive: check in** | Metro | Blue Line from DCA to Foggy Bottom-GWU, about 20 min, then a 5 min walk. |
+| 4:15-5:45 PM | **National Portrait Gallery + American Art Museum** | Metro | One 1836 building, two free museums, open 11:30 AM-7 PM. America's Presidents gallery upstairs; the glass-roofed Kogod Courtyard to sit. Some older galleries may be closed: check the map at the door. |
+| 5:45-6:45 PM | **DowntownDC Holiday Market** | walk | F St NW between 7th and 9th, right outside the museum door. Crafts, food, hot drinks. Thursday noon-8 PM. |
+| 7:00 PM | **Dinner: Rasika** | 6 min walk | Modern Indian, somewhere new rather than Jaleo or Old Ebbitt. Dinner from 5 PM; reserve. Metro home from Archives. |
 
-## What I did not check
+## Friday, December 18: Iwo Jima, Arlington Cemetery, the Pentagon, shopping
 
-Arlington hours and tram, Udvar-Hazy hours, Sully tour times, the Old Town museum hours, Saint Sophia's schedule, Dumbarton Oaks hours, Hillwood's December hours, the Monday noon opening and pass release at the African American History museum, and the National Cathedral's hours on either day. All are marked **[confirm]** above.
+*Metro Blue Line, one direction: Rosslyn, Arlington Cemetery, Pentagon, Pentagon City, then straight home on the same line.*
 
----
+The cemetery tram stops at 11 AM today (setup for Wreaths Across America on Saturday), so the day starts early, rides the tram before 11 and walks out.
 
-## Added December 9: the map, and a train day
-
-**Map:** `dc-2026-12-map.html` (open in Chrome; built by `dc-map/build.mjs` from `dc-map/places.mjs`). Every plan stop numbered by day, where you have been (grey), what you missed on Sept 30 (orange rings), about 70 ideas in seven themes, and the Philadelphia day. Each pin has Must / Maybe / Skip buttons; "Copy my picks" gives a list to paste back.
-
-**Train day: Philadelphia.** About 1 h 40 min by Acela, 2 h by Northeast Regional, from Union Station. Weekday trains from Amtrak's own timetables dated Dec 7, 2026 **[checked]**; holiday week can change them, so check amtrak.com for the date:
-
-| | Train | Leave | Arrive |
+| Time | Stop | Getting there | Note |
 |---|---|---|---|
-| Out | Acela 2152 | DC 6:45 AM | Phila 8:25 AM |
-| Out, cheaper | Regional 172 | DC 7:10 AM | Phila 9:08 AM |
-| Home | Acela 2127 | Phila 7:17 PM | DC 9:07 PM |
-| Home, late | Acela 2131 | Phila 9:15 PM | DC 11:06 PM |
-| Home, last | Regional 175 | Phila 9:23 PM | DC 11:19 PM |
+| 8:15-8:40 AM | **Marine Corps War Memorial (Iwo Jima)** | Metro | Metro one stop to Rosslyn, then a 15 min walk. Freshly cleaned this year. Morning light on the flag raising, view back to the city. |
+| 8:45-8:50 AM | **Netherlands Carillon** (optional) | 4 min walk | Beside Iwo Jima: the bell tower from outside (the tower is closed to visitors) and the view. |
+| 9:15-9:25 AM | **Arlington Cemetery Welcome Center** | 14 min walk | Cemetery open 8-5. Buy the tram ticket (adult from $21.50; ask the child price). Trams every 20 min, and none after 11 today. |
+| 9:35-9:50 AM | **Kennedy gravesite** | cemetery tram | The eternal flame; Jackie Kennedy and his brothers are beside him. |
+| 9:55-10:20 AM | **Arlington House** | 8 min walk | Just above Kennedy. The best view in the cemetery, across the river to the Lincoln Memorial. [confirm] |
+| 10:30-11:15 AM | **Tomb of the Unknown Soldier** | cemetery tram | Ride the tram here before 11. Changing of the Guard every hour on the hour in winter: watch the 11:00. Then walk back down to the Metro, about 25 min. |
+| 12:00-12:30 PM | **Pentagon 9/11 Memorial** | Metro | 184 benches, one for each life lost. Open 24 hours. Metro one stop from Arlington Cemetery to Pentagon, then a 10 min walk. |
+| 12:50-5:00 PM | **Fashion Centre at Pentagon City** | 19 min walk | Late lunch in the food court, then shopping (mall 10 AM-9 PM). Pentagon City Metro is at the door; Blue Line straight home. |
 
-In Philadelphia: Independence Hall (timed ticket, recreation.gov) and the Liberty Bell (9-5, no ticket), Reading Terminal Market, Eastern State Penitentiary (Dec 1-21 Wed-Mon 10-5) or the Mutter Museum (Wed-Mon 10-5), the Christmas Village at LOVE Park (to Dec 27, noon-8, Fri-Sat to 9) **[checked]**. The Wanamaker light show is not running in 2026.
+If plans change:
 
-**Which day:** Monday Dec 21 is the softest (my assumption: nothing on it is booked unless you got the African American History museum passes on Nov 21). Friday would cost Arlington, because Saturday is Wreaths Across America.
+- Rain or bitter cold: skip Iwo Jima, start at the Welcome Center at 9:00, and give the mall the extra time.
+- Or trade the shopping for the African American History museum (open to 5:30): Metro from Pentagon City to Smithsonian, about 20 min. Free passes on its site, or same-day passes at 8:15 AM.
 
-New York is 3 h each way (10 h there); Baltimore is 45 min; Richmond's last train home leaves 5:35 PM.
+## Saturday, December 19: Udvar-Hazy and chocolate, then the monuments lit at night
 
-### Baltimore + Philadelphia in one day, Sun Dec 20 (fares read on amtrak.com Dec 9)
+*Rideshare out to Chantilly (about 45 min) and back. The evening is on foot from the Christmas tree west along the Mall, rideshare home.*
 
-1 adult + 1 child (2-12). The page shows the adult fare; the child pays half on coach (checked in the cart: $56 showed as $84 for two). Value fares: 30% cancellation fee, no changes. Prices rise as seats sell.
+| Time | Stop | Getting there | Note |
+|---|---|---|---|
+| 10:00 AM-12:45 PM | **Steven F. Udvar-Hazy Center** | rideshare, about 46 min | The giant hangar: Space Shuttle Discovery, the SR-71 Blackbird, Concorde, the Enola Gay, the restoration hangar. Free, no pass, open 10-5:30. |
+| 1:00-2:45 PM | **River-Sea Chocolates** | rideshare, about 12 min | Lunch nearby first, then the booked tasting or kids bean-to-bar class at about 1:45 (book on their site), and the hot chocolate cafe. Open 11-6 Saturdays. |
+| 3:00-4:00 PM | **Sully Historic Site** (optional) | rideshare, about 7 min | The 1794 house of Richard Bland Lee, Virginia's first congressman, 5 min from the museum. The 3:00 PM house tour, $10 adult, $8 ages 5-15. |
+| 5:30-6:30 PM | **Dinner: Founding Farmers** | rideshare, about 43 min | 5 min from the hotel. Easy family food; reserve for a Saturday. [confirm] |
+| 6:45-7:15 PM | **National Christmas Tree, the Ellipse** | rideshare, about 6 min | The lit National Christmas Tree with a small tree for every state and territory, the White House behind it. Free, open to 11 PM Saturdays. |
+| 7:20-7:30 PM | **Washington Monument, lit** | 8 min walk | Walk right under it at night. (The elevator to the top closes at 5.) |
+| 7:40-7:55 PM | **World War II Memorial at night** | 8 min walk | The pillars and the wall of gold stars, lit. Reopened in May after a fountain and lighting rebuild. |
+| 8:10-8:30 PM | **Lincoln Memorial at night** | 13 min walk | Lit and quiet, the best time to see him. Rangers on duty to 10 PM. The view back down the Reflecting Pool to the Monument. |
+| 8:35-8:45 PM | **Korean War Veterans Memorial** | 5 min walk | The 19 soldiers in ponchos, best after dark. Missed last time. |
+| 8:55-9:10 PM | **Martin Luther King Jr. Memorial** (optional) | 6 min walk | The Stone of Hope, with the Jefferson Memorial lit across the Tidal Basin. Missed last time. Rideshare home from Independence Ave. |
 
-| Leg | Train | Times | Adult | Both of you |
-|---|---|---|---|---|
-| DC -> Baltimore | Vermonter 54 | 7:30 -> 8:10 AM | $10 | $15 |
-| (cheaper, earlier) | Regional 162 | 6:20 -> 7:01 AM | $5 | about $7.50 |
-| Baltimore -> Phila | Regional 140 | 1:08 -> 2:15 PM | $46 | $69 |
-| (closer to 2) | Regional 96 | 1:48 -> 2:59 PM | $64 | $96 |
-| Phila -> DC | Regional 165 | 9:38 -> 11:36 PM | $77 | $115.50 |
-| (cheaper, later) | Regional 139 | 10:48 PM -> 12:41 AM | $56 | $84 |
-| (faster) | Acela 2271 | 9:10 -> 10:55 PM | $101 Business | child price shows at checkout |
+If plans change:
 
-Sunday vs Monday: Sunday morning out of DC is very cheap; Sunday night back into DC costs more (Monday's 9:23 PM was $56, Sunday's 9:38 PM is $77). MARC to Baltimore is $9 each way per person (child 6+ pays full), so Amtrak is cheaper that morning.
+- Instead of the evening walk: Frying Pan Farm Park's Holiday on the Farm, 4:30-7:00 PM tonight, 15 min from the chocolate shop. Lights, a wagon ride and a trackless train; $12 online (closes the night before), $15 at the door. The ride home is then after dark.
+- Bad weather for Chantilly: Old Town Alexandria by Metro (Blue Line, no change): the Torpedo Factory studios (open 10-6) and King Street shops.
 
-The 20th is the Sunday marked "protect" (10 AM liturgy at Saint Sophia). The trip that day gives up the liturgy; the cathedrals, Dumbarton Oaks and Georgetown would move to Monday.
+## Sunday, December 20: The Divine Liturgy, Georgetown's great houses and gardens
 
-**Overnight in Philadelphia instead (asked Dec 9):** Monday morning home is cheaper: Regional 113 8:01 -> 9:53 AM, $40 adult, $60 for both (vs $115.50 Sunday night), saving about $55. A December hotel night in Philadelphia averages about $162-172 (Engine, Hopper), and Hotel Hive is already booked for Sunday night. Net: about $105-115 more. Worth it only for an easier night, not for price.
+*Rideshare up to Saint Sophia (about 15 min), a short ride down to Georgetown, then on foot. Rideshare or a 25 min walk home.*
 
-### Cheapest 1.5-day Baltimore + Philadelphia with one night away (fares read Dec 9, adult price; child pays half)
+The National Cathedral has no sightseeing on Sundays, so it moved to Tuesday afternoon.
 
-**Pick: Sunday after the liturgy -> Monday night, sleeping in Baltimore.** Keeps the 10 AM liturgy, Hillwood, the Dabney and the chocolate stop.
+| Time | Stop | Getting there | Note |
+|---|---|---|---|
+| 9:15-11:00 AM | **Saint Sophia Greek Orthodox Cathedral** | rideshare, about 10 min | Divine Liturgy 9:30 AM (Orthros from 8:30). Come a little early to look at the gold mosaics. |
+| 11:05-11:20 AM | **St. Nicholas Cathedral** (optional) | 6 min walk | One block away: Russian Orthodox tradition, painted from floor to dome. A look if the doors are open after its own liturgy. Pairs with Hillwood on Tuesday. [confirm] |
+| 12:30-1:45 PM | **Tudor Place** | rideshare, about 8 min | Lunch on Wisconsin Ave on the way down. The house Martha Washington's granddaughter built in 1816, full of Washington family things. Sundays noon-4, guided house tours only, the first at 12:30. |
+| 2:00-4:15 PM | **Dumbarton Oaks** | 7 min walk | Across the street. The winter gardens first (2-5 PM, last entry 4:30, free but reserve ahead), then the Byzantine gold and the Pre-Columbian galleries. |
+| 4:30-5:45 PM | **Georgetown at dusk** | 16 min walk | M Street shops, the C&O Canal locks, and the Exorcist Steps at 36th and Prospect. |
+| 6:00 PM | **Dinner: Clyde's of Georgetown** | 2 min walk | A Georgetown standby since 1963. Reserve. |
 
-| When | Train | Times | Adult | Both |
-|---|---|---|---|---|
-| Sun Dec 20 | Regional 96 | 1:05 -> 1:46 PM, DC -> Baltimore | $18 | $27 |
-| Mon Dec 21 | Vermonter 56 | 8:52 -> 9:58 AM, Baltimore -> Phila | $25 | $37.50 |
-| Mon Dec 21 | Regional 175 (or 197 at 7:36 PM) | 9:23 -> 11:19 PM, Phila -> DC | $56 | $84 |
-| | | | **$99** | **$148.50** |
+## Monday, December 21: Train day: Baltimore morning, Philadelphia afternoon
 
-Plus one hotel night in Baltimore (not priced; Hotel Hive is already paid for that night). Gives up: Sunday afternoon (National Cathedral, Dumbarton Oaks, Georgetown; the cathedral has a Tuesday fallback) and Monday (Building Museum, African American History museum).
+*Amtrak: DC 7:10 AM, Baltimore 12:47 PM, Philadelphia 9:23 PM, home 11:19 PM. Walk or rideshare inside each city as each stop says.*
 
-Thu afternoon -> Fri was checked and is dearer: Thu DC -> Baltimore is cheap (Regional 176 3:30 PM, $18) but Friday Baltimore -> Phila midday runs $64-109 a seat (Friday before Christmas).
+Three trains, $142.50 for both of you (adult fare plus half for your son; read Dec 9). Not booked yet, and cheap seats go first. Value fares charge 30% to cancel and allow no changes.
 
-### Best day for the one-day Baltimore + Philadelphia trip (Dec 17, 18, 23 protected; fares read Dec 9)
+| Time | Stop | Getting there | Note |
+|---|---|---|---|
+| 6:50-7:10 AM | **Washington Union Station** | rideshare, about 11 min | Leave the hotel 6:35 AM by rideshare (10 min). Regional 172 leaves 7:10 AM. |
+| 7:52 AM | **Baltimore Penn Station** | Amtrak | In at 7:52 AM. Walk south down Charles Street. |
+| 8:05-8:20 AM | **Washington Monument, Mount Vernon Place** | 16 min walk | The first monument ever built to Washington (1815-1829), older than the one in DC. Outside only today: the climb is open Wed-Sun. |
+| 8:25-8:55 AM | **Basilica of the Assumption** | 6 min walk | America's first Catholic cathedral (1806-1821), designed by Latrobe, architect of the U.S. Capitol. Open weekdays from 7 AM. |
+| 9:10-9:20 AM | **Edgar Allan Poe's grave** (optional) | 14 min walk | Poe and his raven monument, if the gate is open (hours not confirmed). Rideshare to the fort from here. [confirm] |
+| 9:35-11:00 AM | **Fort McHenry** | rideshare, about 14 min | The star fort that held in 1814 while Francis Scott Key wrote the Star-Spangled Banner. Watch the film, then walk the walls. Open from 9 AM; entrance fee at the visitor center. |
+| 11:15 AM-12:15 PM | **USS Constellation, Inner Harbor** | rideshare, about 12 min | Civil War sail warship; the same ticket covers a Pearl Harbor survivor and a WWII submarine. Open Mondays in winter. |
+| 12:30-12:47 PM | **Baltimore Penn Station** | rideshare, about 9 min | Regional 134 leaves 12:47 PM for Philadelphia. |
+| 1:55 PM | **30th Street Station, Philadelphia** | Amtrak | In at 1:55 PM. Rideshare 10 min to Reading Terminal. |
+| 2:05-2:40 PM | **Reading Terminal Market** | rideshare, about 8 min | Late lunch. A market since 1893: roast pork at DiNic's, Bassetts ice cream. Open to 6. |
+| 2:55-4:10 PM | **Museum of the American Revolution** | rideshare, about 7 min | Washington's own war tent, shown in its own theater, and the whole war around it. Open 10-5 daily; paid. |
+| 4:15-4:30 PM | **Liberty Bell** | 6 min walk | Free, no ticket, open to 5 (last entry about 4:55). |
+| 4:40-5:10 PM | **Independence Hall** | 4 min walk | Where the Declaration of Independence and the Constitution were signed. The 4:40 PM tour is the last one: book it on recreation.gov ($1). |
+| 5:20 PM | **Ben Franklin's grave** | 8 min walk | The burial ground shuts at 4, but the grave is at the fence on Arch St at 5th: people toss pennies on it. |
+| 5:25 PM | **Betsy Ross House** | 6 min walk | Closed by now (10-5): the outside only, a block away. |
+| 5:35-5:45 PM | **Elfreth's Alley** | 4 min walk | The oldest street in America where people still live (1702), lit and quiet. |
+| 6:05-8:00 PM | **Christmas Village, City Hall** | rideshare, about 7 min | German Christmas market around City Hall, free. Dinner from the stalls. Open to 8 PM. |
+| 8:00-8:10 PM | **Dilworth Park lights and rink** | 2 min walk | The other side of City Hall: lights and skaters. |
+| 8:20-8:40 PM | **Rocky Steps** (optional) | rideshare, about 9 min | Run the 72 steps at night; the Rocky statue is at the bottom. |
+| 8:50-9:23 PM | **30th Street Station** | rideshare, about 9 min | Regional 175 leaves 9:23 PM. Too tired: Regional 197 at 7:36 PM is the same price and gets home 9:32 PM. Be here by 9:05. |
+| 11:19 PM | **Washington Union Station** | Amtrak | In at 11:19 PM. Rideshare to the hotel, 10 min. |
 
-**Monday Dec 21: $142.50 for both.** Cheapest day, and it only costs the Building Museum and the African American History museum.
+If plans change:
 
-| Leg | Train | Times | Adult | Both |
-|---|---|---|---|---|
-| DC -> Baltimore | Regional 172 | 7:10 -> 7:52 AM | $5 | $7.50 |
-| Baltimore -> Phila | Regional 134 (or 184 at 2:07 PM) | 12:47 -> 1:55 PM | $34 | $51 |
-| Phila -> DC | Regional 175 (or 197 at 7:36 PM, same price) | 9:23 -> 11:19 PM | $56 | $84 |
+- Missed the 12:47: Regional 184 at 2:07 PM is the next one (re-booking costs extra on a Value fare). Drop Reading Terminal and go straight to the Revolution museum.
+- The Independence Hall 4:40 tour is gone: book 4:20 instead and see the Liberty Bell after it, by 4:55.
+- In Baltimore the Walters (Faberge eggs) is closed Mondays, and the B&O Railroad Museum closes at 1:30 PM today: it only works instead of the ships.
+- In Philadelphia the National Constitution Center is closed Mondays.
 
-Other days, same shape (early out, about 1-2 PM to Philly, about 9 PM home):
-- Tue Dec 22: $174 (home 7:55 PM) or $216 (home 9:23 PM). Costs the Diplomacy museum, Hillwood and the Dabney; the Mutter is closed Tuesdays.
-- Sun Dec 20: $199.50. Costs the liturgy, the National Cathedral, Dumbarton Oaks, Georgetown.
-- Sat Dec 19: $220 or more (Baltimore -> Phila is $86 a seat; DC -> Baltimore not priced, it cannot change the order). Costs Udvar-Hazy and the chocolate stop.
+## Tuesday, December 22: Diplomacy, the Tsars' treasures, the National Cathedral, Michelin dinner
 
-### Baltimore, Mon Dec 21, 7:52 AM-12:47 PM (history; hours read Dec 9)
+*Walk to the State Department, rideshare to Hillwood (15 min), on to the Cathedral (10 min), back to the hotel, rideshare to dinner.*
 
-| Time | Stop | Note |
-|---|---|---|
-| 7:52 | Penn Station | Walk 12 min south on Charles St. |
-| 8:05-8:25 | Washington Monument, Mount Vernon Place | First monument to Washington (1815-1829). Outside; tower hours [confirm]. |
-| 8:30-9:00 | Basilica of the Assumption | America's first Catholic cathedral, by Latrobe (Capitol architect). Mon-Fri 7 AM-1 PM **[checked]**. |
-| 9:00-9:15 | Poe's grave, Westminster Burying Ground (optional) | On the way south [confirm grounds hours]. Rideshare from here. |
-| 9:30-11:00 | Fort McHenry | 1814, the Star-Spangled Banner. Opens 9 AM daily **[checked]**. |
-| 11:15-12:15 | USS Constellation, Inner Harbor | 1854 sail warship + WWII ships. December Thu-Mon 10-5 **[checked, days confirm]**. |
-| 12:15 | Rideshare to Penn Station | 10 min. Train 12:47. |
+Pack the bags this morning before you leave: tomorrow's wake-up is 5:15 AM.
 
-Train fan instead of the ships: B&O Railroad Museum, Dec 21 10 AM-4 PM, holiday adult $28 **[checked]**. The Walters (Faberge eggs) is closed Mondays.
+| Time | Stop | Getting there | Note |
+|---|---|---|---|
+| 10:00-11:30 AM | **National Museum of American Diplomacy** | 8 min walk | Inside the State Department, 5 min walk. Tuesdays and Thursdays only, entry at 10:00, 90 min. Free timed pass; adults need a REAL ID or passport matching the pass. |
+| 12:30-2:45 PM | **Hillwood Estate, Museum and Gardens** | rideshare, about 16 min | Lunch in Foggy Bottom first. The Catherine the Great Easter Egg (Faberge, 1914), Empress Alexandra's wedding crown, the mansion dressed for Christmas. Suggested $20 adult, $5 ages 6-18. |
+| 3:00-4:30 PM | **Washington National Cathedral** | rideshare, about 11 min | Open for sightseeing 11-5 today (ticket). The Space Window holds a moon rock; the LEGO cathedral, the crypt chapels, and the Darth Vader grotesque on the northwest tower (bring binoculars). |
+| 4:45-5:40 PM | **Hotel: rest, last things in the bags** | rideshare, about 13 min | Back to the hotel by rideshare, 15 min. |
+| 6:00 PM | **Dinner: The Dabney** | rideshare, about 8 min | One Michelin star (2025 guide). Mid-Atlantic cooking over a wood hearth; a la carte works well with your son. Open Tue-Thu 5:30-9:30. |
 
-### Philadelphia, Mon Dec 21, 1:55-9:23 PM (history; hours read Dec 9)
+If plans change:
 
-| Time | Stop | Note |
-|---|---|---|
-| 1:55 | 30th Street Station | Rideshare 10 min. |
-| 2:05-2:45 | Reading Terminal Market, late lunch | Daily 8 AM-6 PM **[checked]**; stalls vary. |
-| 3:00-3:20 | Liberty Bell | Daily 9-5, no ticket **[checked]**. |
-| 3:20-4:00 | Independence Hall tour | Timed ticket, $1 fee, recreation.gov (one source: released the day before at 5 PM); last tour about 4:20 [confirm]. |
-| 4:00-5:45 | Museum of the American Revolution | Washington's war tent. Daily 9:30 AM-6 PM **[checked]**. Paid. |
-| 5:50 | Franklin's grave (through the fence, 5th and Arch), Betsy Ross House outside | Burial ground Dec 11-4 weather permitting (sources differ); Betsy Ross Wed-Mon 10-5 **[checked]**. |
-| 6:00 | Elfreth's Alley | Oldest lived-in street (1702), lit at night. |
-| 6:30-8:00 | Christmas Village + Dilworth Park, dinner from the stalls | Mon noon-8 **[checked]**. |
-| 8:15 | Rocky Steps (optional) | 5 min from 30th St. |
-| 9:05 | 30th Street Station | Train 9:23 (or 7:36 for home by 9:32). |
+- If the Diplomacy pass will not book: the DAR Museum (31 period rooms, free, weekdays to 4 PM), 10 min walk from the hotel.
 
-Swap Old City for Eastern State Penitentiary or the Mutter Museum only if you start them by 2:30 (both Mon 10-5, last entry 4) **[checked]**. National Constitution Center hours for Dec 21 not found. Swap: Benjamin Franklin Museum (NPS, daily 9-5; pages differ) for the Revolution museum.
+## Wednesday, December 23: Home
+
+*Rideshare to DCA at 5:45 AM, about 15 min.*
+
+| Time | Stop | Getting there | Note |
+|---|---|---|---|
+| 6:00-8:20 AM | **Reagan National Airport (DCA)** | rideshare, about 15 min | Wake 5:15, bags packed. Dec 23 is a peak travel day; the early margin is on purpose. Flight 8:20 AM, Tampa 10:57 AM. |
+
+## Not checked
+
+- Arlington House hours (the NPS hours page was empty).
+- St. Nicholas Cathedral: whether visitors can come in after its own liturgy.
+- Poe's grave: the gate hours (sources disagree).
+- Lincoln Memorial Reflecting Pool: closed until Nov 20; status after that not found. Check nps.gov/nama before Saturday night.
+- WWII Memorial fountains: whether they run in December.
+- USS Constellation: the November-December opening time (10 or 11 AM).
+- Dumbarton Oaks museum closing time (the gardens close at 5, last entry 4:30).
+- The Dabney: its own page says one Michelin star in the 2025 guide; no 2026 listing was read.
+- Holiday-week Amtrak changes. Check the train times on amtrak.com when you book.
+
+Marks: checked = read on the place's own page on Dec 9 or Dec 11, 2026 (Nov 10 for the first bookings). confirm = could not be read; check before relying on it. Hours are for the day of the plan.
+
+Where you have been, what you missed and about 60 ideas by theme are in the app (Been and Ideas tabs). Hours sources: `research/checks-2026-12-11.md`; train fares and the day-choice math: `research/planning-notes-nov10-dec9.md`.
