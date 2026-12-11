@@ -65,6 +65,9 @@ tr.go{cursor:pointer}
 .legend span{display:inline-block;margin:0 12px 4px 0;font-size:13px}
 .legend i{display:inline-block;width:24px;border-top:3px solid #555;vertical-align:middle;margin-right:5px}
 .legend i.dash{border-top-style:dashed}
+.stn{display:block;width:18px;height:18px;border-radius:50%;background:#fff;border:3px solid #111;color:#111;font:800 10px/12px system-ui;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,.5)}
+.ln{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 4px 0 2px;vertical-align:-1px;box-shadow:0 0 0 1px #fff}
+.row .t .leg b{display:inline;font-weight:600}
 </style></head><body>
 <header><b>DC Trip</b><span class="sub">Dec 17-23, 2026</span><button id="me" title="Where am I">Where am I</button><button id="big" title="Bigger map">Map +</button></header>
 <div id="map"></div>
@@ -82,6 +85,9 @@ const colorOf=p=>p.layer==='day'?dayOf(p.day).color:p.layer==='been'?'#8a94a3':p
 const hm=s=>{let[h,m]=s.split(':').map(Number);const ap=h>=12&&h<24?'PM':'AM';h=h%12||12;return[h+':'+String(m).padStart(2,'0'),ap]};
 const fmt=t=>{if(!t)return'';const[a,b]=t.split('-');const A=hm(a);if(!b)return A.join(' ');const B=hm(b);return A[1]===B[1]?A[0]+'-'+B[0]+' '+B[1]:A.join(' ')+'-'+B.join(' ')};
 const tmCell=t=>{if(!t)return'';const[a,b]=t.split('-');const A=hm(a);return A.join(' ')+(b?'<small>to '+hm(b).join(' ')+'</small>':'')};
+const chip=g=>'<span class="ln" style="background:'+g.color+'"></span>';
+const railHtml=x=>'<b>'+esc(x.sys)+', about '+x.total+' min</b>: '+(x.w1?'walk '+x.w1+' min to ':'board at ')+'<b>'+esc(x.segs[0].from)+'</b>'+x.segs.map((g,i)=>(i?'; change to ':', ')+chip(g)+esc(g.lines.join(' or '))+' toward '+esc(g.toward)+', '+g.stops+' stop'+(g.stops>1?'s':'')+' to <b>'+esc(g.to)+'</b> ('+g.min+' min)').join('')+(x.w2?', walk '+x.w2+' min':'');
+const legHtml=p=>p.mode==='metro'&&p.transit?railHtml(p.transit):p.mode==='bus'?esc((p.via||'bus')+', about '+p.legMin+' min'):esc(legTxt(p));
 const legTxt=p=>{if(!p.mode)return'';const m=p.mode;
  if(m==='walk')return p.legMin?p.legMin+' min walk'+(p.legKm?' ('+(p.legKm*0.621).toFixed(1)+' mi)':''):'walk';
  if(m==='car')return p.legMin?'about '+(p.legMin+3)+' min by rideshare':'rideshare';
@@ -100,7 +106,13 @@ mk('been','<span class="dot" style="background:#8a94a3"></span>Been before');
 mk('missed','<span class="dot" style="background:#fff;box-shadow:0 0 0 3px #ea580c"></span>Missed last time');
 G.forEach(g=>mk('idea-'+g.name,'<span class="dot" style="background:'+g.color+'"></span>'+esc(g.name)));
 mk('monopt','<span class="dot" style="background:#be123c"></span>Monday swaps');
-LEGS.forEach(l=>L.polyline(l.line,{color:dayOf(l.day).color,weight:l.home?3:4,opacity:l.home?.55:.9,dashArray:l.mode==='metro'?'7 8':l.mode==='train'?'2 9':null,lineCap:'round'}).addTo(layers['day-'+l.day]));
+LEGS.forEach(l=>{const g=layers['day-'+l.day];
+ if(l.mode==='rail'){L.polyline(l.line,{color:'#fff',weight:9,opacity:.9}).addTo(g);L.polyline(l.line,{color:l.color,weight:5,opacity:1}).addTo(g);return}
+ L.polyline(l.line,{color:dayOf(l.day).color,weight:l.sub?3:l.home?3:4,opacity:l.home?.55:.9,lineCap:'round',dashArray:l.sub?'1 7':l.mode==='train'?'2 9':l.mode==='bus'?'10 7':l.mode==='metro'?'7 8':null}).addTo(g)});
+// stations used each day, and (a layer of its own) every Metro and subway station
+STN.forEach(s=>L.marker(s.ll,{icon:L.divIcon({html:'<span class="stn" style="border-color:'+s.colors[0]+'">'+(s.sys==='SEPTA'?'S':'M')+'</span>',className:'',iconSize:[18,18],iconAnchor:[9,9]}),zIndexOffset:500}).bindTooltip(s.name+(s.sys==='SEPTA'?' (subway)':' (Metro)'),{direction:'top',offset:[0,-8]}).addTo(layers['day-'+s.day]));
+const allSt=L.layerGroup();ALLSTN.forEach(s=>L.circleMarker(s.ll,{radius:5,color:'#111',weight:2,fillColor:'#fff',fillOpacity:1}).bindTooltip(s.name+(s.sys==='SEPTA'?' (subway)':' (Metro)')).addTo(allSt));
+overlays['<span class="dot" style="background:#fff;box-shadow:0 0 0 2px #111"></span>All Metro and subway stations']=allSt;
 // a stop that returns to an earlier pin shares that pin: label it with both numbers
 const sameNums={};P.filter(p=>p.same).forEach(p=>{const src=P.find(x=>x.day===p.day&&!x.same&&x.name.split(' (')[0]===p.same)||P.find(x=>x.layer==='base'&&x.name.split(' (')[0]===p.same);if(src)(sameNums[src.id]=sameNums[src.id]||[]).push(p.n)});
 const label=p=>p.layer==='day'?[p.n,...(sameNums[p.id]||[])].join('/'):'';
@@ -121,6 +133,7 @@ function popup(p){
  const pk=picks[p.id]||'';
  return '<div class="pop">'+(p.img?'<img src="'+p.img+'" alt="">':'')+'<span class="muted">'+esc(where(p))+'</span><br><b>'+esc(p.name)+'</b><br>'+esc(p.blurb)+
   (p.status?' <span class="tag">'+esc(p.status)+'</span>':'')+
+  (p.layer==='day'&&p.mode?'<br><span class="muted">Getting here: '+legHtml(p)+'</span>':'')+
   others.map(x=>'<br><b>Stop '+x.n+(x.t?', '+fmt(x.t):'')+':</b> '+esc(x.blurb)).join('')+
   (p.near&&p.near.length?'<br><b>Near here (walk):</b><br>'+p.near.map(x=>x[0]+' min: '+esc(x[1])).join('<br>'):'')+
   '<div class="picks" data-id="'+p.id+'">'+['must','maybe','skip'].map(k=>'<button data-k="'+k+'" class="'+(pk===k?'on':'')+'">'+k[0].toUpperCase()+k.slice(1)+'</button>').join('')+'</div>'+
@@ -148,7 +161,7 @@ const B=pts=>L.latLngBounds(pts);
 let lastFit=null;const fit=pts=>{if(!pts.length)return;lastFit=B(pts);map.invalidateSize();map.fitBounds(lastFit,{padding:[28,28],maxZoom:16,animate:false})};
 const fitBox=b=>{lastFit=L.latLngBounds(b);map.invalidateSize();map.fitBounds(lastFit,{padding:[20,20],animate:false})};
 const DC_BOX=[[38.80,-77.48],[38.96,-77.00]];
-function only(keys){Object.entries(layers).forEach(([k,g])=>{const on=keys.includes(k)||keys.some(x=>x.endsWith('*')&&k.startsWith(x.slice(0,-1)));on?g.addTo(map):map.removeLayer(g)})}
+function only(keys){Object.entries(layers).forEach(([k,g])=>{if(k==='stations')return;const on=keys.includes(k)||keys.some(x=>x.endsWith('*')&&k.startsWith(x.slice(0,-1)));on?g.addTo(map):map.removeLayer(g)})}
 function focus(id){
  const p=P.find(x=>x.id===id);if(!p)return;
  const src=p.same?P.find(x=>x.day===p.day&&!x.same&&x.name.split(' (')[0]===p.same)||P.find(x=>x.layer==='base'&&x.name.split(' (')[0]===p.same):p;
@@ -165,7 +178,7 @@ function stopRow(p){
  return '<div class="row'+(p.opt?' opt':'')+(p.same?' same':'')+'" data-id="'+p.id+'"><div class="tm">'+tmCell(p.t)+'</div>'+
  '<span class="n" style="background:'+colorOf(p)+'">'+p.n+'</span><div class="t"><b>'+esc(p.name)+'</b>'+esc(p.blurb)+
  (p.again?' <span class="again">'+esc(p.again)+'</span>':'')+
- '<span class="leg">'+(p.n===1&&p.mode?'From '+(dayOf(p.day).from==='DCA'?'the airport':'the hotel')+': ':'')+esc(legTxt(p))+'</span></div>'+tag(p.status)+'</div>';
+ '<span class="leg">'+(p.n===1&&p.mode?'From '+(dayOf(p.day).from==='DCA'?'the airport':'the hotel')+': ':'')+legHtml(p)+'</span></div>'+tag(p.status)+'</div>';
 }
 function placeRow(p){
  return '<div class="row" data-id="'+p.id+'"><span class="dot" style="background:'+colorOf(p)+'"></span><div class="t"><b>'+esc(p.name)+'</b><span class="muted small">'+esc(p.blurb)+'</span>'+(p.again?' <span class="again">'+esc(p.again)+'</span>':'')+'</div>'+tag(p.status)+'</div>';
@@ -177,7 +190,7 @@ const R={
   '<table>'+D.map(d=>'<tr class="go" data-go="'+d.key+'"><td style="white-space:nowrap"><b style="color:'+d.color+'">'+esc(d.short)+'</b></td><td>'+esc(d.theme)+'<br><span class="muted small">'+esc(d.move)+'</span></td></tr>').join('')+'</table>'+
   '<h3>Keep these whole</h3><ul>'+TRIP.protect.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>'+
   '<h3>Good to know</h3><ul>'+TRIP.know.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>'+
-  '<p class="legend muted"><span><span class="n" style="background:#2563eb">1</span> plan stop</span><span><i></i>walk or rideshare</span><span><i class="dash"></i>Metro</span><span><i class="dash" style="border-top-style:dotted"></i>Amtrak</span></p>'+
+  '<p class="legend muted"><span><span class="n" style="background:#2563eb">1</span> plan stop</span><span><i></i>walk or rideshare</span><span><span class="ln" style="background:#0076a8"></span>Metro or subway, in the line\'s colour</span><span><span class="stn" style="display:inline-block;vertical-align:middle">M</span> station</span><span><i class="dash" style="border-top-style:dotted"></i>walk to a station</span><span><i class="dash" style="border-top-style:dotted"></i>Amtrak</span></p>'+
   '<h3>Marks</h3><p class="small muted">'+esc(TRIP.marks)+'</p>'+
   '<h3>Not checked</h3><ul class="small">'+TRIP.unchecked.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';
  },
@@ -189,6 +202,7 @@ const R={
   (d.zoom?'<p>'+d.zoom.map(z=>'<button class="btn" data-fit="'+esc(JSON.stringify(z.box))+'">'+esc(z.name)+'</button>').join('')+'</p>':'')+
   (d.intro?'<div class="note">'+esc(d.intro)+'</div>':'')+
   ps.map(stopRow).join('')+
+  (d.home?'<p class="small" style="margin-top:8px"><b>Back to the hotel:</b> '+(d.homeTransit?railHtml(d.homeTransit):d.home==='car'?'rideshare, about '+((d.homeMin||7)+3)+' min':esc(d.home))+'</p>':'')+
   (d.after?'<p class="small muted" style="margin-top:8px">'+esc(d.after)+'</p>':'')+
   (d.notes&&d.notes.length?'<h3>If plans change</h3><ul>'+d.notes.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+
   (d.key==='mon'?'<h3>Swaps for Monday</h3>'+P.filter(p=>p.layer==='monopt').map(placeRow).join(''):'');

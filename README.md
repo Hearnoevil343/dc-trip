@@ -16,6 +16,8 @@ cd app && node build-www.mjs && npx cap sync android
 cd android && gradlew assembleDebug   # needs JDK 21 (JAVA_HOME) and the Android SDK in local.properties
 ```
 
+Metro and subway legs are planned by `dc-map/transit.mjs` on `dc-map/transit.json`, made from the WMATA and SEPTA GTFS schedules by `python -I dc-map/gtfs-prep.py <wmata.zip> <septa.zip>` (feed links in that file): walk to the best station, the line and direction, scheduled minutes between stations, about 5 min of waiting and 5 min per change. `node dc-map/build.mjs --compare` prints every rideshare leg next to its best Metro option.
+
 `dc-map/places.mjs` is the only file to edit by hand. The build checks that the gap between every two stops covers the travel time and prints any that do not.
 
 ## Sources
