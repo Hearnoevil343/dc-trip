@@ -2,6 +2,8 @@
 
 A week in Washington, DC with a train day to Baltimore and Philadelphia on Monday Dec 21.
 
+**Website: https://hearnoevil343.github.io/dc-trip/** (on a phone, open it in Chrome and choose "Add to Home screen" for an icon). Each day has its own link, for example https://hearnoevil343.github.io/dc-trip/#mon.
+
 - **`index.html`**: the whole trip in one page. Map with every stop numbered by day, real walking and driving routes, photos, a tab for each day with times, the book list with tick boxes, where we have been, what we missed, and about 60 ideas by theme. Works on a phone; needs the internet only for the map tiles.
 - **`dc-2026-12-itinerary.md`**: the same plan as text.
 - **The Android app**: the same page as an app. Download `dc-trip.apk` from the latest release on the phone, open it, and allow "install from this source" when Android asks. Location permission is only for the "Where am I" button.
