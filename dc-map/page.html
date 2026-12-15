@@ -105,7 +105,7 @@ D.forEach(d=>mk('day-'+d.key,'<span class="dot" style="background:'+d.color+'"><
 mk('been','<span class="dot" style="background:#8a94a3"></span>Been before');
 mk('missed','<span class="dot" style="background:#fff;box-shadow:0 0 0 3px #ea580c"></span>Missed last time');
 G.forEach(g=>mk('idea-'+g.name,'<span class="dot" style="background:'+g.color+'"></span>'+esc(g.name)));
-mk('monopt','<span class="dot" style="background:#be123c"></span>Monday swaps');
+mk('monopt','<span class="dot" style="background:#be123c"></span>Monday choices');
 LEGS.forEach(l=>{const g=layers['day-'+l.day];
  if(l.mode==='rail'){L.polyline(l.line,{color:'#fff',weight:9,opacity:.9}).addTo(g);L.polyline(l.line,{color:l.color,weight:5,opacity:1}).addTo(g);return}
  L.polyline(l.line,{color:dayOf(l.day).color,weight:l.sub?3:l.home?3:4,opacity:l.home?.55:.9,lineCap:'round',dashArray:l.sub?'1 7':l.mode==='train'?'2 9':l.mode==='bus'?'10 7':l.mode==='metro'?'7 8':null}).addTo(g)});
@@ -125,7 +125,7 @@ function icon(p){
  else h='<span style="display:block;width:15px;height:15px;border-radius:50%;background:'+c+';box-shadow:'+ring+'"></span>';
  return L.divIcon({html:h,className:'',iconSize:[w,22],iconAnchor:[w/2,11],popupAnchor:[0,-12]});
 }
-const where=p=>p.layer==='day'?dayOf(p.day).label+', stop '+p.n+(p.t?', '+fmt(p.t):''):p.layer==='idea'?'Idea: '+p.group:p.layer==='been'?'Been before':p.layer==='missed'?'Missed last time':p.layer==='monopt'?'Monday swap, '+p.city:'';
+const where=p=>p.layer==='day'?dayOf(p.day).label+', stop '+p.n+(p.t?', '+fmt(p.t):''):p.layer==='idea'?'Idea: '+p.group:p.layer==='been'?'Been before':p.layer==='missed'?'Missed last time':p.layer==='monopt'?'Monday choice, '+p.city:'';
 function popup(p){
  const sv='https://www.google.com/maps/@?api=1&map_action=pano&viewpoint='+p.ll[0]+','+p.ll[1];
  const go='https://www.google.com/maps/dir/?api=1&destination='+p.ll[0]+','+p.ll[1];
@@ -205,7 +205,7 @@ const R={
   (d.home?'<p class="small" style="margin-top:8px"><b>Back to the hotel:</b> '+(d.homeTransit?railHtml(d.homeTransit):d.home==='car'?'rideshare, about '+((d.homeMin||7)+3)+' min':esc(d.home))+'</p>':'')+
   (d.after?'<p class="small muted" style="margin-top:8px">'+esc(d.after)+'</p>':'')+
   (d.notes&&d.notes.length?'<h3>If plans change</h3><ul>'+d.notes.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'')+
-  (d.key==='mon'?'<h3>Swaps for Monday</h3>'+P.filter(p=>p.layer==='monopt').map(placeRow).join(''):'');
+  (d.key==='mon'?'<h3>Choices for Monday</h3>'+P.filter(p=>p.layer==='monopt').map(placeRow).join(''):'');
  },
  book(){
   return '<h2>Book and buy</h2><p class="muted small">Tick each one when it is done; the ticks stay on this phone. Nothing here has been booked for you.</p>'+

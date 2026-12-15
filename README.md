@@ -1,6 +1,6 @@
 # DC trip, December 17-23, 2026
 
-A week in Washington, DC with a train day to Baltimore and Philadelphia on Monday Dec 21.
+A week in Washington, DC, Dec 17-23.
 
 **Website: https://hearnoevil343.github.io/dc-trip/** (on a phone, open it in Chrome and choose "Add to Home screen" for an icon). Each day has its own link, for example https://hearnoevil343.github.io/dc-trip/#mon.
 
