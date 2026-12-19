@@ -6,8 +6,8 @@ The app (`index.html`, or the Android app) holds the same plan with the map, pho
 
 ## Keep these whole
 
-- Sat: Hillwood, the Tsars' jewelry.
-- Sun: the Divine Liturgy at Saint Sophia (9:30 AM).
+- Sat: the National Cathedral (it has no sightseeing on Sunday).
+- Sun: the Divine Liturgy at Saint Sophia (9:30 AM), then Hillwood, the Tsars' jewelry.
 - Mon: the Udvar-Hazy annex and River-Sea Chocolates.
 - Tue: dinner at the Dabney.
 
@@ -19,12 +19,12 @@ The app (`index.html`, or the Android app) holds the same plan with the map, pho
 | Now | National Museum of American Diplomacy, Tue Dec 22, 10:00 AM entry | Free timed pass. The name on each pass must match the adult's ID; under-16s need no ID. [diplomacy.state.gov/visiting](https://diplomacy.state.gov/visiting) |
 | Now | African American History museum, Tue Dec 22, about 11:55 AM | Free timed-entry passes, one for each of you. [nmaahc.si.edu](https://nmaahc.si.edu/visit/plan-your-visit) |
 | Now | U.S. Capitol tour, Tue Dec 22, about 3:00 PM | Free; reserve on the Capitol Visitor Center site (last tour 3:20). [visitthecapitol.gov](https://www.visitthecapitol.gov/visit/book-a-tour) |
-| Today, Sat | Hillwood, Sat Dec 19, from 10:00 AM | No reservation needed: walk in any time 10-5 (suggested $20 adult, $5 ages 6-18). Booking online only speeds up check-in. [hillwoodmuseum.org](https://secure.hillwoodmuseum.org/) |
-| Today, Sat | National Cathedral sightseeing, Sat Dec 19 (10 AM-4 PM); Christmas guided tour at 1:30 PM | Tickets from the cathedral calendar. Whether they sell at the door was not read: buy on the phone before the ride over. [cathedral.org calendar](https://cathedral.org/calendar/?date=2026-12-19) |
+| Sunday | Hillwood, Sun Dec 20, about 11:40 AM | No reservation needed: walk in any time 10-5 (suggested $20 adult, $5 ages 6-18). Booking online only speeds up check-in. [hillwoodmuseum.org](https://secure.hillwoodmuseum.org/) |
+| Today, Sat | National Cathedral sightseeing, Sat Dec 19 (10 AM-4 PM); Christmas guided tours at 12:30 and 1:30 PM | Tickets from the cathedral calendar. Whether they sell at the door was not read: buy on the phone before the ride over. [cathedral.org calendar](https://cathedral.org/calendar/?date=2026-12-19) |
 | Before Monday | River-Sea Chocolates tasting or kids bean-to-bar class, Mon Dec 21, about 1:30 PM | Optional: the shop and hot chocolate cafe need no booking (Mon 11-7). "Book a Tasting" on their site (FareHarbor) shows the times. [riverseachocolates.com](https://www.riverseachocolates.com) |
-| Now | Dumbarton Oaks gardens, Sun Dec 20, about 2:30 PM | Free, but winter garden entry needs a reservation (Eventbrite). The museum needs none. [Garden reservations](https://2026-do-garden-winter-reservations.eventbrite.com) |
-| This week | Dinners: Rasika Sat about 6:15 PM, Clyde's Sun 6:00 PM | OpenTable or each restaurant's site. |
-| Optional | Tudor Place house tour, Sun Dec 20, about 1:00 PM | Guided tours only, Sunday noon-4. Book a time on their site. [tudorplace.org](https://tudorplace.org) |
+| Today, Sat | Dumbarton Oaks gardens, Sat Dec 19, about 3:30 PM | Free, but winter garden entry needs a reservation and nothing is sold at the gate (gardens 2-5, last entry 4:30). The museum needs none. [Garden reservations](https://2026-do-garden-winter-reservations.eventbrite.com) |
+| This week | Dinners: Clyde's Sat 6:00 PM, Rasika Sun about 6:15 PM | OpenTable or each restaurant's site. |
+| Optional | Tudor Place house tour, Sat Dec 19, about 2:35 PM | Guided tours only, the last at 3:00 PM. Walk-ins as space allows; booking a time on their site makes it sure. [tudorplace.org](https://tudorplace.org/visit/) |
 
 ## Good to know
 
@@ -66,41 +66,46 @@ If plans change:
 | Time | Stop | Getting there | Note |
 |---|---|---|---|
 
-## Saturday, December 19: The Tsars' jewelry at Hillwood, the National Cathedral, then an easy evening: the portrait gallery and Rasika
+## Saturday, December 19: The National Cathedral, then Georgetown: Tudor Place, Dumbarton Oaks, the old streets at dusk
 
-*Rideshare to Hillwood (about 15 min), on to the cathedral (about 10 min), then down to the hotel. A short evening downtown, rideshare home.*
+*Rideshare up to the cathedral (about 13 min), then one mile down Wisconsin Ave to Georgetown (about 8 min). After that everything is on foot. Rideshare or a 25 min walk home.*
 
-Changed Sat Dec 19. The Udvar-Hazy annex and the chocolate shop moved to Monday. Hillwood moved here from Sunday so it gets a whole morning. Hillwood and the cathedral were both read as open today on their own pages this morning. Running late is fine: Hillwood takes walk-ins until 5, and the cathedral lets people in until 3:45.
+Changed Sat Dec 19, late morning: Hillwood moved to Sunday, right after the liturgy, because Saint Sophia and Hillwood are 10 min apart. The cathedral is today because it has no sightseeing on Sundays. Hours below were read today on each place's own page.
 
 | Time | Stop | Getting there | Note |
 |---|---|---|---|
-| 10:00 AM-12:30 PM | **Hillwood Estate, Museum and Gardens** | rideshare, about 15 min | The Tsars' jewelry and treasures: two imperial Faberge eggs (the Catherine the Great Egg, 1914, and the Twelve Monogram Egg), Empress Alexandra's diamond wedding crown, the Icon Room, and the mansion dressed for Christmas. Open today 10-5; walk in, no reservation needed. Suggested $20 adult, $5 ages 6-18. Lunch at the cafe on the grounds (cafe hours not read). |
-| 12:50-3:00 PM | **Washington National Cathedral** | rideshare, about 11 min | Sightseeing today 10 AM-4 PM. The moon rock window, the crypt chapels, the Darth Vader grotesque high on the northwest tower. A Christmas guided tour runs at 1:30 PM (one hour); a free bell recital plays outside at 12:30. Tickets are on the cathedral calendar (Book tab); buy on the phone on the ride over. |
-| 3:25-4:30 PM | **Hotel Hive: rest** (optional) | rideshare, about 13 min | An hour off your feet before the evening. Feeling good: skip it and go straight downtown. |
-| 4:45-6:00 PM | **National Portrait Gallery + American Art Museum** (optional) | rideshare, about 8 min | One 1836 building, two free museums, open to 7 PM. America's Presidents gallery upstairs; the glass-roofed Kogod Courtyard to sit. |
-| 6:15 PM | **Dinner: Rasika** | 6 min walk | Modern Indian. Saturday dinner from 4:30 PM. An early table keeps the night short; if you booked 7:30, ask to come earlier. |
+| 11:30 AM-1:15 PM | **Washington National Cathedral** | rideshare, about 12 min | Sightseeing today 10 AM-4 PM. The moon rock in the Space Window, the crypt chapels, the Darth Vader grotesque high on the northwest tower (use the phone zoom). Christmas guided tours at 12:30 and 1:30 PM (one hour); a free bell recital plays outside at 12:30. Tickets are on the cathedral calendar (Book tab); buy on the phone on the ride over. |
+| 1:30-2:20 PM | **Lunch in Georgetown** | rideshare, about 11 min | Wisconsin Ave and M St: pick what looks good. Baked & Wired (cupcakes, 1052 Thomas Jefferson St NW) is 5 min away for after. |
+| 2:35-3:25 PM | **Tudor Place** (optional) | 10 min walk | The 1816 house Martha Washington's granddaughter built, with George and Martha Washington's own things on show. Guided tours only, the last at 3:00 PM; walk-ins as space allows. Suggested $10 adult, $5 ages 6-18. |
+| 3:30-4:45 PM | **Dumbarton Oaks** | 7 min walk | Around the corner from Tudor Place. The museum (Byzantine gold, Pre-Columbian galleries) is free with no ticket, open 11:30-5:30. The winter gardens are 2-5 PM, last entry 4:30: free, but reserve online first, nothing is sold at the gate. |
+| 5:05-5:45 PM | **Georgetown at dusk** | 16 min walk | M Street shops, the C&O Canal locks, and the Exorcist Steps at 36th and Prospect. |
+| 6:00 PM | **Dinner: Clyde's of Georgetown** | 2 min walk | A Georgetown standby since 1963. Reserve, or walk in early. |
 
 If plans change:
 
-- Late start: do Hillwood whenever you get there and still reach the cathedral by 3:00. If that will not fit, the cathedral also sells sightseeing Monday 10-5 and Tuesday 11-5.
-- Too tired for the evening: stop after the cathedral and eat near the hotel. The portrait gallery is open to 7 PM every day.
-- The DowntownDC Holiday Market is outside the gallery door (F St, Saturday 11 AM-9 PM), if Friday's winter market was a different one.
+- Skipping Tudor Place: go straight to Dumbarton Oaks after lunch (the museum is open from 11:30, the gardens from 2:00).
+- Short on energy: the cathedral and lunch alone are a fair day. The hotel is a 10 min ride from Georgetown.
+- One exhibition at Dumbarton Oaks (A Collector's Passion) is closed Dec 15-21; the rest of the museum is open.
 
-## Sunday, December 20: The Divine Liturgy, then Georgetown: Tudor Place, Dumbarton Oaks, the old streets at dusk
+## Sunday, December 20: The Divine Liturgy at Saint Sophia, then the Tsars' jewelry at Hillwood
 
-*Rideshare to Saint Sophia (10 min), then down to Georgetown (about 10 min). After that everything is on foot. Rideshare or a 25 min walk home.*
+*Rideshare to Saint Sophia (10 min), on to Hillwood (about 12 min), back to the hotel (about 15 min). A short evening downtown, rideshare home.*
 
-Changed Sat Dec 19: Hillwood moved to Saturday, so this day has no rush. The National Cathedral has no sightseeing on Sundays; it was Saturday.
+Changed Sat Dec 19: Hillwood sits right after the liturgy, 10 min away, and has the whole afternoon. It is open Sunday 10-5 with no reservation needed (its booking page, read Dec 19).
 
 | Time | Stop | Getting there | Note |
 |---|---|---|---|
-| 9:15-11:00 AM | **Saint Sophia Greek Orthodox Cathedral** | rideshare, about 10 min | Divine Liturgy 9:30 AM (Orthros from 8:30). Come a little early to look at the gold mosaics. |
-| 11:05-11:20 AM | **St. Nicholas Cathedral** (optional) | 6 min walk | One block away: Russian Orthodox tradition, painted from floor to dome. A look if the doors are open after its own liturgy. The Russian thread after Saturday's Hillwood. [confirm] |
-| 11:45 AM-12:45 PM | **Lunch in Georgetown** | rideshare, about 9 min | Wisconsin Ave and M St: pick what looks good. Baked & Wired (cupcakes, 1052 Thomas Jefferson St NW) is 5 min away for after. |
-| 1:00-1:50 PM | **Tudor Place** (optional) | 10 min walk | The 1816 house Martha Washington's granddaughter built, with Washington family pieces. Sunday noon-4, guided house tours only: book a tour time on their site first (tour times not read). [confirm] |
-| 2:00-4:15 PM | **Dumbarton Oaks** | 7 min walk | Around the corner from Tudor Place. The Byzantine gold and the Pre-Columbian galleries, and the winter gardens at your reserved time (gardens 2-5 PM, last entry 4:30, free but reserve ahead). |
-| 4:30-5:45 PM | **Georgetown at dusk** | 16 min walk | M Street shops, the C&O Canal locks, and the Exorcist Steps at 36th and Prospect. |
-| 6:00 PM | **Dinner: Clyde's of Georgetown** | 2 min walk | A Georgetown standby since 1963. Reserve. |
+| 9:15-11:00 AM | **Saint Sophia Greek Orthodox Cathedral** | rideshare, about 10 min | Orthros 8:30 AM, Divine Liturgy 9:30 AM (the cathedral's own site, read Dec 19: the Sunday before the Nativity). Come a little early to look at the gold mosaics. |
+| 11:05-11:20 AM | **St. Nicholas Cathedral** (optional) | 6 min walk | One block away: Russian Orthodox tradition, painted from floor to dome. A look if the doors are open after its own liturgy. The Russian thread before Hillwood. [confirm] |
+| 11:40 AM-2:30 PM | **Hillwood Estate, Museum and Gardens** | rideshare, about 12 min | The Tsars' jewelry and treasures: two imperial Faberge eggs (the Catherine the Great Egg, 1914, and the Twelve Monogram Egg), Empress Alexandra's diamond wedding crown, the Icon Room, and the mansion dressed for Christmas. Lunch first at the cafe on the grounds (cafe hours not read). Open 10-5; walk in. Suggested $20 adult, $5 ages 6-18. Stay as long as you like: nothing after it is fixed. |
+| 2:55-4:30 PM | **Hotel Hive: rest** (optional) | rideshare, about 16 min | Off your feet before the evening. |
+| 4:45-6:00 PM | **National Portrait Gallery + American Art Museum** (optional) | rideshare, about 8 min | One 1836 building, two free museums, open to 7 PM. America's Presidents gallery upstairs; the glass-roofed Kogod Courtyard to sit. |
+| 6:15 PM | **Dinner: Rasika** | 6 min walk | Modern Indian. Sunday dinner 4:30-9:30 PM; reserve. An early table keeps the night short. |
+
+If plans change:
+
+- An easier night: skip the gallery. Rasika has a second restaurant, Rasika West End (1190 New Hampshire Ave NW), a short walk from the hotel; its hours were not read.
+- The DowntownDC Holiday Market is outside the gallery door (F St), if Friday's winter market was a different one.
 
 ## Monday, December 21: The Udvar-Hazy annex and the chocolate shop
 
@@ -153,7 +158,6 @@ If plans change:
 - St. Nicholas Cathedral: whether visitors can come in after its own liturgy.
 - Hillwood cafe hours.
 - National Cathedral: whether tickets are sold at the door.
-- Tudor Place: Sunday tour times.
 - River-Sea Chocolates: Monday tasting and class times.
 - Sully Historic Site: Monday hours.
 - Lincoln Memorial Reflecting Pool: closed until Nov 20; status after that not found. Check nps.gov/nama before Thursday.
@@ -162,6 +166,6 @@ If plans change:
 - Dumbarton Oaks museum closing time (the gardens close at 5, last entry 4:30).
 - The Dabney: its own page says one Michelin star in the 2025 guide; no 2026 listing was read.
 
-Marks: checked = read on the place's own page on Dec 9 or Dec 11, 2026 (Nov 10 for the first bookings). confirm = could not be read; check before relying on it. Hours are for the day of the plan. Hillwood, the National Cathedral, Udvar-Hazy and River-Sea Chocolates were read again on Dec 19. Metro times: WMATA schedule (GTFS, Oct 2024, the newest public copy).
+Marks: checked = read on the place's own page on Dec 9 or Dec 11, 2026 (Nov 10 for the first bookings). confirm = could not be read; check before relying on it. Hours are for the day of the plan. Hillwood, the National Cathedral, Saint Sophia, Tudor Place, Dumbarton Oaks, Rasika, Udvar-Hazy and River-Sea Chocolates were read again on Dec 19. Metro times: WMATA schedule (GTFS, Oct 2024, the newest public copy).
 
 Where you have been, what you missed and about 60 ideas by theme are in the app (Been and Ideas tabs). Hours sources: `research/checks-2026-12-11.md`; train fares and the day-choice math: `research/planning-notes-nov10-dec9.md`.
