@@ -6,7 +6,7 @@ The app (`index.html`, or the Android app) holds the same plan with the map, pho
 
 ## Keep these whole
 
-- Sat: the Wharf, the Russian cathedral and the Tibetan shrine room.
+- Sat: the Tibetan shrine room and the Wharf.
 - Sun: the Divine Liturgy at Saint Sophia (9:30 AM), then Hillwood, the Tsars' jewelry.
 - Mon: the Udvar-Hazy annex, then River-Sea Chocolates at Union Market.
 - Tue: dinner at the Dabney.
@@ -65,22 +65,24 @@ If plans change:
 | Time | Stop | Getting there | Note |
 |---|---|---|---|
 
-## Saturday, December 19: A small Russian cathedral on St. Nicholas Day, the Tibetan Buddhist Shrine Room, then the Wharf
+## Saturday, December 19: One part of town: the Tibetan Buddhist Shrine Room, the Mall beside it, then the Wharf
 
-*Train, bus and feet, no rideshare: one bus up 16th St to the Russian cathedral and back, the Metro to the Mall, a walk to the Wharf, the Metro home from L'Enfant Plaza.*
+*One Metro ride, then all on foot: Blue, Orange or Silver from Foggy Bottom-GWU to Smithsonian, short walks along Independence Ave, a 15 min walk down 7th St SW to the Wharf, and the Metro home from L'Enfant Plaza.*
 
-Changed Sat Dec 19 to what you asked for: the Wharf, a smaller Orthodox church, a Buddhist temple room, by transit. The Russian cathedral is the one stop off the Metro; skip it and the day is the shrine room and the Wharf, all train and feet. Bus routes are from Google Maps transit, read today.
+Changed Sat Dec 19: no trip north today, since Sunday is up there. Everything today is within a mile. The Smithsonian museums here are free, need no pass, and are open 10-5:30.
 
 | Time | Stop | Getting there | Note |
 |---|---|---|---|
-| 12:10-1:00 PM | **St. John the Baptist Russian Orthodox Cathedral** (optional) | Blue, Orange or Silver two stops downtown, then the D6X or D60 bus up 16th St NW to Shepherd St, one block from the church, about 38 min | A small onion-domed Russian church. Today is its St. Nicholas Day: a market in the main hall with food, drinks, music and shopping, from about 10:30 AM (no end time listed, so come first). Lunch here. Vigil tonight at 5:00 PM if you want a service. |
-| 1:45-2:40 PM | **Tibetan Buddhist Shrine Room, National Museum of Asian Art** | D60 bus south on 16th St NW, then Blue, Orange or Silver to Smithsonian, about 38 min | East Building, Gallery 26: more than 200 gilded bronzes, paintings, silk hangings and carpets from Tibet, China and Mongolia, set up as a real shrine. Free; museum open 10-5:30. Straight from the hotel instead: Blue, Orange or Silver, 5 stops to Smithsonian, Independence Ave exit. |
-| 3:05-6:30 PM | **The Wharf** | 16 min walk | The piers, the shops, the fire pits and the old Municipal Fish Market at the west end. The Wharf Ice Rink on Transit Pier opens for the season today (rink hours not read on its own page; one outside listing says noon-10 PM; no cash). Dusk on the water is about 4:50. Dinner here on the water; nothing is booked. |
+| 12:00-1:00 PM | **Tibetan Buddhist Shrine Room, National Museum of Asian Art** | Metro about 23 min: walk 7 min to Foggy Bottom-GWU, Blue Line or Orange Line or Silver Line 5 stops toward Largo to Smithsonian, walk 4 min | East Building, Gallery 26: more than 200 gilded bronzes, paintings, silk hangings and carpets from Tibet, China and Mongolia, set up as a real shrine. Then walk through to the Freer side for the gilded Peacock Room. Free; open 10-5:30. |
+| 1:15-2:00 PM | **Lunch: Mitsitam Cafe, Museum of the American Indian** | 14 min walk | Native foods from five regions, the best museum food on the Mall (11-3, read Dec 11). The museum around it is free if you want a look. |
+| 2:10-3:00 PM | **Hirshhorn Museum** (optional) | 10 min walk | The round one, two blocks back toward 7th St: modern art that a 10 year old can react to, and big sculpture outside. Free, no pass, open 10-5:30. |
+| 3:20-6:30 PM | **The Wharf** | 18 min walk | The piers, the shops, the fire pits and the old Municipal Fish Market at the west end. The Wharf Ice Rink on Transit Pier opens for the season today (rink hours not read on its own page; one outside listing says noon-10 PM; no cash). Dusk on the water is about 4:50. Dinner here on the water; nothing is booked. |
 
 If plans change:
 
-- If the market at the Russian cathedral has wound down, the church itself is the stop: stay 20 min and go on.
-- The National Cathedral has no sightseeing on Sunday. Inside visits: Monday 10-5 or Tuesday 11-5. Sunday you can see the outside, 5 min on foot from Saint Sophia.
+- More in the same few blocks, if you want it: the National Museum of African Art (next door to the Asian Art museum, free), the Museum of the Bible (4th and D St SW, paid, about $35 an adult by outside listings; hours and price not read), ARTECHOUSE (light-and-sound art rooms on Maryland Ave SW, paid; not read).
+- Home: 12 min on foot from the Wharf to L'Enfant Plaza, then Blue, Orange or Silver 6 stops to Foggy Bottom-GWU.
+- The Russian cathedral (St. John the Baptist) is off today: it is under Ideas, Churches.
 
 ## Sunday, December 20: The Divine Liturgy at Saint Sophia, then the Tsars' jewelry at Hillwood
 
