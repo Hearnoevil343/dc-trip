@@ -6,8 +6,9 @@ The app (`index.html`, or the Android app) holds the same plan with the map, pho
 
 ## Keep these whole
 
-- Sat: River-Sea Chocolates, the tasting or kids class.
-- Sun: the Divine Liturgy at Saint Sophia (9:30 AM) and Hillwood.
+- Sat: Hillwood, the Tsars' jewelry.
+- Sun: the Divine Liturgy at Saint Sophia (9:30 AM).
+- Mon: the Udvar-Hazy annex and River-Sea Chocolates.
 - Tue: dinner at the Dabney.
 
 ## Book and buy, in this order
@@ -20,12 +21,12 @@ The app (`index.html`, or the Android app) holds the same plan with the map, pho
 | Now | African American History museum, Tue Dec 22, about 11:55 AM | Free timed-entry passes, one for each of you. [nmaahc.si.edu](https://nmaahc.si.edu/visit/plan-your-visit) |
 | Now | U.S. Capitol tour, Tue Dec 22, about 3:00 PM | Free; reserve on the Capitol Visitor Center site (last tour 3:20). [visitthecapitol.gov](https://www.visitthecapitol.gov/visit/book-a-tour) |
 | Now | Air and Space Museum, Fri Dec 18, about 1:10 PM | Free timed pass for everyone, any age. [airandspace.si.edu](https://airandspace.si.edu/visit/museum-dc) |
-| Now | Hillwood, Sun Dec 20, about 11:40 AM | Reserve on their site (suggested $20 adult, $5 ages 6-18). [hillwoodmuseum.org](https://www.hillwoodmuseum.org/visit) |
-| Now | River-Sea Chocolates tasting or kids bean-to-bar class, Sat Dec 19, about 1:45 PM | "Book a Tasting" on their site (FareHarbor). Times show inside the booking page. [riverseachocolates.com](https://www.riverseachocolates.com) |
+| Today, Sat | Hillwood, Sat Dec 19, from 10:00 AM | No reservation needed: walk in any time 10-5 (suggested $20 adult, $5 ages 6-18). Booking online only speeds up check-in. [hillwoodmuseum.org](https://secure.hillwoodmuseum.org/) |
+| Today, Sat | National Cathedral sightseeing, Sat Dec 19 (10 AM-4 PM); Christmas guided tour at 1:30 PM | Tickets from the cathedral calendar. Whether they sell at the door was not read: buy on the phone before the ride over. [cathedral.org calendar](https://cathedral.org/calendar/?date=2026-12-19) |
+| Before Monday | River-Sea Chocolates tasting or kids bean-to-bar class, Mon Dec 21, about 1:30 PM | Optional: the shop and hot chocolate cafe need no booking (Mon 11-7). "Book a Tasting" on their site (FareHarbor) shows the times. [riverseachocolates.com](https://www.riverseachocolates.com) |
 | Now | Dumbarton Oaks gardens, Sun Dec 20, about 2:30 PM | Free, but winter garden entry needs a reservation (Eventbrite). The museum needs none. [Garden reservations](https://2026-do-garden-winter-reservations.eventbrite.com) |
 | This week | Dinners: Founding Farmers Thu 5:45 PM, Rasika Sat 7:30 PM, Clyde's Sun 6:00 PM | OpenTable or each restaurant's site. |
-| Optional | Sully Historic Site, Sat Dec 19, 3:00 PM house tour | $10 adult, $8 ages 5-15. Phone 703-437-1794 to confirm December times. [Sully tours](https://www.fairfaxcounty.gov/parks/sully-historic-site/tours) |
-| Optional | Arlington cemetery tram, Fri Dec 18, about 9:15 AM | Sold at the Welcome Center or online; adult from $21.50. Service ends 11 AM that day. [arlingtontours.com](https://www.arlingtontours.com/tickets) |
+| Optional | Tudor Place house tour, Sun Dec 20, about 1:00 PM | Guided tours only, Sunday noon-4. Book a time on their site. [tudorplace.org](https://tudorplace.org) |
 | Wed Dec 16 | Check the Reflecting Pool notice before Thursday's walk | It was closed until Nov 20; nothing found after that. [nps.gov National Mall alerts](https://www.nps.gov/nama/planyourvisit/conditions.htm) |
 
 ## Good to know
@@ -33,8 +34,7 @@ The app (`index.html`, or the Android app) holds the same plan with the map, pho
 - Metro first. Every Metro and subway leg shows the station to walk to, the line and direction, the stop to get off at and the minutes, from WMATA's own schedule plus about 5 min of waiting. Rideshare only where no train is close: Chantilly, the cathedrals and Hillwood, and late at night.
 - Metro track work, Sun Dec 20 to Wed Dec 30: Orange, Silver and Blue trains come about every 20 min, and the Blue Line runs only between Franconia-Springfield and Foggy Bottom. Tuesday's ride to the Capitol is a rideshare for that reason. Thursday, Friday and Saturday are before it.
 - Sunset is about 4:48 PM all week, dark by 5:20. Thursday's monuments walk starts in daylight and ends at the lit Christmas tree.
-- Arlington: the cemetery tram stops at 11 AM on Fri Dec 18 and does not run Sat Dec 19 (Wreaths Across America). Friday rides it early and walks out.
-- The National Cathedral has no sightseeing on Sundays. It is off the plan now: it is under Ideas, Churches.
+- The National Cathedral: sightseeing Sat Dec 19 10-4 (on Saturday's plan), none on Sunday, Mon 10-5, Tue 11-5 (its own calendar, read Dec 19).
 - Lafayette Square and Pennsylvania Ave in front of the White House are fenced off all of December. See the White House from the Ellipse, by the National Christmas Tree.
 - Smithsonian museums are free. Air and Space and the African American History museum need a free timed pass for everyone; Udvar-Hazy does not.
 
@@ -86,53 +86,58 @@ If plans change:
 - Still want the shopping: Fashion Centre at Pentagon City is two Blue Line stops past Arlington Cemetery; go there instead of the rink.
 - The Pentagon Memorial is off: you have been, and it was not worth a second visit.
 
-## Saturday, December 19: Udvar-Hazy and chocolate, then the portrait gallery, the holiday market and Rasika
+## Saturday, December 19: The Tsars' jewelry at Hillwood, the National Cathedral, then the portrait gallery, the holiday market and Rasika
 
-*Rideshare out to Chantilly (about 45 min) and back. The evening is all within a few blocks downtown, rideshare home.*
+*Rideshare to Hillwood (about 15 min), on to the cathedral (about 10 min), then down to the hotel. The evening is all within a few blocks downtown, rideshare home.*
+
+Changed Sat Dec 19. The Udvar-Hazy annex and the chocolate shop moved to Monday. Hillwood moved here from Sunday so it gets a whole morning. Hillwood and the cathedral were both read as open today on their own pages this morning. Running late is fine: Hillwood takes walk-ins until 5, and the cathedral lets people in until 3:45.
 
 | Time | Stop | Getting there | Note |
 |---|---|---|---|
-| 10:00 AM-12:45 PM | **Steven F. Udvar-Hazy Center** | rideshare, about 46 min | The giant hangar: Space Shuttle Discovery, the SR-71 Blackbird, Concorde, the Enola Gay, the restoration hangar. Free, no pass, open 10-5:30. |
-| 1:00-2:45 PM | **River-Sea Chocolates** | rideshare, about 12 min | Lunch nearby first, then the booked tasting or kids bean-to-bar class at about 1:45 (book on their site), and the hot chocolate cafe. Open 11-6 Saturdays. |
-| 3:00-4:00 PM | **Sully Historic Site** (optional) | rideshare, about 7 min | The 1794 house of Richard Bland Lee, Virginia's first congressman, 5 min from the museum. The 3:00 PM house tour, $10 adult, $8 ages 5-15. |
-| 5:00-6:15 PM | **National Portrait Gallery + American Art Museum** | rideshare, about 46 min | One 1836 building, two free museums, open to 7 PM. America's Presidents gallery upstairs; the glass-roofed Kogod Courtyard to sit. |
-| 6:15-7:15 PM | **DowntownDC Holiday Market** | walk | F St NW between 7th and 9th, right outside the museum door. Crafts, food, hot drinks. Saturday 11 AM-9 PM. |
-| 7:30 PM | **Dinner: Rasika** | 6 min walk | Modern Indian, somewhere new rather than Jaleo or Old Ebbitt. Saturday dinner 4:30-10:30 PM; reserve. |
+| 10:00 AM-12:30 PM | **Hillwood Estate, Museum and Gardens** | rideshare, about 15 min | The Tsars' jewelry and treasures: two imperial Faberge eggs (the Catherine the Great Egg, 1914, and the Twelve Monogram Egg), Empress Alexandra's diamond wedding crown, the Icon Room, and the mansion dressed for Christmas. Open today 10-5; walk in, no reservation needed. Suggested $20 adult, $5 ages 6-18. Lunch at the cafe on the grounds (cafe hours not read). |
+| 12:50-3:00 PM | **Washington National Cathedral** | rideshare, about 11 min | Sightseeing today 10 AM-4 PM. The moon rock window, the crypt chapels, the Darth Vader grotesque high on the northwest tower. A Christmas guided tour runs at 1:30 PM (one hour); a free bell recital plays outside at 12:30. Tickets are on the cathedral calendar (Book tab); buy on the phone on the ride over. |
+| 3:25-4:30 PM | **Hotel Hive: rest** (optional) | rideshare, about 13 min | An hour off your feet before the evening. Feeling good: skip it and go straight downtown. |
+| 4:45-6:00 PM | **National Portrait Gallery + American Art Museum** | rideshare, about 8 min | One 1836 building, two free museums, open to 7 PM. America's Presidents gallery upstairs; the glass-roofed Kogod Courtyard to sit. |
+| 6:00-7:15 PM | **DowntownDC Holiday Market** | walk | F St NW between 7th and 9th, right outside the museum door. Crafts, food, hot drinks. Saturday 11 AM-9 PM. |
+| 7:30 PM | **Dinner: Rasika** | 6 min walk | Modern Indian, somewhere new rather than Jaleo or Old Ebbitt. Saturday dinner 4:30-10:30 PM; reserve, or eat at the market. |
 
 If plans change:
 
-- Cheaper than a rideshare to Chantilly: the Silver Line to Washington Dulles Airport station (about 55 min from Foggy Bottom, no change), then a 10 min rideshare to the museum.
-- Instead of the evening downtown: Frying Pan Farm Park's Holiday on the Farm, 4:30-7:00 PM tonight, 15 min from the chocolate shop. Lights, a wagon ride and a trackless train; $12 online (closes the night before), $15 at the door. The ride home is then after dark.
-- Bad weather for Chantilly: Old Town Alexandria by Metro (Blue Line from Foggy Bottom, no change): the Torpedo Factory studios (open 10-6) and King Street shops.
+- Late start: do Hillwood whenever you get there and still reach the cathedral by 3:00. If that will not fit, the cathedral also sells sightseeing Monday 10-5 and Tuesday 11-5.
+- Too tired for the evening: stop after the cathedral and eat near the hotel. The portrait gallery is open to 7 PM every day and the market runs to Dec 23.
 
-## Sunday, December 20: The Divine Liturgy, the Tsars' treasures at Hillwood, Dumbarton Oaks, Georgetown
+## Sunday, December 20: The Divine Liturgy, then Georgetown: Tudor Place, Dumbarton Oaks, the old streets at dusk
 
-*No Metro up in these hills: short rideshares from Saint Sophia to Hillwood (10 min) and on to Dumbarton Oaks (15 min), then on foot in Georgetown. Rideshare or a 25 min walk home.*
+*Rideshare to Saint Sophia (10 min), then down to Georgetown (about 10 min). After that everything is on foot. Rideshare or a 25 min walk home.*
 
-The National Cathedral has no sightseeing on Sundays: it is an optional stop on Thursday.
+Changed Sat Dec 19: Hillwood moved to Saturday, so this day has no rush. The National Cathedral has no sightseeing on Sundays; it was Saturday.
 
 | Time | Stop | Getting there | Note |
 |---|---|---|---|
 | 9:15-11:00 AM | **Saint Sophia Greek Orthodox Cathedral** | rideshare, about 10 min | Divine Liturgy 9:30 AM (Orthros from 8:30). Come a little early to look at the gold mosaics. |
-| 11:05-11:20 AM | **St. Nicholas Cathedral** (optional) | 6 min walk | One block away: Russian Orthodox tradition, painted from floor to dome. A look if the doors are open after its own liturgy. The Russian thread before Hillwood. [confirm] |
-| 11:40 AM-2:15 PM | **Hillwood Estate, Museum and Gardens** | rideshare, about 12 min | Lunch first at Merriweather Cafe there. The Catherine the Great Easter Egg (Faberge, 1914), Empress Alexandra's wedding crown, the mansion dressed for Christmas. Open Tue-Sun 10-5; suggested $20 adult, $5 ages 6-18. |
-| 2:35-4:15 PM | **Dumbarton Oaks** | rideshare, about 16 min | The winter gardens first (2-5 PM, last entry 4:30, free but reserve ahead), then the Byzantine gold and the Pre-Columbian galleries. |
+| 11:05-11:20 AM | **St. Nicholas Cathedral** (optional) | 6 min walk | One block away: Russian Orthodox tradition, painted from floor to dome. A look if the doors are open after its own liturgy. The Russian thread after Saturday's Hillwood. [confirm] |
+| 11:45 AM-12:45 PM | **Lunch in Georgetown** | rideshare, about 9 min | Wisconsin Ave and M St: pick what looks good. Baked & Wired (cupcakes, 1052 Thomas Jefferson St NW) is 5 min away for after. |
+| 1:00-1:50 PM | **Tudor Place** (optional) | 10 min walk | The 1816 house Martha Washington's granddaughter built, with Washington family pieces. Sunday noon-4, guided house tours only: book a tour time on their site first (tour times not read). [confirm] |
+| 2:00-4:15 PM | **Dumbarton Oaks** | 7 min walk | Around the corner from Tudor Place. The Byzantine gold and the Pre-Columbian galleries, and the winter gardens at your reserved time (gardens 2-5 PM, last entry 4:30, free but reserve ahead). |
 | 4:30-5:45 PM | **Georgetown at dusk** | 16 min walk | M Street shops, the C&O Canal locks, and the Exorcist Steps at 36th and Prospect. |
 | 6:00 PM | **Dinner: Clyde's of Georgetown** | 2 min walk | A Georgetown standby since 1963. Reserve. |
 
-## Monday, December 21: Open: a small town by train, not picked yet
+## Monday, December 21: The Udvar-Hazy annex and the chocolate shop
 
-*Baltimore and Philadelphia are off. Two choices were checked for this day: Fredericksburg by Amtrak, or Old Town Alexandria by Metro.*
+*Rideshare out to Chantilly (about 45 min), a short hop to the chocolate shop, one ride back. At the hotel by about 4.*
 
-Nothing is planned or booked for today yet. The places below are the ones read as open on this Monday.
+Moved here from Saturday. Both were read as open this Monday on their own pages (Dec 19): the annex is open every day but Dec 25, and the chocolate shop is open 11 AM-7 PM.
 
 | Time | Stop | Getting there | Note |
 |---|---|---|---|
+| 10:00 AM-1:00 PM | **Steven F. Udvar-Hazy Center** | rideshare, about 46 min | The giant hangar: Space Shuttle Discovery, the SR-71 Blackbird, Concorde, the Enola Gay, the restoration hangar, the tower that watches Dulles. Free, no pass, open 10-5:30. Lunch at the Shake Shack inside. |
+| 1:20-2:45 PM | **River-Sea Chocolates** | rideshare, about 12 min | The hot chocolate cafe and the shop, open 11 AM-7 PM Mondays, no booking needed. A tasting flight or the kids bean-to-bar class is booked on their site; Monday class times were not read. |
 
 If plans change:
 
-- Fredericksburg, by Amtrak (adult fares read Dec 15): Regional 67 leaves Union Station 7:20 AM, in at 8:23, $25. Home on Regional 138 at 4:09 PM, in at 5:37, $14, or Regional 186 at 6:35 PM, in at 7:59, $20. About a 2 mile loop on foot for the five museums.
-- Old Town Alexandria, by Metro: Blue Line from Foggy Bottom to King St, no change, about every 20 min during the track work. Gadsby's Tavern and the Apothecary Museum there are closed on winter Mondays.
+- Cheaper than a rideshare: the Silver Line to Washington Dulles Airport station, then a 10 min rideshare. During the track work (from Sun Dec 20) Silver trains come about every 20 min, so it takes longer than the usual 55 min.
+- Sully Historic Site (the 1794 Lee house) is 5 min from the museum. Its Monday hours were not read: phone 703-437-1794 first.
+- If Saturday's cathedral did not happen: it sells sightseeing 10-5 this Monday.
 
 ## Tuesday, December 22: On the Mall: diplomacy, African American history, the Capitol, holiday lights
 
@@ -165,14 +170,18 @@ If plans change:
 
 ## Not checked
 
-- Arlington House hours (the NPS hours page was empty).
 - St. Nicholas Cathedral: whether visitors can come in after its own liturgy.
+- Hillwood cafe hours.
+- National Cathedral: whether tickets are sold at the door.
+- Tudor Place: Sunday tour times.
+- River-Sea Chocolates: Monday tasting and class times.
+- Sully Historic Site: Monday hours.
 - Lincoln Memorial Reflecting Pool: closed until Nov 20; status after that not found. Check nps.gov/nama before Thursday.
 - WWII Memorial fountains: whether they run in December.
 - &pizza at Hotel Hive: it is on the hotel's own page; its hours were not read.
 - Dumbarton Oaks museum closing time (the gardens close at 5, last entry 4:30).
 - The Dabney: its own page says one Michelin star in the 2025 guide; no 2026 listing was read.
 
-Marks: checked = read on the place's own page on Dec 9 or Dec 11, 2026 (Nov 10 for the first bookings). confirm = could not be read; check before relying on it. Hours are for the day of the plan. Metro times: WMATA schedule (GTFS, Oct 2024, the newest public copy).
+Marks: checked = read on the place's own page on Dec 9 or Dec 11, 2026 (Nov 10 for the first bookings). confirm = could not be read; check before relying on it. Hours are for the day of the plan. Hillwood, the National Cathedral, Udvar-Hazy and River-Sea Chocolates were read again on Dec 19. Metro times: WMATA schedule (GTFS, Oct 2024, the newest public copy).
 
 Where you have been, what you missed and about 60 ideas by theme are in the app (Been and Ideas tabs). Hours sources: `research/checks-2026-12-11.md`; train fares and the day-choice math: `research/planning-notes-nov10-dec9.md`.
