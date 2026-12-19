@@ -15,19 +15,16 @@ The app (`index.html`, or the Android app) holds the same plan with the map, pho
 
 | When | What | How |
 |---|---|---|
-| Wed Dec 16, 3:00 PM sharp | Top of the Washington Monument, Thu Dec 17, 4:00 PM | The advance tickets are gone; 30 more for 4:00 PM come out at 3:00 PM the day before. $1 a ticket, one for each of you. Second choice: the 3:00 PM slot, then walk the loop after it. [recreation.gov, Washington Monument](https://www.recreation.gov/ticket/facility/234635) |
 | Now | The Dabney, Tue Dec 22, 6:00 PM | Resy, from their site. Skip if you already booked it in November. [thedabney.com](https://thedabney.com) |
 | Now | National Museum of American Diplomacy, Tue Dec 22, 10:00 AM entry | Free timed pass. The name on each pass must match the adult's ID; under-16s need no ID. [diplomacy.state.gov/visiting](https://diplomacy.state.gov/visiting) |
 | Now | African American History museum, Tue Dec 22, about 11:55 AM | Free timed-entry passes, one for each of you. [nmaahc.si.edu](https://nmaahc.si.edu/visit/plan-your-visit) |
 | Now | U.S. Capitol tour, Tue Dec 22, about 3:00 PM | Free; reserve on the Capitol Visitor Center site (last tour 3:20). [visitthecapitol.gov](https://www.visitthecapitol.gov/visit/book-a-tour) |
-| Now | Air and Space Museum, Fri Dec 18, about 1:10 PM | Free timed pass for everyone, any age. [airandspace.si.edu](https://airandspace.si.edu/visit/museum-dc) |
 | Today, Sat | Hillwood, Sat Dec 19, from 10:00 AM | No reservation needed: walk in any time 10-5 (suggested $20 adult, $5 ages 6-18). Booking online only speeds up check-in. [hillwoodmuseum.org](https://secure.hillwoodmuseum.org/) |
 | Today, Sat | National Cathedral sightseeing, Sat Dec 19 (10 AM-4 PM); Christmas guided tour at 1:30 PM | Tickets from the cathedral calendar. Whether they sell at the door was not read: buy on the phone before the ride over. [cathedral.org calendar](https://cathedral.org/calendar/?date=2026-12-19) |
 | Before Monday | River-Sea Chocolates tasting or kids bean-to-bar class, Mon Dec 21, about 1:30 PM | Optional: the shop and hot chocolate cafe need no booking (Mon 11-7). "Book a Tasting" on their site (FareHarbor) shows the times. [riverseachocolates.com](https://www.riverseachocolates.com) |
 | Now | Dumbarton Oaks gardens, Sun Dec 20, about 2:30 PM | Free, but winter garden entry needs a reservation (Eventbrite). The museum needs none. [Garden reservations](https://2026-do-garden-winter-reservations.eventbrite.com) |
-| This week | Dinners: Founding Farmers Thu 5:45 PM, Rasika Sat 7:30 PM, Clyde's Sun 6:00 PM | OpenTable or each restaurant's site. |
+| This week | Dinners: Rasika Sat about 6:15 PM, Clyde's Sun 6:00 PM | OpenTable or each restaurant's site. |
 | Optional | Tudor Place house tour, Sun Dec 20, about 1:00 PM | Guided tours only, Sunday noon-4. Book a time on their site. [tudorplace.org](https://tudorplace.org) |
-| Wed Dec 16 | Check the Reflecting Pool notice before Thursday's walk | It was closed until Nov 20; nothing found after that. [nps.gov National Mall alerts](https://www.nps.gov/nama/planyourvisit/conditions.htm) |
 
 ## Good to know
 
@@ -62,33 +59,16 @@ If plans change:
 - Too cold or too tired: the Metro runs from Smithsonian, by the Monument, to Foggy Bottom, by the hotel, with no change.
 - To see Lincoln lit up, go back any evening: he is about 14 min on foot from the hotel.
 
-## Friday, December 18: Iwo Jima and Arlington Cemetery, then back to the Mall: Air and Space, skating
+## Friday, December 18: Done: American History and Spark!Lab, a rest at the hotel, the winter market
 
-*Metro all day: Blue Line out to Rosslyn and the cemetery, back in to the Mall for lunch, home from the Mall.*
-
-The cemetery tram stops at 11 AM today (setup for Wreaths Across America on Saturday), so the day starts early, rides the tram before 11 and walks out.
+*Kept as a record of the day. Arlington is off the trip.*
 
 | Time | Stop | Getting there | Note |
 |---|---|---|---|
-| 8:15-8:40 AM | **Marine Corps War Memorial (Iwo Jima)** | Metro about 26 min: walk 7 min to Foggy Bottom-GWU, Blue Line or Orange Line or Silver Line 1 stop toward Franconia-Springfield to Rosslyn, walk 11 min | Freshly cleaned this year. Morning light on the flag raising, view back to the city. |
-| 8:45-8:50 AM | **Netherlands Carillon** (optional) | 4 min walk | Beside Iwo Jima: the bell tower from outside (the tower is closed to visitors) and the view. |
-| 9:15-9:25 AM | **Arlington Cemetery Welcome Center** | 14 min walk | Cemetery open 8-5. Buy the tram ticket (adult from $21.50; ask the child price). Trams every 20 min, and none after 11 today. |
-| 9:35-9:50 AM | **Kennedy gravesite** | cemetery tram | The eternal flame; Jackie Kennedy and his brothers are beside him. |
-| 9:55-10:20 AM | **Arlington House** | 8 min walk | Just above Kennedy. The best view in the cemetery, across the river to the Lincoln Memorial. [confirm] |
-| 10:30-11:15 AM | **Tomb of the Unknown Soldier** | cemetery tram | Ride the tram here before 11. Changing of the Guard every hour on the hour in winter: watch the 11:00. Then walk back down to the Metro. |
-| 12:10-1:00 PM | **Lunch: Mitsitam Cafe, Museum of the American Indian** | Metro about 47 min: walk 19 min to Arlington Cemetery, Blue Line 9 stops toward Largo to Federal Center SW, walk 7 min | Native foods from five regions, the best museum food on the Mall (11-3). The museum is free if you want a look after. |
-| 1:10-3:30 PM | **National Air and Space Museum** | 6 min walk | Next door. Every gallery has reopened since last year (the last ones in Oct-Nov 2026): the Wright Flyer, Apollo 11, the new space halls. Free timed pass for everyone; open 10-5:30. |
-| 3:45-5:00 PM | **Sculpture Garden ice rink** (optional) | 8 min walk | Skating on the Mall as it gets dark. Sessions start on the hour, 45 min: $15 adult, $12 for 12 and under, skates $7. |
 
-If plans change:
+## Saturday, December 19: The Tsars' jewelry at Hillwood, the National Cathedral, then an easy evening: the portrait gallery and Rasika
 
-- Rain or bitter cold: skip Iwo Jima, start at the Welcome Center at 9:00, and give Air and Space the extra time.
-- Still want the shopping: Fashion Centre at Pentagon City is two Blue Line stops past Arlington Cemetery; go there instead of the rink.
-- The Pentagon Memorial is off: you have been, and it was not worth a second visit.
-
-## Saturday, December 19: The Tsars' jewelry at Hillwood, the National Cathedral, then the portrait gallery, the holiday market and Rasika
-
-*Rideshare to Hillwood (about 15 min), on to the cathedral (about 10 min), then down to the hotel. The evening is all within a few blocks downtown, rideshare home.*
+*Rideshare to Hillwood (about 15 min), on to the cathedral (about 10 min), then down to the hotel. A short evening downtown, rideshare home.*
 
 Changed Sat Dec 19. The Udvar-Hazy annex and the chocolate shop moved to Monday. Hillwood moved here from Sunday so it gets a whole morning. Hillwood and the cathedral were both read as open today on their own pages this morning. Running late is fine: Hillwood takes walk-ins until 5, and the cathedral lets people in until 3:45.
 
@@ -97,14 +77,14 @@ Changed Sat Dec 19. The Udvar-Hazy annex and the chocolate shop moved to Monday.
 | 10:00 AM-12:30 PM | **Hillwood Estate, Museum and Gardens** | rideshare, about 15 min | The Tsars' jewelry and treasures: two imperial Faberge eggs (the Catherine the Great Egg, 1914, and the Twelve Monogram Egg), Empress Alexandra's diamond wedding crown, the Icon Room, and the mansion dressed for Christmas. Open today 10-5; walk in, no reservation needed. Suggested $20 adult, $5 ages 6-18. Lunch at the cafe on the grounds (cafe hours not read). |
 | 12:50-3:00 PM | **Washington National Cathedral** | rideshare, about 11 min | Sightseeing today 10 AM-4 PM. The moon rock window, the crypt chapels, the Darth Vader grotesque high on the northwest tower. A Christmas guided tour runs at 1:30 PM (one hour); a free bell recital plays outside at 12:30. Tickets are on the cathedral calendar (Book tab); buy on the phone on the ride over. |
 | 3:25-4:30 PM | **Hotel Hive: rest** (optional) | rideshare, about 13 min | An hour off your feet before the evening. Feeling good: skip it and go straight downtown. |
-| 4:45-6:00 PM | **National Portrait Gallery + American Art Museum** | rideshare, about 8 min | One 1836 building, two free museums, open to 7 PM. America's Presidents gallery upstairs; the glass-roofed Kogod Courtyard to sit. |
-| 6:00-7:15 PM | **DowntownDC Holiday Market** | walk | F St NW between 7th and 9th, right outside the museum door. Crafts, food, hot drinks. Saturday 11 AM-9 PM. |
-| 7:30 PM | **Dinner: Rasika** | 6 min walk | Modern Indian, somewhere new rather than Jaleo or Old Ebbitt. Saturday dinner 4:30-10:30 PM; reserve, or eat at the market. |
+| 4:45-6:00 PM | **National Portrait Gallery + American Art Museum** (optional) | rideshare, about 8 min | One 1836 building, two free museums, open to 7 PM. America's Presidents gallery upstairs; the glass-roofed Kogod Courtyard to sit. |
+| 6:15 PM | **Dinner: Rasika** | 6 min walk | Modern Indian. Saturday dinner from 4:30 PM. An early table keeps the night short; if you booked 7:30, ask to come earlier. |
 
 If plans change:
 
 - Late start: do Hillwood whenever you get there and still reach the cathedral by 3:00. If that will not fit, the cathedral also sells sightseeing Monday 10-5 and Tuesday 11-5.
-- Too tired for the evening: stop after the cathedral and eat near the hotel. The portrait gallery is open to 7 PM every day and the market runs to Dec 23.
+- Too tired for the evening: stop after the cathedral and eat near the hotel. The portrait gallery is open to 7 PM every day.
+- The DowntownDC Holiday Market is outside the gallery door (F St, Saturday 11 AM-9 PM), if Friday's winter market was a different one.
 
 ## Sunday, December 20: The Divine Liturgy, then Georgetown: Tudor Place, Dumbarton Oaks, the old streets at dusk
 
