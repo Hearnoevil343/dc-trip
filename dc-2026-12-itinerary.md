@@ -8,7 +8,7 @@ The app (`index.html`, or the Android app) holds the same plan with the map, pho
 
 - Sat: the Wharf, the Russian cathedral and the Tibetan shrine room.
 - Sun: the Divine Liturgy at Saint Sophia (9:30 AM), then Hillwood, the Tsars' jewelry.
-- Mon: the Udvar-Hazy annex and River-Sea Chocolates.
+- Mon: the Udvar-Hazy annex, then River-Sea Chocolates at Union Market.
 - Tue: dinner at the Dabney.
 
 ## Book and buy, in this order
@@ -21,14 +21,14 @@ The app (`index.html`, or the Android app) holds the same plan with the map, pho
 | Now | U.S. Capitol tour, Tue Dec 22, about 3:00 PM | Free; reserve on the Capitol Visitor Center site (last tour 3:20). [visitthecapitol.gov](https://www.visitthecapitol.gov/visit/book-a-tour) |
 | Sunday | Hillwood, Sun Dec 20, about 11:40 AM | No reservation needed: walk in any time 10-5 (suggested $20 adult, $5 ages 6-18). Booking online only speeds up check-in. [hillwoodmuseum.org](https://secure.hillwoodmuseum.org/) |
 | Optional | National Cathedral sightseeing: Mon Dec 21 (10-5) or Tue Dec 22 (11-5) | Not on a day yet. No sightseeing on Sunday. Tickets from the cathedral calendar. [cathedral.org calendar](https://cathedral.org/calendar/?date=2026-12-21) |
-| Before Monday | River-Sea Chocolates tasting or kids bean-to-bar class, Mon Dec 21, about 1:30 PM | Optional: the shop and hot chocolate cafe need no booking (Mon 11-7). "Book a Tasting" on their site (FareHarbor) shows the times. [riverseachocolates.com](https://www.riverseachocolates.com) |
+| Optional | River-Sea Chocolates tasting at the Chantilly cafe | By rideshare only, 12 min from the annex. Monday's plan uses their Union Market shop instead, which needs no booking. [riverseachocolates.com](https://www.riverseachocolates.com) |
 | Optional | Dumbarton Oaks gardens, Sun Dec 20, after Hillwood | Only if you add Georgetown on Sunday. Free, but winter garden entry needs a reservation and nothing is sold at the gate (gardens 2-5, last entry 4:30). [Garden reservations](https://2026-do-garden-winter-reservations.eventbrite.com) |
 | This week | Dinner: Rasika, Sun about 6:15 PM | OpenTable or each restaurant's site. |
 
 ## Good to know
 
-- Metro first. Every Metro and subway leg shows the station to walk to, the line and direction, the stop to get off at and the minutes, from WMATA's own schedule plus about 5 min of waiting. Rideshare only where no train is close: Chantilly, the cathedrals and Hillwood, and late at night.
-- Metro track work, Sun Dec 20 to Wed Dec 30: Orange, Silver and Blue trains come about every 20 min, and the Blue Line runs only between Franconia-Springfield and Foggy Bottom. Tuesday's ride to the Capitol is a rideshare for that reason. Thursday, Friday and Saturday are before it.
+- Walking, Metro and buses only: no rideshare is in the plan from Saturday on, except the 5:45 AM ride to the airport. Metro legs show the station, the line and direction, the stop to get off at and the minutes, from WMATA's schedule plus about 5 min of waiting. Bus legs are from Google Maps transit, read Sat Dec 19: check the times on the day.
+- Metro track work, Sun Dec 20 to Wed Dec 30: Orange, Silver and Blue trains come about every 20 min, and the Blue Line runs only between Franconia-Springfield and Foggy Bottom. Sunday, Monday and Tuesday allow for it. Saturday is before it.
 - Sunset is about 4:48 PM all week, dark by 5:20. Thursday's monuments walk starts in daylight and ends at the lit Christmas tree.
 - The National Cathedral is 5 min on foot from Saint Sophia but has no sightseeing on Sunday. Inside visits: Mon 10-5, Tue 11-5 (its own calendar, read Dec 19). It is not on a day yet.
 - Lafayette Square and Pennsylvania Ave in front of the White House are fenced off all of December. See the White House from the Ellipse, by the National Christmas Tree.
@@ -67,74 +67,72 @@ If plans change:
 
 ## Saturday, December 19: A small Russian cathedral on St. Nicholas Day, the Tibetan Buddhist Shrine Room, then the Wharf
 
-*Rideshare north to the Russian cathedral (about 20 min), down to the Mall (about 20 min), then a short ride or a 15 min walk to the Wharf. Rideshare home, about 12 min.*
+*Train, bus and feet, no rideshare: one bus up 16th St to the Russian cathedral and back, the Metro to the Mall, a walk to the Wharf, the Metro home from L'Enfant Plaza.*
 
-Changed Sat Dec 19, 11 AM, to what you asked for: the Wharf, a smaller Orthodox church, a Buddhist temple room. The National Cathedral and Georgetown are off today. Read today on each place's own site unless it says otherwise.
+Changed Sat Dec 19 to what you asked for: the Wharf, a smaller Orthodox church, a Buddhist temple room, by transit. The Russian cathedral is the one stop off the Metro; skip it and the day is the shrine room and the Wharf, all train and feet. Bus routes are from Google Maps transit, read today.
 
 | Time | Stop | Getting there | Note |
 |---|---|---|---|
-| 12:05-1:00 PM | **St. John the Baptist Russian Orthodox Cathedral** | rideshare, about 13 min | A small onion-domed Russian church. Today is its St. Nicholas Day: a market in the main hall with food, drinks, music and shopping, from about 10:30 AM (no end time listed, so come first). Lunch here. Vigil tonight at 5:00 PM if you want a service. |
-| 1:25-2:25 PM | **Tibetan Buddhist Shrine Room, National Museum of Asian Art** | rideshare, about 15 min | East Building, Gallery 26: more than 200 gilded bronzes, paintings, silk hangings and carpets from Tibet, China and Mongolia, set up as a real shrine. Free; museum open 10-5:30. The gilded Peacock Room is in the Freer side of the same museum. |
-| 2:45-6:30 PM | **The Wharf** | rideshare, about 6 min | The piers, the shops, the fire pits and the old Municipal Fish Market at the west end. The Wharf Ice Rink on Transit Pier opens for the season today (rink hours not read on its own page; one outside listing says noon-10 PM; no cash). Dusk on the water is about 4:50. Dinner here on the water; nothing is booked. |
+| 12:10-1:00 PM | **St. John the Baptist Russian Orthodox Cathedral** (optional) | Blue, Orange or Silver two stops downtown, then the D6X or D60 bus up 16th St NW to Shepherd St, one block from the church, about 38 min | A small onion-domed Russian church. Today is its St. Nicholas Day: a market in the main hall with food, drinks, music and shopping, from about 10:30 AM (no end time listed, so come first). Lunch here. Vigil tonight at 5:00 PM if you want a service. |
+| 1:45-2:40 PM | **Tibetan Buddhist Shrine Room, National Museum of Asian Art** | D60 bus south on 16th St NW, then Blue, Orange or Silver to Smithsonian, about 38 min | East Building, Gallery 26: more than 200 gilded bronzes, paintings, silk hangings and carpets from Tibet, China and Mongolia, set up as a real shrine. Free; museum open 10-5:30. Straight from the hotel instead: Blue, Orange or Silver, 5 stops to Smithsonian, Independence Ave exit. |
+| 3:05-6:30 PM | **The Wharf** | 16 min walk | The piers, the shops, the fire pits and the old Municipal Fish Market at the west end. The Wharf Ice Rink on Transit Pier opens for the season today (rink hours not read on its own page; one outside listing says noon-10 PM; no cash). Dusk on the water is about 4:50. Dinner here on the water; nothing is booked. |
 
 If plans change:
 
 - If the market at the Russian cathedral has wound down, the church itself is the stop: stay 20 min and go on.
 - The National Cathedral has no sightseeing on Sunday. Inside visits: Monday 10-5 or Tuesday 11-5. Sunday you can see the outside, 5 min on foot from Saint Sophia.
-- Georgetown (Tudor Place, Dumbarton Oaks, Clyde's) is off today; it fits Sunday after Hillwood if you still have the legs (Dumbarton Oaks gardens 2-5, reserve first).
 
 ## Sunday, December 20: The Divine Liturgy at Saint Sophia, then the Tsars' jewelry at Hillwood
 
-*Rideshare to Saint Sophia (10 min), on to Hillwood (about 12 min), back to the hotel (about 15 min). A short evening downtown, rideshare home.*
+*By bus and Metro, no rideshare: the D80 bus up Wisconsin Ave to Saint Sophia, the D80 and a walk on to Hillwood, then the Red Line home from Van Ness-UDC.*
 
-Changed Sat Dec 19: Hillwood sits right after the liturgy, 10 min away, and has the whole afternoon. It is open Sunday 10-5 with no reservation needed (its booking page, read Dec 19).
+Hillwood sits right after the liturgy and has the whole afternoon. It is open Sunday 10-5 with no reservation needed. Bus routes are from Google Maps transit, read Sat Dec 19; Sunday buses run less often, so check the times that morning. Metro track work starts today: Blue, Orange and Silver about every 20 min.
 
 | Time | Stop | Getting there | Note |
 |---|---|---|---|
-| 9:15-11:00 AM | **Saint Sophia Greek Orthodox Cathedral** | rideshare, about 10 min | Orthros 8:30 AM, Divine Liturgy 9:30 AM (the cathedral's own site, read Dec 19: the Sunday before the Nativity). Come a little early to look at the gold mosaics. |
-| 11:05-11:20 AM | **St. Nicholas Cathedral** (optional) | 6 min walk | One block away: Russian Orthodox tradition, painted from floor to dome. Its Slavonic liturgy starts at 10:45 AM, so the doors are open: step in quietly. The Russian thread before Hillwood. |
-| 11:40 AM-2:30 PM | **Hillwood Estate, Museum and Gardens** | rideshare, about 12 min | The Tsars' jewelry and treasures: two imperial Faberge eggs (the Catherine the Great Egg, 1914, and the Twelve Monogram Egg), Empress Alexandra's diamond wedding crown, the Icon Room, and the mansion dressed for Christmas. Lunch first at the cafe on the grounds (cafe hours not read). Open 10-5; walk in. Suggested $20 adult, $5 ages 6-18. Stay as long as you like: nothing after it is fixed. |
-| 2:55-4:30 PM | **Hotel Hive: rest** (optional) | rideshare, about 16 min | Off your feet before the evening. |
-| 4:45-6:00 PM | **National Portrait Gallery + American Art Museum** (optional) | rideshare, about 8 min | One 1836 building, two free museums, open to 7 PM. America's Presidents gallery upstairs; the glass-roofed Kogod Courtyard to sit. |
+| 9:15-11:00 AM | **Saint Sophia Greek Orthodox Cathedral** | D80 bus from Pennsylvania Ave and 24th St NW (5 min from the hotel) up Wisconsin Ave to Garfield St, then a short walk, about 28 min | Orthros 8:30 AM, Divine Liturgy 9:30 AM (the cathedral's own site, read Dec 19: the Sunday before the Nativity). Come a little early to look at the gold mosaics. The National Cathedral is 5 min on foot from here: outside only today. |
+| 11:05-11:20 AM | **St. Nicholas Cathedral** (optional) | 6 min walk | One block away: a small Russian-tradition cathedral, painted from floor to dome. Its Slavonic liturgy starts at 10:45 AM, so the doors are open: step in quietly. |
+| 12:05-2:45 PM | **Hillwood Estate, Museum and Gardens** | D80 bus north from Wisconsin Ave and Garfield St, then a walk (41 min in all); other ways: the D80 and the Red Line, or the C61 bus, about 41 min | The Tsars' jewelry and treasures: two imperial Faberge eggs (the Catherine the Great Egg, 1914, and the Twelve Monogram Egg), Empress Alexandra's diamond wedding crown, the Icon Room, and the mansion dressed for Christmas. Lunch first at the cafe on the grounds (cafe hours not read). Open 10-5; walk in. Suggested $20 adult, $5 ages 6-18. Stay as long as you like: nothing after it is fixed. |
+| 3:35-4:30 PM | **Hotel Hive: rest** (optional) | Metro about 50 min: walk 17 min to Van Ness-UDC, Red Line 4 stops toward Glenmont to Farragut North, walk 19 min | Off your feet before the evening. |
+| 4:55-6:00 PM | **National Portrait Gallery + American Art Museum** (optional) | Metro about 24 min: walk 7 min to Foggy Bottom-GWU, Blue Line or Orange Line or Silver Line 3 stops toward Largo to Metro Center, walk 7 min | One 1836 building, two free museums, open to 7 PM. America's Presidents gallery upstairs; the glass-roofed Kogod Courtyard to sit. |
 | 6:15 PM | **Dinner: Rasika** | 6 min walk | Modern Indian. Sunday dinner 4:30-9:30 PM; reserve. An early table keeps the night short. |
 
 If plans change:
 
 - An easier night: skip the gallery. Rasika has a second restaurant, Rasika West End (1190 New Hampshire Ave NW), a short walk from the hotel; its hours were not read.
-- The DowntownDC Holiday Market is outside the gallery door (F St), if Friday's winter market was a different one.
+- Georgetown instead of the evening downtown: Dumbarton Oaks (museum free, 11:30-5:30; gardens 2-5, reserve first) and dinner at Clyde's. The D80 bus runs down Wisconsin Ave to it.
 
-## Monday, December 21: A Hindu temple (optional), the Udvar-Hazy annex and the chocolate shop
+## Monday, December 21: The Udvar-Hazy annex by Silver Line and bus, then chocolate at Union Market
 
-*Rideshare out to Chantilly (about 45 min), a short hop to the chocolate shop, one ride back. At the hotel by about 4.*
+*No rideshare: the Silver Line from Foggy Bottom-GWU to Innovation Center (no change), then Fairfax Connector bus 983 to the museum door. Back the same way, then the Red Line to Union Market.*
 
-Moved here from Saturday. Both were read as open this Monday on their own pages (Dec 19): the annex is open every day but Dec 25, and the chocolate shop is open 11 AM-7 PM.
+The annex is open every day but Dec 25, 10-5:30. The chocolate stop is now River-Sea's own shop at Union Market in the city (open 11-8), because their Chantilly cafe has no bus. Track work: Silver trains come about every 20 min, so the ride out takes about an hour and a half door to door. Bus 983 times were not read: check them that morning.
 
 | Time | Stop | Getting there | Note |
 |---|---|---|---|
-| 9:10-9:40 AM | **Rajdhani Mandir** (optional) | rideshare, about 45 min | A Hindu temple 10 min from the annex, at 4525 Pleasant Valley Road. Weekdays 8:00 AM-12:30 PM and 5:00-9:00 PM. Shoes off at the door. Leave the hotel by 8:20 for this. |
-| 10:00 AM-1:00 PM | **Steven F. Udvar-Hazy Center** | rideshare, about 15 min | The giant hangar: Space Shuttle Discovery, the SR-71 Blackbird, Concorde, the Enola Gay, the restoration hangar, the tower that watches Dulles. Free, no pass, open 10-5:30. Lunch at the Shake Shack inside. |
-| 1:20-2:45 PM | **River-Sea Chocolates** | rideshare, about 12 min | The hot chocolate cafe and the shop, open 11 AM-7 PM Mondays, no booking needed. A tasting flight or the kids bean-to-bar class is booked on their site; Monday class times were not read. |
+| 10:00 AM-1:15 PM | **Steven F. Udvar-Hazy Center** | Silver Line toward Ashburn to Innovation Center, then Fairfax Connector bus 983 (17 min) to the museum, about 95 min | The giant hangar: Space Shuttle Discovery, the SR-71 Blackbird, Concorde, the Enola Gay, the restoration hangar, the simulators, the tower that watches Dulles. Free, no pass, open 10-5:30. Lunch at the Shake Shack inside. |
+| 3:15-4:45 PM | **Union Market: River-Sea Chocolates and the food hall** (optional) | bus 983 back to Innovation Center, Silver Line to Metro Center, Red Line toward Glenmont to NoMa-Gallaudet U, 10 min walk, about 110 min | River-Sea Chocolates' shop is inside (open 11 AM-8 PM), with dozens of food stalls around it for an early dinner. Market open Mon-Sat 8 AM-9 PM. |
 
 If plans change:
 
-- Cheaper than a rideshare: the Silver Line to Washington Dulles Airport station, then a 10 min rideshare. During the track work (from Sun Dec 20) Silver trains come about every 20 min, so it takes longer than the usual 55 min.
-- Sully Historic Site (the 1794 Lee house) is 5 min from the museum. Its Monday hours were not read: phone 703-437-1794 first.
-- If Saturday's cathedral did not happen: it sells sightseeing 10-5 this Monday.
+- Skipping Union Market: stay on the Silver Line to Foggy Bottom-GWU.
+- The Chantilly chocolate cafe (hot chocolate, tastings, Mon 11-7) and the Rajdhani Mandir Hindu temple are each about 12-15 min from the annex, but by rideshare only. Both are under Ideas.
+- If Saturday's cathedral did not happen: the National Cathedral sells sightseeing 10-5 this Monday.
 
 ## Tuesday, December 22: On the Mall: diplomacy, African American history, the Capitol, holiday lights
 
-*All close by: walk to the State Department and along the Mall, rideshare to the Capitol (Metro track work) and to dinner.*
+*All close by: walk to the State Department and along the Mall, on foot to the Capitol, the Metro to dinner and home.*
 
 Pack the bags this morning before you leave: tomorrow's wake-up is 5:15 AM.
 
 | Time | Stop | Getting there | Note |
 |---|---|---|---|
 | 10:00-11:30 AM | **National Museum of American Diplomacy** | 8 min walk | Inside the State Department. Tuesdays and Thursdays only, entry at 10:00, 90 min. Free timed pass; adults need a REAL ID or passport matching the pass. |
-| 11:55 AM-2:30 PM | **National Museum of African American History and Culture** | 21 min walk | Lunch first at Sweet Home Cafe inside. Start at the bottom: the history galleries climb from the 1400s to today. Free timed pass; open 10-5:30, last entry 4. |
-| 2:55-4:10 PM | **U.S. Capitol tour** | rideshare, about 7 min | Missed last time. Free guided tour: the Rotunda, the crypt, Statuary Hall. Reserve a time near 3:00 (last tour 3:20) and come 20 min early for security. Take a rideshare: track work has the Metro here at about one train every 20 min. |
-| 4:20-5:10 PM | **Season's Greenings, U.S. Botanic Garden** | 9 min walk | Free, no ticket: national landmarks built from plants, and model trains. Open to 8 PM tonight. |
-| 5:15-5:35 PM | **U.S. Capitol Christmas Tree** | 3 min walk | West Front lawn: a 76 ft spruce from Idaho, lit from dusk. |
-| 6:00 PM | **Dinner: The Dabney** | rideshare, about 8 min | One Michelin star (2025 guide). Mid-Atlantic cooking over a wood hearth; a la carte works well with your son. Open Tue-Thu 5:30-9:30. |
+| 11:55 AM-2:20 PM | **National Museum of African American History and Culture** | 21 min walk | Lunch first at Sweet Home Cafe inside. Start at the bottom: the history galleries climb from the 1400s to today. Free timed pass; open 10-5:30, last entry 4. |
+| 2:55-4:10 PM | **U.S. Capitol tour** | 34 min walk | Missed last time. Free guided tour: the Rotunda, the crypt, Statuary Hall. Reserve a time near 3:00 (last tour 3:20) and come 20 min early for security. Walk it along the Mall; the Metro runs only about every 20 min during the track work. |
+| 4:20-5:02 PM | **Season's Greenings, U.S. Botanic Garden** | 9 min walk | Free, no ticket: national landmarks built from plants, and model trains. Open to 8 PM tonight. |
+| 5:06-5:18 PM | **U.S. Capitol Christmas Tree** | 3 min walk | West Front lawn: a 76 ft spruce from Idaho, lit from dusk. |
+| 6:00 PM | **Dinner: The Dabney** | Metro about 33 min: walk 11 min to Federal Center SW, Blue Line or Orange Line or Silver Line 1 stop toward Franconia-Springfield to L'Enfant Plaza, change to Green Line or Yellow Line 3 stops toward Greenbelt to Mt Vernon Sq, walk 6 min | One Michelin star (2025 guide). Mid-Atlantic cooking over a wood hearth; a la carte works well with your son. Open Tue-Thu 5:30-9:30. |
 
 If plans change:
 
@@ -154,6 +152,7 @@ If plans change:
 
 - The Wharf Ice Rink: today's hours. Municipal Fish Market hours.
 - Sri Siva Vishnu Temple (Lanham): visiting hours.
+- Bus times: the D80 on Sunday and Fairfax Connector 983 on Monday.
 - Hillwood cafe hours.
 - National Cathedral: whether tickets are sold at the door.
 - River-Sea Chocolates: Monday tasting and class times.
