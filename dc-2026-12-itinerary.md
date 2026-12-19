@@ -6,7 +6,7 @@ The app (`index.html`, or the Android app) holds the same plan with the map, pho
 
 ## Keep these whole
 
-- Sat: the Tibetan shrine room and the Wharf.
+- Sat: the African American History museum (if the pass comes through), the Tibetan shrine room, the Wharf.
 - Sun: the Divine Liturgy at Saint Sophia (9:30 AM), then Hillwood, the Tsars' jewelry.
 - Mon: the Udvar-Hazy annex, then River-Sea Chocolates at Union Market.
 - Tue: dinner at the Dabney.
@@ -17,7 +17,7 @@ The app (`index.html`, or the Android app) holds the same plan with the map, pho
 |---|---|---|
 | Now | The Dabney, Tue Dec 22, 6:00 PM | Resy, from their site. Skip if you already booked it in November. [thedabney.com](https://thedabney.com) |
 | Now | National Museum of American Diplomacy, Tue Dec 22, 10:00 AM entry | Free timed pass. The name on each pass must match the adult's ID; under-16s need no ID. [diplomacy.state.gov/visiting](https://diplomacy.state.gov/visiting) |
-| Now | African American History museum, Tue Dec 22, about 11:55 AM | Free timed-entry passes, one for each of you. [nmaahc.si.edu](https://nmaahc.si.edu/visit/plan-your-visit) |
+| Right now | African American History museum, today Sat Dec 19, the 11:30 AM pass | Free timed-entry passes, one for each of you: tap Today, then 11:30 AM. Same-day passes are released each morning on this page. If today is gone, Tuesday about 11:55 AM is the other slot in the plan. [nmaahc.si.edu/passes](https://nmaahc.si.edu/passes) |
 | Now | U.S. Capitol tour, Tue Dec 22, about 3:00 PM | Free; reserve on the Capitol Visitor Center site (last tour 3:20). [visitthecapitol.gov](https://www.visitthecapitol.gov/visit/book-a-tour) |
 | Sunday | Hillwood, Sun Dec 20, about 11:40 AM | No reservation needed: walk in any time 10-5 (suggested $20 adult, $5 ages 6-18). Booking online only speeds up check-in. [hillwoodmuseum.org](https://secure.hillwoodmuseum.org/) |
 | Optional | National Cathedral sightseeing: Mon Dec 21 (10-5) or Tue Dec 22 (11-5) | Not on a day yet. No sightseeing on Sunday. Tickets from the cathedral calendar. [cathedral.org calendar](https://cathedral.org/calendar/?date=2026-12-21) |
@@ -65,24 +65,23 @@ If plans change:
 | Time | Stop | Getting there | Note |
 |---|---|---|---|
 
-## Saturday, December 19: One part of town: the Tibetan Buddhist Shrine Room, the Mall beside it, then the Wharf
+## Saturday, December 19: One part of town: the African American History museum, the Tibetan Buddhist Shrine Room, then the Wharf
 
-*One Metro ride, then all on foot: Blue, Orange or Silver from Foggy Bottom-GWU to Smithsonian, short walks along Independence Ave, a 15 min walk down 7th St SW to the Wharf, and the Metro home from L'Enfant Plaza.*
+*One Metro ride, then all on foot: Blue, Orange or Silver from Foggy Bottom-GWU, a 10 min walk across the Mall between the museums, an 18 min walk down 7th St SW to the Wharf, and the Metro home from L'Enfant Plaza.*
 
-Changed Sat Dec 19: no trip north today, since Sunday is up there. Everything today is within a mile. The Smithsonian museums here are free, need no pass, and are open 10-5:30.
+Changed Sat Dec 19, 11:15 AM. The African American History museum needs a free timed pass: at 11:10 today the Smithsonian ticket page still had 11:00 and 11:30 AM. Get two passes on the phone first (Book tab). No pass: do the Asian Art museum first and eat at Mitsitam Cafe instead (see below).
 
 | Time | Stop | Getting there | Note |
 |---|---|---|---|
-| 12:00-1:00 PM | **Tibetan Buddhist Shrine Room, National Museum of Asian Art** | Metro about 23 min: walk 7 min to Foggy Bottom-GWU, Blue Line or Orange Line or Silver Line 5 stops toward Largo to Smithsonian, walk 4 min | East Building, Gallery 26: more than 200 gilded bronzes, paintings, silk hangings and carpets from Tibet, China and Mongolia, set up as a real shrine. Then walk through to the Freer side for the gilded Peacock Room. Free; open 10-5:30. |
-| 1:15-2:00 PM | **Lunch: Mitsitam Cafe, Museum of the American Indian** | 14 min walk | Native foods from five regions, the best museum food on the Mall (11-3, read Dec 11). The museum around it is free if you want a look. |
-| 2:10-3:00 PM | **Hirshhorn Museum** (optional) | 10 min walk | The round one, two blocks back toward 7th St: modern art that a 10 year old can react to, and big sculpture outside. Free, no pass, open 10-5:30. |
-| 3:20-6:30 PM | **The Wharf** | 18 min walk | The piers, the shops, the fire pits and the old Municipal Fish Market at the west end. The Wharf Ice Rink on Transit Pier opens for the season today (rink hours not read on its own page; one outside listing says noon-10 PM; no cash). Dusk on the water is about 4:50. Dinner here on the water; nothing is booked. |
+| 11:45 AM-3:00 PM | **National Museum of African American History and Culture** | Metro about 28 min: walk 7 min to Foggy Bottom-GWU, Blue Line or Orange Line or Silver Line 4 stops toward Largo to Federal Triangle, walk 10 min | Lunch first at Sweet Home Cafe inside. Then start at the bottom: the history galleries climb from the 1400s to today. Free timed pass (today's 11:30 AM); open 10-5:30. |
+| 3:15-4:15 PM | **Tibetan Buddhist Shrine Room, National Museum of Asian Art** | 12 min walk | East Building, Gallery 26: more than 200 gilded bronzes, paintings, silk hangings and carpets from Tibet, China and Mongolia, set up as a real shrine. The gilded Peacock Room is on the Freer side. Free, no pass; open 10-5:30. |
+| 4:40-7:00 PM | **The Wharf** | 16 min walk | The piers, the shops, the fire pits and the old Municipal Fish Market at the west end. The Wharf Ice Rink on Transit Pier opens for the season today (rink hours not read on its own page; one outside listing says noon-10 PM; no cash). Dusk on the water is about 4:50. Dinner here on the water; nothing is booked. |
 
 If plans change:
 
-- More in the same few blocks, if you want it: the National Museum of African Art (next door to the Asian Art museum, free), the Museum of the Bible (4th and D St SW, paid, about $35 an adult by outside listings; hours and price not read), ARTECHOUSE (light-and-sound art rooms on Maryland Ave SW, paid; not read).
+- No pass for the African American museum: go to the Asian Art museum first (Metro to Smithsonian), then lunch at Mitsitam Cafe in the Museum of the American Indian (14 min walk east, native foods, serves to 3), the Hirshhorn if you like (free), then the Wharf. None of those needs a pass.
 - Home: 12 min on foot from the Wharf to L'Enfant Plaza, then Blue, Orange or Silver 6 stops to Foggy Bottom-GWU.
-- The Russian cathedral (St. John the Baptist) is off today: it is under Ideas, Churches.
+- If you see the African American museum today, Tuesday drops it and gets lighter.
 
 ## Sunday, December 20: The Divine Liturgy at Saint Sophia, then the Tsars' jewelry at Hillwood
 
